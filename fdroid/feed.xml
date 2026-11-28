@@ -5,8 +5,58 @@
     <link>https://qrsp.github.io/rss/fdroid/feed.xml</link>
     <description>New apps discovered on F-Droid and IzzyOnDroid repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 00:51:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:07:45 +0000</lastBuildDate>
     <atom:link href="https://qrsp.github.io/rss/fdroid/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Aurora Store — An unofficial FOSS client to Google Play with an elegant design and privacy [IzzyOnDroid]</title>
+      <link>https://gitlab.com/AuroraOSS/AuroraStore</link>
+      <guid isPermaLink="false">com.aurora.store@izzy</guid>
+      <pubDate>Sat, 28 Nov 2026 23:07:40 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.aurora.store/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.aurora.store/en-US/icon.png&quot; alt=&quot;Aurora Store icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.aurora.store&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://gitlab.com/AuroraOSS/AuroraStore&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.aurora.store&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Self.Tube — A modern, feature-rich TubeArchivist companion app [IzzyOnDroid] [Multimedia]</title>
+      <link>https://codeberg.org/WreckingBANG/Self.Tube</link>
+      <guid isPermaLink="false">com.wreckingbang.selftube@izzy</guid>
+      <pubDate>Sat, 28 Nov 2026 23:07:40 +0000</pubDate>
+      <category>Multimedia</category>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.wreckingbang.selftube/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.wreckingbang.selftube/en-US/icon.png&quot; alt=&quot;Self.Tube icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.wreckingbang.selftube&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; AGPL-3.0-or-later&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://codeberg.org/WreckingBANG/Self.Tube&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.wreckingbang.selftube&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>OSM Dashboard for OpenTracks — OpenStreetMap dashboard for OpenTracks [IzzyOnDroid]</title>
+      <link>https://codeberg.org/OpenTracksApp/OSMDashboard</link>
+      <guid isPermaLink="false">de.storchp.opentracks.osmplugin@izzy</guid>
+      <pubDate>Sat, 28 Nov 2026 23:07:40 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/de.storchp.opentracks.osmplugin/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/de.storchp.opentracks.osmplugin/en-US/icon.png&quot; alt=&quot;OSM Dashboard for OpenTracks icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.storchp.opentracks.osmplugin&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://codeberg.org/OpenTracksApp/OSMDashboard&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/de.storchp.opentracks.osmplugin&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>OSM Dashboard Offline for OpenTracks — OpenStreetMap dashboard for OpenTracks without internet permission [IzzyOnDroid]</title>
+      <link>https://codeberg.org/OpenTracksApp/OSMDashboard</link>
+      <guid isPermaLink="false">de.storchp.opentracks.osmplugin.offline@izzy</guid>
+      <pubDate>Sat, 28 Nov 2026 23:07:40 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/de.storchp.opentracks.osmplugin.offline/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/de.storchp.opentracks.osmplugin.offline/en-US/icon.png&quot; alt=&quot;OSM Dashboard Offline for OpenTracks icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.storchp.opentracks.osmplugin.offline&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://codeberg.org/OpenTracksApp/OSMDashboard&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/de.storchp.opentracks.osmplugin.offline&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
     <item>
       <title>Neo Backup — The open-source tool to backup your apps and data [IzzyOnDroid]</title>
       <link>https://github.com/NeoApplications/Neo-Backup</link>
@@ -6598,59 +6648,6 @@
 &lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.piotv.keytab&lt;/code&gt;&lt;br/&gt;
 ⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://github.com/piot5/keytab&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.piotv.keytab/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>NoChoice Alarm — An alarm clock you can only stop with a QR code or a math problem [F-Droid] [Alarm Clock]</title>
-      <link>https://github.com/elementbrome/NoChoiceAlarm</link>
-      <guid isPermaLink="false">com.qralarm.app@fdroid</guid>
-      <pubDate>Sun, 25 Oct 2026 20:09:44 +0000</pubDate>
-      <category>Alarm Clock</category>
-      <enclosure url="https://f-droid.org/repo/icons/com.qralarm.app.13.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/icons/com.qralarm.app.13.png&quot; alt=&quot;NoChoice Alarm icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.qralarm.app&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/elementbrome/NoChoiceAlarm&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.qralarm.app/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>ReteGet — File and APK downloader with its own TLS 1.3, for Android 2.3 and newer [F-Droid] [App Store &amp; Updater]</title>
-      <link>https://github.com/rubidus-api/reteget_apk</link>
-      <guid isPermaLink="false">com.reteget@fdroid</guid>
-      <pubDate>Sun, 25 Oct 2026 20:09:44 +0000</pubDate>
-      <category>App Store &amp; Updater</category>
-      <category>Download</category>
-      <enclosure url="https://f-droid.org/repo/com.reteget/en-US/icon_AuQ5y2FUQqouVWsWito8PokRAV7TyI9DDFIRvyzv3OQ=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/com.reteget/en-US/icon_AuQ5y2FUQqouVWsWito8PokRAV7TyI9DDFIRvyzv3OQ=.png&quot; alt=&quot;ReteGet icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.reteget&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/rubidus-api/reteget_apk&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.reteget/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>SecureScreen — Protect selected apps from screenshots and screen recording [F-Droid]</title>
-      <link>https://github.com/adikul1023/SecureScreen</link>
-      <guid isPermaLink="false">com.securescreen.app@fdroid</guid>
-      <pubDate>Sun, 25 Oct 2026 20:09:44 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/com.securescreen.app/en-US/icon_uqdcYM7VYVfKJUHKDrTX7ottQzfbxWQYx-73WYlkdZk=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/com.securescreen.app/en-US/icon_uqdcYM7VYVfKJUHKDrTX7ottQzfbxWQYx-73WYlkdZk=.png&quot; alt=&quot;SecureScreen icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.securescreen.app&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/adikul1023/SecureScreen&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.securescreen.app/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>SDAI - Stable Diffusion AI — Open-source Stable Diffusion client for Android and iOS workflows. [F-Droid]</title>
-      <link>https://github.com/ShiftHackZ/Stable-Diffusion-Android</link>
-      <guid isPermaLink="false">com.shifthackz.aisdv1.app.foss@fdroid</guid>
-      <pubDate>Sun, 25 Oct 2026 20:09:44 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/com.shifthackz.aisdv1.app.foss/en-US/icon_riR8nub1BSQpmJH6bVF10qd_q-m_LsYjLxTn4W4Vnv0=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/com.shifthackz.aisdv1.app.foss/en-US/icon_riR8nub1BSQpmJH6bVF10qd_q-m_LsYjLxTn4W4Vnv0=.png&quot; alt=&quot;SDAI - Stable Diffusion AI icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.shifthackz.aisdv1.app.foss&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/ShiftHackZ/Stable-Diffusion-Android&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.shifthackz.aisdv1.app.foss/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</description>
     </item>
   </channel>
