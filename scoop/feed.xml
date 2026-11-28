@@ -4,7 +4,21 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 01:06:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:03:21 +0000</lastBuildDate>
+    <item>
+      <title>neo-cowsay — Cowsay written in Go, with more fun options [Main] (v2.1.0)</title>
+      <link>https://github.com/Code-Hex/Neo-cowsay</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Artistic-2.0&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Code-Hex/Neo-cowsay&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/neo-cowsay.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Sat, 28 Nov 2026 12:33:17 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-neo-cowsay-2.1.0</guid>
+    </item>
+    <item>
+      <title>winflexbison — A Windows port of Flex (the fast lexical analyser) and GNU Bison (parser generator). [Main] (v2.5.26)</title>
+      <link>https://github.com/lexxmark/winflexbison</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/lexxmark/winflexbison&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/winflexbison.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Sat, 28 Nov 2026 04:24:58 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-winflexbison-2.5.26</guid>
+    </item>
     <item>
       <title>has — Checks presence of various command line tools and their versions on the path. [Main] (v1.6.0)</title>
       <link>https://github.com/kdabir/has</link>
@@ -1390,20 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; GStreamer must also be installed for the application to work correctly.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/mtkennerly/madamiru&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/madamiru.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Wed, 21 Oct 2026 10:43:54 +0000</pubDate>
       <guid isPermaLink="false">scoop-Extras-madamiru-0.5.0</guid>
-    </item>
-    <item>
-      <title>gstreamer — Open-source library for constructing graphs of media-handling components. [Extras] (v1.28.8)</title>
-      <link>https://gstreamer.freedesktop.org</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; LGPL-2.1-only&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; GSTREAMER_1_0_ROOT_MSVC_(X86, X86_64, ARM64), GST_PLUGIN_PATH and PKG_CONFIG_PATH are set for the user.&lt;br/&gt;Reopen the terminal, then run 'gst-inspect-1.0 --version' to check the install.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://gstreamer.freedesktop.org&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/gstreamer.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Wed, 21 Oct 2026 10:42:46 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Extras-gstreamer-1.28.8</guid>
-    </item>
-    <item>
-      <title>hatoba — Open-source desktop SSH client with an AI assistant and end-to-end encrypted sync [Extras] (v0.5.0)</title>
-      <link>https://hatoba.fog.moe</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://hatoba.fog.moe&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/hatoba.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Wed, 21 Oct 2026 08:39:36 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Extras-hatoba-0.5.0</guid>
     </item>
   </channel>
 </rss>
