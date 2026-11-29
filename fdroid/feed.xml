@@ -5,8 +5,57 @@
     <link>https://qrsp.github.io/rss/fdroid/feed.xml</link>
     <description>New apps discovered on F-Droid and IzzyOnDroid repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:41:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:30:52 +0000</lastBuildDate>
     <atom:link href="https://qrsp.github.io/rss/fdroid/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kblack: Offline Map Navigation — Kblack: Offline Android navigation with GraphHopper &amp; MapLibre. [IzzyOnDroid]</title>
+      <link>https://github.com/khoa083/map-offline-navigation</link>
+      <guid isPermaLink="false">com.kblack.offlinemap@izzy</guid>
+      <pubDate>Sun, 29 Nov 2026 23:30:47 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.kblack.offlinemap/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.kblack.offlinemap/en-US/icon.png&quot; alt=&quot;Kblack: Offline Map Navigation icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.kblack.offlinemap&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/khoa083/map-offline-navigation&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.kblack.offlinemap&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>RFM Radio — Real FM radio for rooted Qualcomm Android devices [IzzyOnDroid]</title>
+      <link>https://github.com/vladislav805/RFM-Radio</link>
+      <guid isPermaLink="false">com.vlad805.fmradio@izzy</guid>
+      <pubDate>Sun, 29 Nov 2026 23:30:47 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.vlad805.fmradio/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.vlad805.fmradio/en-US/icon.png&quot; alt=&quot;RFM Radio icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.vlad805.fmradio&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/vladislav805/RFM-Radio&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.vlad805.fmradio&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Tactile Clock — Double-click the power button of your device to vibrate the current time [IzzyOnDroid]</title>
+      <link>https://github.com/scheibler/TactileClock</link>
+      <guid isPermaLink="false">de.eric_scheibler.tactileclock@izzy</guid>
+      <pubDate>Sun, 29 Nov 2026 23:30:47 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/de.eric_scheibler.tactileclock/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/de.eric_scheibler.tactileclock/en-US/icon.png&quot; alt=&quot;Tactile Clock icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.eric_scheibler.tactileclock&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/scheibler/TactileClock&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/de.eric_scheibler.tactileclock&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Interstellar — An open source Mbin &amp; Lemmy client, connecting you to the fediverse. [IzzyOnDroid]</title>
+      <link>https://github.com/interstellar-app/interstellar</link>
+      <guid isPermaLink="false">one.jwr.interstellar@izzy</guid>
+      <pubDate>Sun, 29 Nov 2026 23:30:47 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/one.jwr.interstellar/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/one.jwr.interstellar/en-US/icon.png&quot; alt=&quot;Interstellar icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;one.jwr.interstellar&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/interstellar-app/interstellar&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/one.jwr.interstellar&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
     <item>
       <title>UntrackMe [F-Droid]</title>
       <link>https://codeberg.org/tom79/UntrackMe</link>
@@ -6581,60 +6630,6 @@
 &lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;br.com.revisaciclo&lt;/code&gt;&lt;br/&gt;
 ⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://github.com/alunoadsnoite/RevisaCiclo&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/br.com.revisaciclo/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Bíblia Livre IPM — Offline Portuguese Bible, historic hymnal, notes and reading plans [F-Droid] [Religion]</title>
-      <link>https://github.com/alunoadsnoite/biblia-livre-ipm</link>
-      <guid isPermaLink="false">br.com.valdenor.biblialivreipm@fdroid</guid>
-      <pubDate>Sun, 25 Oct 2026 20:09:44 +0000</pubDate>
-      <category>Religion</category>
-      <enclosure url="https://f-droid.org/repo/br.com.valdenor.biblialivreipm/en-US/icon_mLdj6dMzv8HXWttN3Ps39jlLPioE456KKPFt3oxtc9U=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/br.com.valdenor.biblialivreipm/en-US/icon_mLdj6dMzv8HXWttN3Ps39jlLPioE456KKPFt3oxtc9U=.png&quot; alt=&quot;Bíblia Livre IPM icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;br.com.valdenor.biblialivreipm&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/alunoadsnoite/biblia-livre-ipm&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/br.com.valdenor.biblialivreipm/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>DiveFrame - Scuba Dive Logging App — Private offline-first scuba dive logbook with maps and photos. [F-Droid] [Sports &amp; Health]</title>
-      <link>https://github.com/fishese/diveframe</link>
-      <guid isPermaLink="false">cc.fishese.divelog@fdroid</guid>
-      <pubDate>Sun, 25 Oct 2026 20:09:44 +0000</pubDate>
-      <category>Sports &amp; Health</category>
-      <enclosure url="https://f-droid.org/repo/cc.fishese.divelog/en-US/icon_UNMRN4ddyQjJU55IoLJRo8XVDClk7PU6iVwCk-hqO0s=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/cc.fishese.divelog/en-US/icon_UNMRN4ddyQjJU55IoLJRo8XVDClk7PU6iVwCk-hqO0s=.png&quot; alt=&quot;DiveFrame - Scuba Dive Logging App icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;cc.fishese.divelog&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/fishese/diveframe&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/cc.fishese.divelog/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Aisleron Shopping List — Streamline your shopping with this intuitive, easy-to-use shopping list app. [F-Droid]</title>
-      <link>https://github.com/aisleron/aisleron</link>
-      <guid isPermaLink="false">com.aisleron@fdroid</guid>
-      <pubDate>Sun, 25 Oct 2026 20:09:44 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/com.aisleron/en-US/icon_41AbDt7wQNV6vAWE8Alq1J_o1DKT98hYJFTeyL13DwM=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/com.aisleron/en-US/icon_41AbDt7wQNV6vAWE8Alq1J_o1DKT98hYJFTeyL13DwM=.png&quot; alt=&quot;Aisleron Shopping List icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.aisleron&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/aisleron/aisleron&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.aisleron/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>ICdetection — Offline cellular anomaly auditor and radio monitor for Android [F-Droid] [Security]</title>
-      <link>https://github.com/alexisgordr/icdetector</link>
-      <guid isPermaLink="false">com.alexisgordr.icdetector@fdroid</guid>
-      <pubDate>Sun, 25 Oct 2026 20:09:44 +0000</pubDate>
-      <category>Security</category>
-      <enclosure url="https://f-droid.org/repo/com.alexisgordr.icdetector/en-US/icon_Im_SfMMh6P_HZnXbwG0IQXyR_gHjIy8RYm0ttmr6aJ4=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/com.alexisgordr.icdetector/en-US/icon_Im_SfMMh6P_HZnXbwG0IQXyR_gHjIy8RYm0ttmr6aJ4=.png&quot; alt=&quot;ICdetection icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.alexisgordr.icdetector&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/alexisgordr/icdetector&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.alexisgordr.icdetector/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</description>
     </item>
   </channel>
