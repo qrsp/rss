@@ -5,8 +5,32 @@
     <link>https://qrsp.github.io/rss/fdroid/feed.xml</link>
     <description>New apps discovered on F-Droid and IzzyOnDroid repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:10:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:48:01 +0000</lastBuildDate>
     <atom:link href="https://qrsp.github.io/rss/fdroid/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CaptureSposed — With the release of Android 14, Google added an API to enable app developers to detect screenshots. [IzzyOnDroid]</title>
+      <link>https://github.com/99keshav99/CaptureSposed</link>
+      <guid isPermaLink="false">com.keshav.capturesposed@izzy</guid>
+      <pubDate>Wed, 02 Dec 2026 09:47:57 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.keshav.capturesposed/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.keshav.capturesposed/en-US/icon.png&quot; alt=&quot;CaptureSposed icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.keshav.capturesposed&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/99keshav99/CaptureSposed&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.keshav.capturesposed&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>TaskManager — Task Manager [IzzyOnDroid]</title>
+      <link>https://github.com/RohitKushvaha01/TaskManager</link>
+      <guid isPermaLink="false">com.rk.taskmanager@izzy</guid>
+      <pubDate>Wed, 02 Dec 2026 09:47:57 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.rk.taskmanager/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.rk.taskmanager/en-US/icon.png&quot; alt=&quot;TaskManager icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.rk.taskmanager&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/RohitKushvaha01/TaskManager&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.rk.taskmanager&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
     <item>
       <title>XFiles — Offline dual-pane file manager — archives, apps, root. No network permission. [F-Droid] [App Manager]</title>
       <link>https://github.com/Local1stDotApp/XFiles</link>
@@ -6607,35 +6631,6 @@
 &lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.github.austriancanvassociety.firehoseremote&lt;/code&gt;&lt;br/&gt;
 ⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://github.com/AustrianCanvasSociety/firehose-remote&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.github.austriancanvassociety.firehoseremote/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Sceau — Reads and verifies the chip of passports and ID cards, fully offline [F-Droid] [Security]</title>
-      <link>https://github.com/mgdx/Sceau</link>
-      <guid isPermaLink="false">io.github.mgdx.sceau@fdroid</guid>
-      <pubDate>Wed, 28 Oct 2026 03:08:41 +0000</pubDate>
-      <category>Security</category>
-      <enclosure url="https://f-droid.org/repo/io.github.mgdx.sceau/en-US/icon_2B3LXPk9ror_p4JEUp7f02b021M_OxmHcmQqebl0rCw=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/io.github.mgdx.sceau/en-US/icon_2B3LXPk9ror_p4JEUp7f02b021M_OxmHcmQqebl0rCw=.png&quot; alt=&quot;Sceau icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.github.mgdx.sceau&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/mgdx/Sceau&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.github.mgdx.sceau/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>USB Debug Guard — Turn the screen off during long USB debugging sessions while keeping ADB alive [F-Droid] [Development]</title>
-      <link>https://github.com/Nongfsq/usb-debug-guard</link>
-      <guid isPermaLink="false">io.github.nongfsq.usbdebugguard@fdroid</guid>
-      <pubDate>Wed, 28 Oct 2026 03:08:41 +0000</pubDate>
-      <category>Development</category>
-      <category>System</category>
-      <enclosure url="https://f-droid.org/repo/io.github.nongfsq.usbdebugguard/en-US/icon_JDt6lIDu_UIt5XBzAO533aK52s5XYZgj76cH6uJzNoU=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/io.github.nongfsq.usbdebugguard/en-US/icon_JDt6lIDu_UIt5XBzAO533aK52s5XYZgj76cH6uJzNoU=.png&quot; alt=&quot;USB Debug Guard icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.github.nongfsq.usbdebugguard&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/Nongfsq/usb-debug-guard&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.github.nongfsq.usbdebugguard/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</description>
     </item>
   </channel>
