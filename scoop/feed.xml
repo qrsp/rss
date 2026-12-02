@@ -4,7 +4,21 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 01:05:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:14:44 +0000</lastBuildDate>
+    <item>
+      <title>processing — A flexible software sketchbook and a language for learning how to code within the context of the visual arts [Extras] (v3.5.4)</title>
+      <link>https://processing.org/</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; GPL-2.0-or-later,LGPL-2.0-or-later,IPL-1.0&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; Since the release of Processing 3.5.4 in January 2020, development has moved to a new repository:&lt;br/&gt;https://github.com/processing/processing4/&lt;br/&gt;For actual releases use 'extras/processing4' instead.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://processing.org/&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/processing.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 07:05:09 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Extras-processing-3.5.4</guid>
+    </item>
+    <item>
+      <title>mremoteng — Tabbed, multi-protocol, remote connections manager [Extras] (v1.76.20.24615)</title>
+      <link>https://mremoteng.org/</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; GPL-2.0-only&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://mremoteng.org/&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/mremoteng.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Tue, 01 Dec 2026 06:35:06 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Extras-mremoteng-1.76.20.24615</guid>
+    </item>
     <item>
       <title>rust-gnullvm — A language empowering everyone to build reliable and efficient software. (LLVM toolchain) [Main] (v1.100.1)</title>
       <link>https://www.rust-lang.org</link>
@@ -1390,20 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.tinyrdm.com/&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/tinyrdm.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Wed, 21 Oct 2026 23:14:23 +0000</pubDate>
       <guid isPermaLink="false">scoop-Extras-tinyrdm-1.2.7</guid>
-    </item>
-    <item>
-      <title>euro-office — Office suite that combines text, spreadsheet, presentation and PDF editors allowing to create, view and edit documents. [Extras] (v9.3.5-2)</title>
-      <link>https://github.com/Euro-Office/DesktopEditors</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; AGPL-3.0-only&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Euro-Office/DesktopEditors&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/euro-office.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Wed, 21 Oct 2026 22:22:54 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Extras-euro-office-9.3.5-2</guid>
-    </item>
-    <item>
-      <title>github-stars-manager — AI-powered GitHub starred repositories management tool. [Extras] (v0.8.7)</title>
-      <link>https://gsm.aminta.top</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://gsm.aminta.top&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/github-stars-manager.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Wed, 21 Oct 2026 20:54:27 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Extras-github-stars-manager-0.8.7</guid>
     </item>
   </channel>
 </rss>
