@@ -5,8 +5,20 @@
     <link>https://qrsp.github.io/rss/fdroid/feed.xml</link>
     <description>New apps discovered on F-Droid and IzzyOnDroid repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:10:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:23:52 +0000</lastBuildDate>
     <atom:link href="https://qrsp.github.io/rss/fdroid/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>RvSystem Monitor — High-performance system monitoring for Android. [IzzyOnDroid]</title>
+      <link>https://github.com/Rve27/RvSystem-Monitor</link>
+      <guid isPermaLink="false">com.rve.systemmonitor@izzy</guid>
+      <pubDate>Fri, 04 Dec 2026 09:23:49 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.rve.systemmonitor/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.rve.systemmonitor/en-US/icon.png&quot; alt=&quot;RvSystem Monitor icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.rve.systemmonitor&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Rve27/RvSystem-Monitor&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.rve.systemmonitor&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
     <item>
       <title>Yo - Just Yo — The simplest app in the world. [F-Droid] [Messaging]</title>
       <link>https://github.com/YoAgain/yo</link>
@@ -6610,18 +6622,6 @@
 &lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.keycardpal&lt;/code&gt;&lt;br/&gt;
 ⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://github.com/mmlado/keycard-pal&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.keycardpal/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>OBS Blade — OBS remote for your stream - scenes, audio, stats and chat, all in your pocket. [F-Droid]</title>
-      <link>https://github.com/Kounex/obs_blade</link>
-      <guid isPermaLink="false">com.kounex.obsBlade@fdroid</guid>
-      <pubDate>Wed, 28 Oct 2026 03:08:41 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/com.kounex.obsBlade/en-US/icon_ZFVL5Get2wfXgj-5vKDPCUTqmbjg8lhWJUzaAVF-Xg0=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/com.kounex.obsBlade/en-US/icon_ZFVL5Get2wfXgj-5vKDPCUTqmbjg8lhWJUzaAVF-Xg0=.png&quot; alt=&quot;OBS Blade icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.kounex.obsBlade&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/Kounex/obs_blade&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.kounex.obsBlade/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</description>
     </item>
   </channel>
