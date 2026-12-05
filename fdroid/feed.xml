@@ -5,8 +5,32 @@
     <link>https://qrsp.github.io/rss/fdroid/feed.xml</link>
     <description>New apps discovered on F-Droid and IzzyOnDroid repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 05:18:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:37:38 +0000</lastBuildDate>
     <atom:link href="https://qrsp.github.io/rss/fdroid/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>MyFin — Personal Finance Manager [IzzyOnDroid]</title>
+      <link>https://github.com/afaneca/myfin-android</link>
+      <guid isPermaLink="false">com.afaneca.myfin@izzy</guid>
+      <pubDate>Sat, 05 Dec 2026 23:37:35 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.afaneca.myfin/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.afaneca.myfin/en-US/icon.png&quot; alt=&quot;MyFin icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.afaneca.myfin&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/afaneca/myfin-android&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.afaneca.myfin&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>qBitController — Remotely control qBittorrent from any device [IzzyOnDroid]</title>
+      <link>https://github.com/Bartuzen/qBitController</link>
+      <guid isPermaLink="false">dev.bartuzen.qbitcontroller@izzy</guid>
+      <pubDate>Sat, 05 Dec 2026 23:37:35 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/dev.bartuzen.qbitcontroller/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/dev.bartuzen.qbitcontroller/en-US/icon.png&quot; alt=&quot;qBitController icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;dev.bartuzen.qbitcontroller&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Bartuzen/qBitController&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/dev.bartuzen.qbitcontroller&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
     <item>
       <title>Rufin — All-in-one music player [F-Droid] [Local Media Player]</title>
       <link>https://github.com/rufin-app/rufin</link>
@@ -6599,32 +6623,6 @@
 &lt;img src=&quot;https://f-droid.org/repo/org.andstatus.todoagenda/en-US/icon_I_i6pvWvqfWkNrC91-kUMeeMY0-Xbgcb8F4JENmFzfU=.png&quot; alt=&quot;Todo Agenda icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
 &lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.andstatus.todoagenda&lt;/code&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://github.com/andstatus/todoagenda&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.andstatus.todoagenda/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Underfoot — Track walking pad sessions to Health Connect. No account, no analytics. [F-Droid] [Sports &amp; Health]</title>
-      <link>https://github.com/TechHQUSA/underfoot</link>
-      <guid isPermaLink="false">org.underfoot@fdroid</guid>
-      <pubDate>Thu, 29 Oct 2026 18:07:03 +0000</pubDate>
-      <category>Sports &amp; Health</category>
-      <enclosure url="https://f-droid.org/repo/org.underfoot/en-US/icon_3h4vpNMWx4KZTXvu0IIXJcjaCzXWuSoSrfTdfwFCFZg=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/org.underfoot/en-US/icon_3h4vpNMWx4KZTXvu0IIXJcjaCzXWuSoSrfTdfwFCFZg=.png&quot; alt=&quot;Underfoot icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.underfoot&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/TechHQUSA/underfoot&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.underfoot/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>GPS Cockpit — GPS Cockpit &amp;amp; Head-Up Display [F-Droid]</title>
-      <link>https://github.com/woheller69/gpscockpit</link>
-      <guid isPermaLink="false">org.woheller69.gpscockpit@fdroid</guid>
-      <pubDate>Thu, 29 Oct 2026 18:07:03 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/org.woheller69.gpscockpit/en-US/icon_ALj88xlFpbeVbsnBSx953lcWsRd5OBSy-F-YvwVcu58=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/org.woheller69.gpscockpit/en-US/icon_ALj88xlFpbeVbsnBSx953lcWsRd5OBSy-F-YvwVcu58=.png&quot; alt=&quot;GPS Cockpit icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.woheller69.gpscockpit&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/woheller69/gpscockpit&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.woheller69.gpscockpit/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</description>
     </item>
   </channel>
