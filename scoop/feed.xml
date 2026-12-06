@@ -4,7 +4,14 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 05:52:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:15:56 +0000</lastBuildDate>
+    <item>
+      <title>unity-cli — Official standalone command-line tool for installing and managing Unity Editors and modules from a terminal. [Main] (v1.3.0)</title>
+      <link>https://docs.unity.com/en-us/unity-cli/unity-cli</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Proprietary&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://docs.unity.com/en-us/unity-cli/unity-cli&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/unity-cli.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Sun, 06 Dec 2026 14:33:12 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-unity-cli-1.3.0</guid>
+    </item>
     <item>
       <title>qoder-cli — Terminal-native AI coding agent. [Main] (v1.1.106)</title>
       <link>https://qoder.com/cli</link>
@@ -1397,13 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/shy1132/VacuumTube&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/vacuumtube.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Fri, 23 Oct 2026 11:48:56 +0000</pubDate>
       <guid isPermaLink="false">scoop-Extras-vacuumtube-2.0.1</guid>
-    </item>
-    <item>
-      <title>snitch — Open-source application firewall and network observer with Sigma rules [Extras] (v1.6.4)</title>
-      <link>https://aixisstudio.github.io/Snitch/</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; AGPL-3.0-or-later&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; Snitch requires Npcap for packet capture on Windows.&lt;br/&gt;Download Npcap: https://npcap.com/#download&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://aixisstudio.github.io/Snitch/&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/snitch.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Fri, 23 Oct 2026 11:36:16 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Extras-snitch-1.6.4</guid>
     </item>
   </channel>
 </rss>
