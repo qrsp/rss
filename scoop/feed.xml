@@ -4,7 +4,49 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 06:28:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:58:17 +0000</lastBuildDate>
+    <item>
+      <title>dysk — A utility for listing filesystems, with customizable columns, filtering, and sorting. [Main] (v3.8.2)</title>
+      <link>https://dystroy.org/dysk/</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://dystroy.org/dysk/&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/dysk.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 14:36:16 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-dysk-3.8.2</guid>
+    </item>
+    <item>
+      <title>caesium-clt — Compress and convert JPEG, PNG and WebP images from the command line. [Main] (v1.5.0)</title>
+      <link>https://saerasoft.com/caesiumclt/</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://saerasoft.com/caesiumclt/&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/caesium-clt.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 13:35:19 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-caesium-clt-1.5.0</guid>
+    </item>
+    <item>
+      <title>gource — OpenGL-based 3D visualisation tool for source control repositories. [Main] (v0.53)</title>
+      <link>https://gource.io/</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://gource.io/&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/gource.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 13:22:04 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-gource-0.53</guid>
+    </item>
+    <item>
+      <title>monolith-gui — GUI tool for saving complete web pages as a single HTML file [Extras] (v2.12.0)</title>
+      <link>https://github.com/Y2Z/monolith</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; 0BSD&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Y2Z/monolith&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/monolith-gui.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 14:40:03 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Extras-monolith-gui-2.12.0</guid>
+    </item>
+    <item>
+      <title>glab-tui — A terminal user interface for GitLab and GitHub [Extras] (v0.10.0)</title>
+      <link>https://github.com/rcieri/glab-tui</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/rcieri/glab-tui&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/glab-tui.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 14:12:16 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Extras-glab-tui-0.10.0</guid>
+    </item>
+    <item>
+      <title>win-portacle — A Multi-platform Portable CLE (Common Lisp Environment), made up of Emacs, SBCL, QuickLisp, Git and more [Extras] (v1.4)</title>
+      <link>https://portacle.github.io/</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later,GPL-2.0-or-later,GPL-3.0-only,GPL-2.0-only,Apache-2.0,MIT,Artistic-2.0,BSD-3-Clause,BSD-2-Clause-FreeBSD,Xerox,OFL-1.1,Public Domain&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; Getting Help or Contributing: irc://irc.freenode.net/#shirakumo&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://portacle.github.io/&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/win-portacle.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Mon, 07 Dec 2026 08:49:18 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Extras-win-portacle-1.4</guid>
+    </item>
     <item>
       <title>unity-cli — Official standalone command-line tool for installing and managing Unity Editors and modules from a terminal. [Main] (v1.3.0)</title>
       <link>https://docs.unity.com/en-us/unity-cli/unity-cli</link>
@@ -1362,48 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://xtremedownloadmanager.com/&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/xdman.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Mon, 26 Oct 2026 18:36:47 +0000</pubDate>
       <guid isPermaLink="false">scoop-Extras-xdman-9.0.8</guid>
-    </item>
-    <item>
-      <title>openai-cli — Official command-line tool for the OpenAI API [Main] (v1.42.1)</title>
-      <link>https://github.com/openai/openai-cli</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/openai/openai-cli&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/openai-cli.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Mon, 26 Oct 2026 07:40:03 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Main-openai-cli-1.42.1</guid>
-    </item>
-    <item>
-      <title>ratiomaster — Standalone application which fakes upload and download stats of a torrent [Extras] (v1.3.1)</title>
-      <link>https://ratiomaster.net/</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ratiomaster.net/&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/ratiomaster.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Mon, 26 Oct 2026 00:59:14 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Extras-ratiomaster-1.3.1</guid>
-    </item>
-    <item>
-      <title>gitea-importer — CLI tool for migrating repositories, organizations, or entire installations from third-party Git hosting providers into Gitea. [Extras] (v0.0.2)</title>
-      <link>https://gitea.com/gitea/importer</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://gitea.com/gitea/importer&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/gitea-importer.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Sun, 25 Oct 2026 09:13:23 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Extras-gitea-importer-0.0.2</guid>
-    </item>
-    <item>
-      <title>gitea-runner — Official runner for Gitea Actions [Main] (v5.2.2)</title>
-      <link>https://gitea.com/gitea/runner</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://gitea.com/gitea/runner&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/gitea-runner.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Sat, 24 Oct 2026 06:54:11 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Main-gitea-runner-5.2.2</guid>
-    </item>
-    <item>
-      <title>gitea-cli — The rewritten Gitea command line client (successor of 'tea'). [Main] (v0.1.0)</title>
-      <link>https://gitea.com/gitea/cli</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://gitea.com/gitea/cli&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/gitea-cli.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Sat, 24 Oct 2026 06:48:19 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Main-gitea-cli-0.1.0</guid>
-    </item>
-    <item>
-      <title>vacuumtube — Unofficial YouTube Leanback (the Smart TV interface) desktop wrapper with a built-in ad blocker and enhancements. [Extras] (v2.0.1)</title>
-      <link>https://github.com/shy1132/VacuumTube</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/shy1132/VacuumTube&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/vacuumtube.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Fri, 23 Oct 2026 11:48:56 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Extras-vacuumtube-2.0.1</guid>
     </item>
   </channel>
 </rss>
