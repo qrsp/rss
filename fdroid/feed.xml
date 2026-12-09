@@ -5,8 +5,32 @@
     <link>https://qrsp.github.io/rss/fdroid/feed.xml</link>
     <description>New apps discovered on F-Droid and IzzyOnDroid repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:03:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:43:02 +0000</lastBuildDate>
     <atom:link href="https://qrsp.github.io/rss/fdroid/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cavity — Wine cellar manager for Android [IzzyOnDroid]</title>
+      <link>https://github.com/ninjinskii/Cavity</link>
+      <guid isPermaLink="false">com.louis.app.cavity@izzy</guid>
+      <pubDate>Wed, 09 Dec 2026 19:42:59 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.louis.app.cavity/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.louis.app.cavity/en-US/icon.png&quot; alt=&quot;Cavity icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.louis.app.cavity&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/ninjinskii/Cavity&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.louis.app.cavity&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>RemotePointer — With this app you can control your computer's keyboard and mouse (using a touchpad). [IzzyOnDroid]</title>
+      <link>https://github.com/schorschii/RemotePointer-Android</link>
+      <guid isPermaLink="false">systems.sieber.remotespotlight@izzy</guid>
+      <pubDate>Wed, 09 Dec 2026 19:42:59 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/systems.sieber.remotespotlight/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/systems.sieber.remotespotlight/en-US/icon.png&quot; alt=&quot;RemotePointer icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;systems.sieber.remotespotlight&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/schorschii/RemotePointer-Android&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/systems.sieber.remotespotlight&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
     <item>
       <title>Healthy Battery Charging — Prolong the life of your battery by keeping it charged between 40% and 80% [IzzyOnDroid]</title>
       <link>https://github.com/vbresan/HealthyBatteryCharging</link>
@@ -6590,35 +6614,6 @@
 &lt;img src=&quot;https://f-droid.org/repo/io.ssttkkl.mahjongutils.app/en-US/icon_fKiwXdHuCl7RW2THqGLAgEjULvGuVSE83Bq1FlHXK_Q=.png&quot; alt=&quot;Riichi Mahjong Calculator icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
 &lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.ssttkkl.mahjongutils.app&lt;/code&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://github.com/ssttkkl/mahjong-utils-app&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.ssttkkl.mahjongutils.app/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Kinetic Kids — Local-first encrypted family tasks and notes with optional WebDAV sync [F-Droid] [Note]</title>
-      <link>https://github.com/ingmarstruijs/Kinetic</link>
-      <guid isPermaLink="false">net.moonbaseone.kinetic.kids@fdroid</guid>
-      <pubDate>Sat, 31 Oct 2026 11:26:15 +0000</pubDate>
-      <category>Note</category>
-      <category>Task</category>
-      <enclosure url="https://f-droid.org/repo/net.moonbaseone.kinetic.kids/en-US/icon_S7z_Xc6Ygxsu-ufHFEAZkEaChiPqPgdPSIZQw_SdtqA=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/net.moonbaseone.kinetic.kids/en-US/icon_S7z_Xc6Ygxsu-ufHFEAZkEaChiPqPgdPSIZQw_SdtqA=.png&quot; alt=&quot;Kinetic Kids icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;net.moonbaseone.kinetic.kids&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; AGPL-3.0-or-later&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/ingmarstruijs/Kinetic&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/net.moonbaseone.kinetic.kids/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>ShareDing — Save shared links to linkding, even when your server is offline [F-Droid] [Bookmark]</title>
-      <link>https://github.com/juev/shareding</link>
-      <guid isPermaLink="false">org.evsyukov.shareding@fdroid</guid>
-      <pubDate>Sat, 31 Oct 2026 11:26:15 +0000</pubDate>
-      <category>Bookmark</category>
-      <enclosure url="https://f-droid.org/repo/org.evsyukov.shareding/en-US/icon_iNK5FPxsPJTTwSNrRdAzCKWnO_Bu9zhQvP5sIGxQMmY=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/org.evsyukov.shareding/en-US/icon_iNK5FPxsPJTTwSNrRdAzCKWnO_Bu9zhQvP5sIGxQMmY=.png&quot; alt=&quot;ShareDing icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.evsyukov.shareding&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/juev/shareding&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.evsyukov.shareding/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</description>
     </item>
   </channel>
