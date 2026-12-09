@@ -5,8 +5,68 @@
     <link>https://qrsp.github.io/rss/fdroid/feed.xml</link>
     <description>New apps discovered on F-Droid and IzzyOnDroid repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:55:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:03:53 +0000</lastBuildDate>
     <atom:link href="https://qrsp.github.io/rss/fdroid/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Healthy Battery Charging — Prolong the life of your battery by keeping it charged between 40% and 80% [IzzyOnDroid]</title>
+      <link>https://github.com/vbresan/HealthyBatteryCharging</link>
+      <guid isPermaLink="false">biz.binarysolutions.healthybatterycharging@izzy</guid>
+      <pubDate>Wed, 09 Dec 2026 03:03:48 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/biz.binarysolutions.healthybatterycharging/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/biz.binarysolutions.healthybatterycharging/en-US/icon.png&quot; alt=&quot;Healthy Battery Charging icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;biz.binarysolutions.healthybatterycharging&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/vbresan/HealthyBatteryCharging&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/biz.binarysolutions.healthybatterycharging&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Wear Sync for Breezy — send Breezy weather data from your phone to your Wear OS watch [IzzyOnDroid]</title>
+      <link>https://github.com/steel101/Wear-Sync-for-Breezy</link>
+      <guid isPermaLink="false">com.steel101.wearsyncforbreezy@izzy</guid>
+      <pubDate>Wed, 09 Dec 2026 03:03:48 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.steel101.wearsyncforbreezy/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.steel101.wearsyncforbreezy/en-US/icon.png&quot; alt=&quot;Wear Sync for Breezy icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.steel101.wearsyncforbreezy&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/steel101/Wear-Sync-for-Breezy&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.steel101.wearsyncforbreezy&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Railway station photos — Collect photos of railway stations for https://railway-stations.org [IzzyOnDroid]</title>
+      <link>https://codeberg.org/RailwayStations/RSAndroidApp</link>
+      <guid isPermaLink="false">de.bahnhoefe.deutschlands.bahnhofsfotos@izzy</guid>
+      <pubDate>Wed, 09 Dec 2026 03:03:48 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/de.bahnhoefe.deutschlands.bahnhofsfotos/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/de.bahnhoefe.deutschlands.bahnhofsfotos/en-US/icon.png&quot; alt=&quot;Railway station photos icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.bahnhoefe.deutschlands.bahnhofsfotos&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://codeberg.org/RailwayStations/RSAndroidApp&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/de.bahnhoefe.deutschlands.bahnhofsfotos&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Flip 2 DND — Toggle Do Not Disturb mode by flipping your phone face down [IzzyOnDroid]</title>
+      <link>https://github.com/robinsrk/flip_2_dnd</link>
+      <guid isPermaLink="false">dev.robin.flip_2_dnd@izzy</guid>
+      <pubDate>Wed, 09 Dec 2026 03:03:48 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/dev.robin.flip_2_dnd/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/dev.robin.flip_2_dnd/en-US/icon.png&quot; alt=&quot;Flip 2 DND icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;dev.robin.flip_2_dnd&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/robinsrk/flip_2_dnd&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/dev.robin.flip_2_dnd&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Privacify — Privacy control center — monitor permissions, track sensors, kill switches. [IzzyOnDroid]</title>
+      <link>https://github.com/robinsrk/privacify</link>
+      <guid isPermaLink="false">dev.robin.privacify@izzy</guid>
+      <pubDate>Wed, 09 Dec 2026 03:03:48 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/dev.robin.privacify/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/dev.robin.privacify/en-US/icon.png&quot; alt=&quot;Privacify icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;dev.robin.privacify&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/robinsrk/privacify&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/dev.robin.privacify&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
     <item>
       <title>AODLed — A notification LED for phones without one, drawn on the always-on display [F-Droid] [System]</title>
       <link>https://github.com/7Ds7/AODLed</link>
@@ -6559,74 +6619,6 @@
 &lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.evsyukov.shareding&lt;/code&gt;&lt;br/&gt;
 ⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://github.com/juev/shareding&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.evsyukov.shareding/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>JustQuran — Free, ad-free Quran reader with IndoPak Arabic, English and Urdu translations. [F-Droid] [Religion]</title>
-      <link>https://github.com/awaism257/justquran/tree/main/android</link>
-      <guid isPermaLink="false">org.justquran.app@fdroid</guid>
-      <pubDate>Sat, 31 Oct 2026 11:26:15 +0000</pubDate>
-      <category>Religion</category>
-      <enclosure url="https://f-droid.org/repo/org.justquran.app/en-US/icon_hw4myiv7iIoD9tQd1nvfI0dKqvyz81eC7i_geZ7YmGI=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/org.justquran.app/en-US/icon_hw4myiv7iIoD9tQd1nvfI0dKqvyz81eC7i_geZ7YmGI=.png&quot; alt=&quot;JustQuran icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.justquran.app&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/awaism257/justquran/tree/main/android&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.justquran.app/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>YiGame Tabletop Companion — Party game guides, private role cards, random tools and virtual scorekeeping [F-Droid] [Game Helper]</title>
-      <link>https://github.com/WingSword/YiGameCopilotX</link>
-      <guid isPermaLink="false">org.walks.gamecopilot@fdroid</guid>
-      <pubDate>Sat, 31 Oct 2026 11:26:15 +0000</pubDate>
-      <category>Game Helper</category>
-      <category>Party Game</category>
-      <enclosure url="https://f-droid.org/repo/org.walks.gamecopilot/en-US/icon_WzX8dZoMORg5EuoQ1useCn8H7lxQrqUaO0p1Vy6znZc=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/org.walks.gamecopilot/en-US/icon_WzX8dZoMORg5EuoQ1useCn8H7lxQrqUaO0p1Vy6znZc=.png&quot; alt=&quot;YiGame Tabletop Companion icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.walks.gamecopilot&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/WingSword/YiGameCopilotX&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.walks.gamecopilot/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>LavSeeker — LavSeeker shows toilets listed in OpenStreetMap [F-Droid]</title>
-      <link>https://github.com/woheller69/lavatories</link>
-      <guid isPermaLink="false">org.woheller69.lavatories@fdroid</guid>
-      <pubDate>Sat, 31 Oct 2026 11:26:15 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/org.woheller69.lavatories/en-US/icon_Ivd-E0kQp51JAAR2ldnvcDqlhOA8D50kun4q1qC3-g8=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/org.woheller69.lavatories/en-US/icon_Ivd-E0kQp51JAAR2ldnvcDqlhOA8D50kun4q1qC3-g8=.png&quot; alt=&quot;LavSeeker icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.woheller69.lavatories&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/woheller69/lavatories&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.woheller69.lavatories/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>TLgemma  — Offline translator based on TranslateGemma [F-Droid] [Speech Recognizer]</title>
-      <link>https://github.com/woheller69/TLgemma</link>
-      <guid isPermaLink="false">org.woheller69.tlgemma@fdroid</guid>
-      <pubDate>Sat, 31 Oct 2026 11:26:15 +0000</pubDate>
-      <category>Speech Recognizer</category>
-      <category>Translation &amp; Dictionary</category>
-      <enclosure url="https://f-droid.org/repo/org.woheller69.tlgemma/en-US/icon_fSzddDVROWGvCZlyuY2ZNxK5SKa-AOAD0cIOgSvPOQY=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/org.woheller69.tlgemma/en-US/icon_fSzddDVROWGvCZlyuY2ZNxK5SKa-AOAD0cIOgSvPOQY=.png&quot; alt=&quot;TLgemma  icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.woheller69.tlgemma&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/woheller69/TLgemma&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.woheller69.tlgemma/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Dhizuku — A tool that can share Device Owner permissions to other applications. [IzzyOnDroid]</title>
-      <link>https://github.com/iamr0s/Dhizuku</link>
-      <guid isPermaLink="false">com.rosan.dhizuku@izzy</guid>
-      <pubDate>Fri, 30 Oct 2026 21:48:35 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.rosan.dhizuku/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.rosan.dhizuku/en-US/icon.png&quot; alt=&quot;Dhizuku icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.rosan.dhizuku&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/iamr0s/Dhizuku&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.rosan.dhizuku&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</description>
     </item>
   </channel>
