@@ -5,8 +5,20 @@
     <link>https://qrsp.github.io/rss/fdroid/feed.xml</link>
     <description>New apps discovered on F-Droid and IzzyOnDroid repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:44:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:49:25 +0000</lastBuildDate>
     <atom:link href="https://qrsp.github.io/rss/fdroid/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ZipXtract — Extract and create various archive formats like ZIP, RAR, 7z, and more [IzzyOnDroid]</title>
+      <link>https://github.com/WirelessAlien/ZipXtract</link>
+      <guid isPermaLink="false">com.wirelessalien.zipxtract@izzy</guid>
+      <pubDate>Sat, 12 Dec 2026 04:49:22 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.wirelessalien.zipxtract/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.wirelessalien.zipxtract/en-US/icon.png&quot; alt=&quot;ZipXtract icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.wirelessalien.zipxtract&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/WirelessAlien/ZipXtract&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.wirelessalien.zipxtract&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
     <item>
       <title>Matrix Rain Live Wallpaper — Customizable Matrix code rain live wallpaper with 6 themes &amp; true OLED black. [F-Droid] [Theming]</title>
       <link>https://github.com/kush-chou/matrixrain</link>
@@ -6605,18 +6617,6 @@
 &lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.simon.harmonichackernews/en-US/icon.png&quot; alt=&quot;Harmonic icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
 &lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.simon.harmonichackernews&lt;/code&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://github.com/SimonHalvdansson/Harmonic-HN&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.simon.harmonichackernews&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Screen Time — Display your screen time in a permanent notification [IzzyOnDroid]</title>
-      <link>https://github.com/markusfisch/ScreenTime</link>
-      <guid isPermaLink="false">de.markusfisch.android.screentime@izzy</guid>
-      <pubDate>Sun, 01 Nov 2026 03:21:29 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/de.markusfisch.android.screentime/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/de.markusfisch.android.screentime/en-US/icon.png&quot; alt=&quot;Screen Time icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.markusfisch.android.screentime&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/markusfisch/ScreenTime&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/de.markusfisch.android.screentime&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</description>
     </item>
   </channel>
