@@ -5,8 +5,44 @@
     <link>https://qrsp.github.io/rss/fdroid/feed.xml</link>
     <description>New apps discovered on F-Droid and IzzyOnDroid repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 04:49:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:18:12 +0000</lastBuildDate>
     <atom:link href="https://qrsp.github.io/rss/fdroid/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PAssist — On-call assistant for SMS-based alarm systems [IzzyOnDroid]</title>
+      <link>https://github.com/frimtec/pikett-assist</link>
+      <guid isPermaLink="false">com.github.frimtec.android.pikettassist@izzy</guid>
+      <pubDate>Sat, 12 Dec 2026 21:18:07 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.github.frimtec.android.pikettassist/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.github.frimtec.android.pikettassist/en-US/icon.png&quot; alt=&quot;PAssist icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.github.frimtec.android.pikettassist&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/frimtec/pikett-assist&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.github.frimtec.android.pikettassist&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Simple Song Collector — gather YouTube audio tracks [IzzyOnDroid]</title>
+      <link>https://github.com/UpAllNite-Software/simple-song-collector</link>
+      <guid isPermaLink="false">com.open.simplesongfinder@izzy</guid>
+      <pubDate>Sat, 12 Dec 2026 21:18:07 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.open.simplesongfinder/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.open.simplesongfinder/en-US/icon.png&quot; alt=&quot;Simple Song Collector icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.open.simplesongfinder&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/UpAllNite-Software/simple-song-collector&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.open.simplesongfinder&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Anemo — A private local storage utility application for android. [IzzyOnDroid]</title>
+      <link>https://github.com/2bllw8/anemo</link>
+      <guid isPermaLink="false">exe.bbllw8.anemo@izzy</guid>
+      <pubDate>Sat, 12 Dec 2026 21:18:07 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/exe.bbllw8.anemo/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/exe.bbllw8.anemo/en-US/icon.png&quot; alt=&quot;Anemo icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;exe.bbllw8.anemo&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/2bllw8/anemo&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/exe.bbllw8.anemo&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
     <item>
       <title>ZipXtract — Extract and create various archive formats like ZIP, RAR, 7z, and more [IzzyOnDroid]</title>
       <link>https://github.com/WirelessAlien/ZipXtract</link>
@@ -6581,42 +6617,6 @@
 &lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.stratumauth.app/en-US/icon.png&quot; alt=&quot;Stratum icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
 &lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.stratumauth.app&lt;/code&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://github.com/stratumauth/app&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.stratumauth.app&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Blue Line Console — Keyboard based launcher [IzzyOnDroid]</title>
-      <link>https://github.com/nhirokinet/bluelineconsole</link>
-      <guid isPermaLink="false">net.nhiroki.bluelineconsole@izzy</guid>
-      <pubDate>Sun, 01 Nov 2026 21:29:52 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/net.nhiroki.bluelineconsole/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/net.nhiroki.bluelineconsole/en-US/icon.png&quot; alt=&quot;Blue Line Console icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;net.nhiroki.bluelineconsole&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/nhirokinet/bluelineconsole&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/net.nhiroki.bluelineconsole&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Calculator — Simple, elegant calculator with unit and currency converter [IzzyOnDroid]</title>
-      <link>https://github.com/rajput-hemant/calculator</link>
-      <guid isPermaLink="false">com.capybara.calculator@izzy</guid>
-      <pubDate>Sun, 01 Nov 2026 03:21:29 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.capybara.calculator/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.capybara.calculator/en-US/icon.png&quot; alt=&quot;Calculator icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.capybara.calculator&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/rajput-hemant/calculator&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.capybara.calculator&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Harmonic — Modern material design, open source, ad-free, fully featured, quick! [IzzyOnDroid]</title>
-      <link>https://github.com/SimonHalvdansson/Harmonic-HN</link>
-      <guid isPermaLink="false">com.simon.harmonichackernews@izzy</guid>
-      <pubDate>Sun, 01 Nov 2026 03:21:29 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.simon.harmonichackernews/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.simon.harmonichackernews/en-US/icon.png&quot; alt=&quot;Harmonic icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.simon.harmonichackernews&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/SimonHalvdansson/Harmonic-HN&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.simon.harmonichackernews&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</description>
     </item>
   </channel>
