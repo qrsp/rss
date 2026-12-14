@@ -5,8 +5,582 @@
     <link>https://qrsp.github.io/rss/fdroid/feed.xml</link>
     <description>New apps discovered on F-Droid and IzzyOnDroid repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 21:18:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:57:10 +0000</lastBuildDate>
     <atom:link href="https://qrsp.github.io/rss/fdroid/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Phone Sense — Understand your phone habits and make mindful choices about your time [F-Droid] [Time Tracker]</title>
+      <link>https://github.com/mattmccormick/phone-sense</link>
+      <guid isPermaLink="false">ca.mattmccormick.phone_sense@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Time Tracker</category>
+      <enclosure url="https://f-droid.org/repo/ca.mattmccormick.phone_sense/en-US/icon_Mihnry7kodzFs9TPVxG6bzph585l6QO4_-C-kZRwtJ4=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/ca.mattmccormick.phone_sense/en-US/icon_Mihnry7kodzFs9TPVxG6bzph585l6QO4_-C-kZRwtJ4=.png&quot; alt=&quot;Phone Sense icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;ca.mattmccormick.phone_sense&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/mattmccormick/phone-sense&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/ca.mattmccormick.phone_sense/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Barcode Scanner — An open-source app that allows you to read and generate barcodes. [F-Droid]</title>
+      <link>https://gitlab.com/Atharok/BarcodeScanner</link>
+      <guid isPermaLink="false">com.atharok.barcodescanner@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/com.atharok.barcodescanner/en-US/icon_S-rcVe_yBSkajhQoDguYq9oyciRmhxLSStsftUOboGE=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.atharok.barcodescanner/en-US/icon_S-rcVe_yBSkajhQoDguYq9oyciRmhxLSStsftUOboGE=.png&quot; alt=&quot;Barcode Scanner icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.atharok.barcodescanner&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://gitlab.com/Atharok/BarcodeScanner&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.atharok.barcodescanner/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Parked — Remembers your parking spot when you disconnect from your car radio. [F-Droid] [Navigation]</title>
+      <link>https://github.com/Bartixxx32/Parked</link>
+      <guid isPermaLink="false">com.bartixxx.parked@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Navigation</category>
+      <enclosure url="https://f-droid.org/repo/com.bartixxx.parked/en-US/icon_k9SWp7t0sNuOphJfQwJnkBj_34Sz-hvk3tiq063_bGQ=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.bartixxx.parked/en-US/icon_k9SWp7t0sNuOphJfQwJnkBj_34Sz-hvk3tiq063_bGQ=.png&quot; alt=&quot;Parked icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.bartixxx.parked&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Bartixxx32/Parked&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.bartixxx.parked/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Nightjar — Material 3 Expressive screen lock timer with a playful rising wave warning. [F-Droid] [Digital Wellbeing]</title>
+      <link>https://github.com/JoestarLabs/nightjar</link>
+      <guid isPermaLink="false">com.bl4ckswordsman.nightjar@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Digital Wellbeing</category>
+      <category>Timer</category>
+      <enclosure url="https://f-droid.org/repo/com.bl4ckswordsman.nightjar/en-US/icon_XjiYfE2nSALByXLa2yCCqK8gxeanxXp9sYDVbcTktFM=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.bl4ckswordsman.nightjar/en-US/icon_XjiYfE2nSALByXLa2yCCqK8gxeanxXp9sYDVbcTktFM=.png&quot; alt=&quot;Nightjar icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.bl4ckswordsman.nightjar&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/JoestarLabs/nightjar&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.bl4ckswordsman.nightjar/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Tirailleur — A practical ballistic calculator for precision rifle shooting. [F-Droid]</title>
+      <link>https://gitlab.com/avionix/tirailleur</link>
+      <guid isPermaLink="false">com.bupkis.tirailleur@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/com.bupkis.tirailleur/en-US/icon_W65IJQjo0rwhk4THM35WORihIJu4V5PzMvOTmN6fKhU=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.bupkis.tirailleur/en-US/icon_W65IJQjo0rwhk4THM35WORihIJu4V5PzMvOTmN6fKhU=.png&quot; alt=&quot;Tirailleur icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.bupkis.tirailleur&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://gitlab.com/avionix/tirailleur&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.bupkis.tirailleur/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>ReciPath — Local-first recipes, shopping lists, storage and cooking charts [F-Droid] [Inventory]</title>
+      <link>https://github.com/Cunibon/recipath</link>
+      <guid isPermaLink="false">com.cunibongames.recipath@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Inventory</category>
+      <category>Recipe Manager</category>
+      <category>Shopping List</category>
+      <enclosure url="https://f-droid.org/repo/com.cunibongames.recipath/en-US/icon_VHf_mwyAmNeO7d9rplqx5mNsoB0Hbj8Z8VC9cgiGB-g=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.cunibongames.recipath/en-US/icon_VHf_mwyAmNeO7d9rplqx5mNsoB0Hbj8Z8VC9cgiGB-g=.png&quot; alt=&quot;ReciPath icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.cunibongames.recipath&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Cunibon/recipath&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.cunibongames.recipath/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Copypus — Clipboard manager that saves and organizes everything you copy [F-Droid] [System]</title>
+      <link>https://github.com/emilioaugust/Copypus</link>
+      <guid isPermaLink="false">com.emilioaugust.copypus@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>System</category>
+      <enclosure url="https://f-droid.org/repo/icons/com.emilioaugust.copypus.9.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/icons/com.emilioaugust.copypus.9.png&quot; alt=&quot;Copypus icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.emilioaugust.copypus&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/emilioaugust/Copypus&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.emilioaugust.copypus/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Conduit — SSH, Mosh, SFTP &amp;amp; local Linux terminal [F-Droid]</title>
+      <link>https://github.com/gwitko/Conduit</link>
+      <guid isPermaLink="false">com.gwitko.conduit@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/icons/com.gwitko.conduit.453.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/icons/com.gwitko.conduit.453.png&quot; alt=&quot;Conduit icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.gwitko.conduit&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/gwitko/Conduit&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.gwitko.conduit/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>DeadManShot — Dead man's switch: miss your check-in and it emails and acts on your PC. [F-Droid] [Emergency Action]</title>
+      <link>https://github.com/javimentallab/DeadManShot</link>
+      <guid isPermaLink="false">com.javimetallab.deadmanshot@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Emergency Action</category>
+      <category>Remote Access</category>
+      <category>Security</category>
+      <enclosure url="https://f-droid.org/repo/com.javimetallab.deadmanshot/en-US/icon_QfCNYggJF99iif-snvw4zz7T0O4wnaCXZ_GYWxtaqoI=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.javimetallab.deadmanshot/en-US/icon_QfCNYggJF99iif-snvw4zz7T0O4wnaCXZ_GYWxtaqoI=.png&quot; alt=&quot;DeadManShot icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.javimetallab.deadmanshot&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/javimentallab/DeadManShot&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.javimetallab.deadmanshot/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Scrambled Net — Connect the terminals to the server [F-Droid] [Puzzle Game]</title>
+      <link>https://github.com/JSearra/ScrambledNet-Webapp</link>
+      <guid isPermaLink="false">com.jsearra.scramblednet@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Puzzle Game</category>
+      <enclosure url="https://f-droid.org/repo/com.jsearra.scramblednet/en-US/icon_CtctfG8Y2upPGBrKUmDbMQzNAMSMiogm9HnZDizK3Es=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.jsearra.scramblednet/en-US/icon_CtctfG8Y2upPGBrKUmDbMQzNAMSMiogm9HnZDizK3Es=.png&quot; alt=&quot;Scrambled Net icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.jsearra.scramblednet&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/JSearra/ScrambledNet-Webapp&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.jsearra.scramblednet/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Lalumo — Kids learn music with animal friends, melodies, and puzzles - playful and colorf [F-Droid]</title>
+      <link>https://github.com/Eastcoast-Laboratories/Lalumo</link>
+      <guid isPermaLink="false">com.lalumo.app@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/com.lalumo.app/en-US/icon_LmMzBWIRZAViYtgUgFhZGPb1acmaieBYkw5x_RG1j7M=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.lalumo.app/en-US/icon_LmMzBWIRZAViYtgUgFhZGPb1acmaieBYkw5x_RG1j7M=.png&quot; alt=&quot;Lalumo icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.lalumo.app&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Eastcoast-Laboratories/Lalumo&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.lalumo.app/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>wuDict: Offline MDX Dictionary — Offline dictionaries: MDict, StarDict, DSL, ZIM, Slob. Works in e-book readers [F-Droid] [Translation &amp; Dictionary]</title>
+      <link>https://github.com/wuweidict/wudict</link>
+      <guid isPermaLink="false">com.legbehindneck.wudict@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Translation &amp; Dictionary</category>
+      <enclosure url="https://f-droid.org/repo/com.legbehindneck.wudict/en-US/icon_aQN-4ZJJ_-umBxn3I_ITxAp9Wn3rnwKYUpzi3LGhgFY=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.legbehindneck.wudict/en-US/icon_aQN-4ZJJ_-umBxn3I_ITxAp9Wn3rnwKYUpzi3LGhgFY=.png&quot; alt=&quot;wuDict: Offline MDX Dictionary icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.legbehindneck.wudict&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wuweidict/wudict&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.legbehindneck.wudict/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Naqbu — A Rogue-style ASCII roguelike in Mesopotamian myth, from Eridu down to the Abzu [F-Droid] [Role-Playing Game]</title>
+      <link>https://github.com/lukeslp/naqbu-game</link>
+      <guid isPermaLink="false">com.naqbu.app@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Role-Playing Game</category>
+      <enclosure url="https://f-droid.org/repo/com.naqbu.app/en-US/icon_25-ny68g7jOFc4uHaSEzMF8cfB21ByuNj1h-Re02fZ4=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.naqbu.app/en-US/icon_25-ny68g7jOFc4uHaSEzMF8cfB21ByuNj1h-Re02fZ4=.png&quot; alt=&quot;Naqbu icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.naqbu.app&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/lukeslp/naqbu-game&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.naqbu.app/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Sponka — Notebook, infinite canvas, e-reader and sketchbook in one app [F-Droid] [Note]</title>
+      <link>https://github.com/NeDDy3z/Sponka</link>
+      <guid isPermaLink="false">com.neddy.nnotes@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Note</category>
+      <enclosure url="https://f-droid.org/repo/com.neddy.nnotes/en-US/icon_Col6cAktI3qU2wGPQCluoDXA-g88T97xjrQhgucXVbo=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.neddy.nnotes/en-US/icon_Col6cAktI3qU2wGPQCluoDXA-g88T97xjrQhgucXVbo=.png&quot; alt=&quot;Sponka icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.neddy.nnotes&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/NeDDy3z/Sponka&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.neddy.nnotes/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>NekoSpeak — Read text aloud offline with eight bundled voices [F-Droid] [Text to Speech]</title>
+      <link>https://github.com/siva-sub/NekoSpeak</link>
+      <guid isPermaLink="false">com.nekospeak.tts@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Text to Speech</category>
+      <enclosure url="https://f-droid.org/repo/icons/com.nekospeak.tts.26.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/icons/com.nekospeak.tts.26.png&quot; alt=&quot;NekoSpeak icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.nekospeak.tts&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/siva-sub/NekoSpeak&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.nekospeak.tts/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>GitaVani - Bhagavad Gita — GitaVani is a clean, ad-free reader for the Bhagavad Gita. [F-Droid]</title>
+      <link>https://github.com/nikhilsi/gitavani</link>
+      <guid isPermaLink="false">com.nikhilsi.gitavani@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/com.nikhilsi.gitavani/en-US/icon_3NebpgBhOOiYkX8MJKnkBhZ9u-BqktHbQk54bJaED1I=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.nikhilsi.gitavani/en-US/icon_3NebpgBhOOiYkX8MJKnkBhZ9u-BqktHbQk54bJaED1I=.png&quot; alt=&quot;GitaVani - Bhagavad Gita icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.nikhilsi.gitavani&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/nikhilsi/gitavani&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.nikhilsi.gitavani/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Minimal Primitives — Twenty-eight offline puzzle games, with one-switch play and pointer dwell [F-Droid] [Puzzle Game]</title>
+      <link>https://github.com/lukeslp/minimal-primitives</link>
+      <guid isPermaLink="false">com.oneimpossiblethingatatime.minimalprimitives@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Puzzle Game</category>
+      <enclosure url="https://f-droid.org/repo/com.oneimpossiblethingatatime.minimalprimitives/en-US/icon_kiASURsoHd_Yvo3jnUymmTQbEmUwrS7ZH5cw8QVhSS8=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.oneimpossiblethingatatime.minimalprimitives/en-US/icon_kiASURsoHd_Yvo3jnUymmTQbEmUwrS7ZH5cw8QVhSS8=.png&quot; alt=&quot;Minimal Primitives icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.oneimpossiblethingatatime.minimalprimitives&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/lukeslp/minimal-primitives&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.oneimpossiblethingatatime.minimalprimitives/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>PIM — Please Inconvenience Me — Fight phone addiction by making distracting apps inconvenient [F-Droid] [Digital Wellbeing]</title>
+      <link>https://github.com/PleaseInconvenienceMe/pim</link>
+      <guid isPermaLink="false">com.pleaseinconvenienceme.pim@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Digital Wellbeing</category>
+      <enclosure url="https://f-droid.org/repo/com.pleaseinconvenienceme.pim/en-US/icon_WJlO-289UukgIw6Y7F2nmD3bgzoQvlVLmZ2L8oZ6oBU=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.pleaseinconvenienceme.pim/en-US/icon_WJlO-289UukgIw6Y7F2nmD3bgzoQvlVLmZ2L8oZ6oBU=.png&quot; alt=&quot;PIM — Please Inconvenience Me icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.pleaseinconvenienceme.pim&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/PleaseInconvenienceMe/pim&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.pleaseinconvenienceme.pim/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Peek — Track a package from any carrier on a map, no account needed [F-Droid] [Internet]</title>
+      <link>https://github.com/plhery/peek-delivery-tracker</link>
+      <guid isPermaLink="false">com.plhery.peekdeliverytracker@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Internet</category>
+      <enclosure url="https://f-droid.org/repo/com.plhery.peekdeliverytracker/en-US/icon_OZRhbt438EdARVlNNZiNnpUJs1CHQrLan9cD3H1fMnM=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.plhery.peekdeliverytracker/en-US/icon_OZRhbt438EdARVlNNZiNnpUJs1CHQrLan9cD3H1fMnM=.png&quot; alt=&quot;Peek icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.plhery.peekdeliverytracker&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; AGPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/plhery/peek-delivery-tracker&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.plhery.peekdeliverytracker/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Color Stack: Logic Block Sort — Push, shift, and remember hidden colors in this minimalist logic sort puzzle! [F-Droid] [Casual Game]</title>
+      <link>https://github.com/sidhant947/ColorStack</link>
+      <guid isPermaLink="false">com.sidhant.colorstack@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Casual Game</category>
+      <category>Puzzle Game</category>
+      <enclosure url="https://f-droid.org/repo/com.sidhant.colorstack/en-US/icon_fVRa1bCdj14b_b6rqfHGpOV4XXpeP7ZCTwc8I3IBnVA=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.sidhant.colorstack/en-US/icon_fVRa1bCdj14b_b6rqfHGpOV4XXpeP7ZCTwc8I3IBnVA=.png&quot; alt=&quot;Color Stack: Logic Block Sort icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.sidhant.colorstack&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/sidhant947/ColorStack&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.sidhant.colorstack/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Goose: Tap &amp; Fly Arcade — Tap to flap your wings, dodge tricky pipes, and beat your high score! [F-Droid] [Casual Game]</title>
+      <link>https://github.com/sidhant947/Goose</link>
+      <guid isPermaLink="false">com.sidhant.goose@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Casual Game</category>
+      <enclosure url="https://f-droid.org/repo/com.sidhant.goose/en-US/icon_CSwd6C_bVetOJ2a7bdWsZ_fzmLwoQoX2U_M9Db3wCnY=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.sidhant.goose/en-US/icon_CSwd6C_bVetOJ2a7bdWsZ_fzmLwoQoX2U_M9Db3wCnY=.png&quot; alt=&quot;Goose: Tap &amp; Fly Arcade icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.sidhant.goose&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/sidhant947/Goose&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.sidhant.goose/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Mewori — Offline daily planner, reminder manager, and personal memory diary. [F-Droid] [Calendar &amp; Agenda]</title>
+      <link>https://github.com/tempestian/Mewori</link>
+      <guid isPermaLink="false">com.tempestian.mewori@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Calendar &amp; Agenda</category>
+      <category>Task</category>
+      <category>Writing</category>
+      <enclosure url="https://f-droid.org/repo/com.tempestian.mewori/en-US/icon_NMJ8Zy6hnxvFh--s2vLTcmlZoW8K07uUzCz1HzywE_s=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.tempestian.mewori/en-US/icon_NMJ8Zy6hnxvFh--s2vLTcmlZoW8K07uUzCz1HzywE_s=.png&quot; alt=&quot;Mewori icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.tempestian.mewori&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/tempestian/Mewori&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.tempestian.mewori/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Metronome — Metronome app for playing repeated rhythms at different speeds. [F-Droid]</title>
+      <link>https://codeberg.org/thetwom/metronome</link>
+      <guid isPermaLink="false">de.moekadu.metronomenext@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/de.moekadu.metronomenext/en-US/icon_VHuq_ak5MsRRVXHYrVWtv0jMerE2vOb1gnu0qZWEfqg=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/de.moekadu.metronomenext/en-US/icon_VHuq_ak5MsRRVXHYrVWtv0jMerE2vOb1gnu0qZWEfqg=.png&quot; alt=&quot;Metronome icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.moekadu.metronomenext&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://codeberg.org/thetwom/metronome&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/de.moekadu.metronomenext/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Barakah — Prayer times, Qibla, Quran, duas, Hijri calendar - offline [F-Droid] [Religion]</title>
+      <link>https://github.com/ismo-lab/barakah</link>
+      <guid isPermaLink="false">dev.barakah.app@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Religion</category>
+      <enclosure url="https://f-droid.org/repo/dev.barakah.app/en-US/icon_YMhAvJUdZPZph5MPSlb6dAms8XD-TiFbdZRdtjGFUao=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/dev.barakah.app/en-US/icon_YMhAvJUdZPZph5MPSlb6dAms8XD-TiFbdZRdtjGFUao=.png&quot; alt=&quot;Barakah icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;dev.barakah.app&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/ismo-lab/barakah&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/dev.barakah.app/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>engender: transition journal — Small entries, big picture [F-Droid] [Health Manager]</title>
+      <link>https://github.com/engender-app/engender</link>
+      <guid isPermaLink="false">dev.engender.app@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Health Manager</category>
+      <category>Writing</category>
+      <enclosure url="https://f-droid.org/repo/dev.engender.app/en-US/icon_jX7WcyZvsK0feLp2Sww0PoQzi5pQpIO7SsWP61Xa4Us=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/dev.engender.app/en-US/icon_jX7WcyZvsK0feLp2Sww0PoQzi5pQpIO7SsWP61Xa4Us=.png&quot; alt=&quot;engender: transition journal icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;dev.engender.app&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/engender-app/engender&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/dev.engender.app/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Notificapp — Automate and extract data from your notifications, entirely on-device. [F-Droid] [Notification]</title>
+      <link>https://github.com/gaferneira/notificapp</link>
+      <guid isPermaLink="false">dev.gaferneira.notificapp@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Notification</category>
+      <category>System</category>
+      <enclosure url="https://f-droid.org/repo/dev.gaferneira.notificapp/en-US/icon_3WUU0MTDm7ZXaD2ySHuxEl2y-RcumspaEKCUos8GHnY=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/dev.gaferneira.notificapp/en-US/icon_3WUU0MTDm7ZXaD2ySHuxEl2y-RcumspaEKCUos8GHnY=.png&quot; alt=&quot;Notificapp icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;dev.gaferneira.notificapp&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/gaferneira/notificapp&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/dev.gaferneira.notificapp/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>LocalType — Offline keyboard with local predictions, accents, IPA and undoable corrections [F-Droid] [Keyboard &amp; IME]</title>
+      <link>https://github.com/lukeslp/localtype-android</link>
+      <guid isPermaLink="false">dev.localtype.keyboard.fdroid@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Keyboard &amp; IME</category>
+      <category>System</category>
+      <enclosure url="https://f-droid.org/repo/dev.localtype.keyboard.fdroid/en-US/icon_M395zymghDrEku26a1nDc-BDhLsX7wIIDhQ_STAktic=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/dev.localtype.keyboard.fdroid/en-US/icon_M395zymghDrEku26a1nDc-BDhLsX7wIIDhQ_STAktic=.png&quot; alt=&quot;LocalType icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;dev.localtype.keyboard.fdroid&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/lukeslp/localtype-android&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/dev.localtype.keyboard.fdroid/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>IBD Journal — Private Crohn's/colitis diary: symptoms, treatments, labs. Data stays local. [F-Droid] [Health Manager]</title>
+      <link>https://github.com/Djef0o/IBD_Journal</link>
+      <guid isPermaLink="false">fr.ibdjournal.app@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Health Manager</category>
+      <enclosure url="https://f-droid.org/assets/fdroid-logo_bfHl7nsLHOUQxzdU8-rGIhn4bAgl6z7k2mA3fWoCyT4=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/assets/fdroid-logo_bfHl7nsLHOUQxzdU8-rGIhn4bAgl6z7k2mA3fWoCyT4=.png&quot; alt=&quot;IBD Journal icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;fr.ibdjournal.app&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; AGPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Djef0o/IBD_Journal&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/fr.ibdjournal.app/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>SocksTun — A simple and lightweight VPN over socks5 proxy (tun2socks) [F-Droid]</title>
+      <link>https://github.com/heiher/sockstun</link>
+      <guid isPermaLink="false">hev.sockstun@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/hev.sockstun/en-US/icon_aIwwRaDhdrtjVY4TUA6Q8iNiXMX06bBYVTOfYXomFpU=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/hev.sockstun/en-US/icon_aIwwRaDhdrtjVY4TUA6Q8iNiXMX06bBYVTOfYXomFpU=.png&quot; alt=&quot;SocksTun icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;hev.sockstun&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/heiher/sockstun&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/hev.sockstun/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>CassetteCat — Privacy-first music player for local media and self-hosted streaming [F-Droid] [Local Media Player]</title>
+      <link>https://github.com/samyyy2311/CassetteCat</link>
+      <guid isPermaLink="false">in.caffeinelabs.cassettecat@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Local Media Player</category>
+      <category>Online Media Player</category>
+      <enclosure url="https://f-droid.org/repo/in.caffeinelabs.cassettecat/en-US/icon_g0XfPtKb8fSPptRSyZzzaojmJxP9MWS-6wMJXCRP9wc=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/in.caffeinelabs.cassettecat/en-US/icon_g0XfPtKb8fSPptRSyZzzaojmJxP9MWS-6wMJXCRP9wc=.png&quot; alt=&quot;CassetteCat icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;in.caffeinelabs.cassettecat&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/samyyy2311/CassetteCat&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/in.caffeinelabs.cassettecat/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>PaperCraft — Local-first handwriting notebook and PDF studio built in pure Rust. [F-Droid] [Draw]</title>
+      <link>https://github.com/Alyx-Labs/papercraft</link>
+      <guid isPermaLink="false">ink.papercraft.app@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Draw</category>
+      <enclosure url="https://f-droid.org/repo/ink.papercraft.app/en-US/icon_eKcTlcpCQmACTZFkaNEPPUbfh18j_he9pjFdW4QoL08=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/ink.papercraft.app/en-US/icon_eKcTlcpCQmACTZFkaNEPPUbfh18j_he9pjFdW4QoL08=.png&quot; alt=&quot;PaperCraft icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;ink.papercraft.app&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Alyx-Labs/papercraft&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/ink.papercraft.app/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Arkitekturo – Viollet-le-Duc — Medieval architecture with Viollet-le-Duc: his words and drawings, offline [F-Droid] [Reading]</title>
+      <link>https://github.com/kotchwane/Arkitekturo</link>
+      <guid isPermaLink="false">io.github.kotchwane.arkitekturo@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Reading</category>
+      <category>Science &amp; Education</category>
+      <enclosure url="https://f-droid.org/repo/io.github.kotchwane.arkitekturo/en-US/icon_irFQvYS73U7TcU4Id4MPtqYc6NSah003sCihy78FPT4=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/io.github.kotchwane.arkitekturo/en-US/icon_irFQvYS73U7TcU4Id4MPtqYc6NSah003sCihy78FPT4=.png&quot; alt=&quot;Arkitekturo – Viollet-le-Duc icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.github.kotchwane.arkitekturo&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/kotchwane/Arkitekturo&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.github.kotchwane.arkitekturo/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Glosso — Language course that measures your pronunciation, sound by sound [F-Droid] [Science &amp; Education]</title>
+      <link>https://github.com/IgnacioLD/glosso</link>
+      <guid isPermaLink="false">me.shirobyte42.glosso@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Science &amp; Education</category>
+      <enclosure url="https://f-droid.org/assets/fdroid-logo_bfHl7nsLHOUQxzdU8-rGIhn4bAgl6z7k2mA3fWoCyT4=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/assets/fdroid-logo_bfHl7nsLHOUQxzdU8-rGIhn4bAgl6z7k2mA3fWoCyT4=.png&quot; alt=&quot;Glosso icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;me.shirobyte42.glosso&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; AGPL-3.0-or-later&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/IgnacioLD/glosso&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/me.shirobyte42.glosso/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>DevQS — Tired of banking and other financial apps whining that Developer Options is on? [F-Droid]</title>
+      <link>https://github.com/louie-velarde/DevQS</link>
+      <guid isPermaLink="false">me.velc.devqs@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/me.velc.devqs/en-US/icon_bpyX2iC_LAVwQ-4bKmhJznl7t-YRTt_G4WsxxmlXqe0=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/me.velc.devqs/en-US/icon_bpyX2iC_LAVwQ-4bKmhJznl7t-YRTt_G4WsxxmlXqe0=.png&quot; alt=&quot;DevQS icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;me.velc.devqs&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/louie-velarde/DevQS&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/me.velc.devqs/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>SwatchIt — Manage your knitted swatches [F-Droid]</title>
+      <link>https://codeberg.org/katharinad/SwatchIt</link>
+      <guid isPermaLink="false">net.damschen.swatchit@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/net.damschen.swatchit/en-US/icon_yGAr7p_CpcjCJiGWKeMCZqu8oa84eDqgz5uM8VfPSbI=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/net.damschen.swatchit/en-US/icon_yGAr7p_CpcjCJiGWKeMCZqu8oa84eDqgz5uM8VfPSbI=.png&quot; alt=&quot;SwatchIt icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;net.damschen.swatchit&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://codeberg.org/katharinad/SwatchIt&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/net.damschen.swatchit/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Smoke — Echo communications through Android. [F-Droid]</title>
+      <link>https://github.com/textbrowser/smoke</link>
+      <guid isPermaLink="false">org.purple.smoke@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/org.purple.smoke/en-US/icon_df-D2zJ1SdpIJ0eMUkiBQYvRQZkeRgp3fXI9LpS6ERY=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/org.purple.smoke/en-US/icon_df-D2zJ1SdpIJ0eMUkiBQYvRQZkeRgp3fXI9LpS6ERY=.png&quot; alt=&quot;Smoke icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.purple.smoke&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/textbrowser/smoke&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.purple.smoke/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>SmokeStack — The fiery companion of Smoke. [F-Droid]</title>
+      <link>https://github.com/textbrowser/smokestack</link>
+      <guid isPermaLink="false">org.purple.smokestack@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/org.purple.smokestack/en-US/icon_YZf8y44Wnd6ro8GeQD5Mhde0C0oWj9pyYyzWdGIDEkg=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/org.purple.smokestack/en-US/icon_YZf8y44Wnd6ro8GeQD5Mhde0C0oWj9pyYyzWdGIDEkg=.png&quot; alt=&quot;SmokeStack icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.purple.smokestack&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/textbrowser/smokestack&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.purple.smokestack/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Phocid — A modern offline music player with familiar designs [F-Droid]</title>
+      <link>https://github.com/tjysunset/phocid</link>
+      <guid isPermaLink="false">org.sunsetware.phocid@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/org.sunsetware.phocid/en-US/icon_Kc6MIYA3id_sPmib5qsQzDgFDkAJlJp9Y2isd2K6mLg=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/org.sunsetware.phocid/en-US/icon_Kc6MIYA3id_sPmib5qsQzDgFDkAJlJp9Y2isd2K6mLg=.png&quot; alt=&quot;Phocid icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.sunsetware.phocid&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/tjysunset/phocid&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.sunsetware.phocid/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Como — Games that add knowledge to Wikidata and other Wikimedia projects [F-Droid] [Educational Game]</title>
+      <link>https://gitlab.wikimedia.org/kristbaum/como</link>
+      <guid isPermaLink="false">org.toolforge.como@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Educational Game</category>
+      <category>Science &amp; Education</category>
+      <enclosure url="https://f-droid.org/repo/org.toolforge.como/en-US/icon_33ZmTF3dxGRAJoAtBbtKqy65f-vgZHJ6hEhL7xfZ2eQ=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/org.toolforge.como/en-US/icon_33ZmTF3dxGRAJoAtBbtKqy65f-vgZHJ6hEhL7xfZ2eQ=.png&quot; alt=&quot;Como icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.toolforge.como&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://gitlab.wikimedia.org/kristbaum/como&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.toolforge.como/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>ViBRo Navigator — Offline GPS navigation with vibration guidance and BRouter routes [F-Droid] [Navigation]</title>
+      <link>https://github.com/damianofalcioni/ViBRo-Navigator</link>
+      <guid isPermaLink="false">vibro.navigator.foss@fdroid</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <category>Navigation</category>
+      <enclosure url="https://f-droid.org/repo/vibro.navigator.foss/en-US/icon_kKSmGy5-N3DJmweXjB--3HojBabn3D9yFAFmrZ8E5uw=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/vibro.navigator.foss/en-US/icon_kKSmGy5-N3DJmweXjB--3HojBabn3D9yFAFmrZ8E5uw=.png&quot; alt=&quot;ViBRo Navigator icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;vibro.navigator.foss&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/damianofalcioni/ViBRo-Navigator&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/vibro.navigator.foss/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Library App VideLibri — Renews books borrowed from libraries and searchs in OPACs [IzzyOnDroid]</title>
+      <link>https://github.com/benibela/videlibri</link>
+      <guid isPermaLink="false">de.benibela.videlibri@izzy</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/de.benibela.videlibri/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/de.benibela.videlibri/en-US/icon.png&quot; alt=&quot;Library App VideLibri icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.benibela.videlibri&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/benibela/videlibri&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/de.benibela.videlibri&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Indicators Whitelist — hide the status bar privacy indicators for selected apps on Android 13+ [IzzyOnDroid]</title>
+      <link>https://github.com/gilbsgilbs/IndicatorsWhitelist</link>
+      <guid isPermaLink="false">fr.netstat.locationindicatorwhitelist@izzy</guid>
+      <pubDate>Mon, 14 Dec 2026 02:57:00 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/fr.netstat.locationindicatorwhitelist/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/fr.netstat.locationindicatorwhitelist/en-US/icon.png&quot; alt=&quot;Indicators Whitelist icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;fr.netstat.locationindicatorwhitelist&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/gilbsgilbs/IndicatorsWhitelist&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/fr.netstat.locationindicatorwhitelist&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
     <item>
       <title>PAssist — On-call assistant for SMS-based alarm systems [IzzyOnDroid]</title>
       <link>https://github.com/frimtec/pikett-assist</link>
@@ -6052,571 +6626,6 @@
 &lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;dev.cremin.mergejo&lt;/code&gt;&lt;br/&gt;
 ⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://cremin.dev/jonathan/mergejo&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/dev.cremin.mergejo/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>LARGE TEXT — Quickly display large text [F-Droid] [Writing]</title>
-      <link>https://github.com/jan-mate/large-text</link>
-      <guid isPermaLink="false">dev.safi.largetext@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>Writing</category>
-      <enclosure url="https://f-droid.org/repo/dev.safi.largetext/en-US/icon_84Lrml2IOluccGMoom8qqfsOsktu4QTXUjDl-Phu9-o=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/dev.safi.largetext/en-US/icon_84Lrml2IOluccGMoom8qqfsOsktu4QTXUjDl-Phu9-o=.png&quot; alt=&quot;LARGE TEXT icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;dev.safi.largetext&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/jan-mate/large-text&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/dev.safi.largetext/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Vulcan — A full-featured home screen with no internet access, ads or trackers [F-Droid] [Launcher]</title>
-      <link>https://github.com/krishnanunnir/vulcan-launcher</link>
-      <guid isPermaLink="false">dev.vulcanlauncher@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>Launcher</category>
-      <enclosure url="https://f-droid.org/repo/dev.vulcanlauncher/en-US/icon_6t4yy6cVpuGNO0uHdF9Ok3mHZhT8xOCaVrMZLjQ4PeM=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/dev.vulcanlauncher/en-US/icon_6t4yy6cVpuGNO0uHdF9Ok3mHZhT8xOCaVrMZLjQ4PeM=.png&quot; alt=&quot;Vulcan icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;dev.vulcanlauncher&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/krishnanunnir/vulcan-launcher&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/dev.vulcanlauncher/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Prochain train — Real-time departures at the Paris-region stops you follow (French only) [F-Droid] [Public Transport]</title>
-      <link>https://git.fabian.xn--laptre-kxa.eu/fabian/ProchainTrain</link>
-      <guid isPermaLink="false">eu.lapotre.prochaintrain@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>Public Transport</category>
-      <enclosure url="https://f-droid.org/repo/eu.lapotre.prochaintrain/en-US/icon_5OhTIQrn_B4e3rzNL5V7ha2aVszsLUH7oblfwm6QaBc=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/eu.lapotre.prochaintrain/en-US/icon_5OhTIQrn_B4e3rzNL5V7ha2aVszsLUH7oblfwm6QaBc=.png&quot; alt=&quot;Prochain train icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;eu.lapotre.prochaintrain&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://git.fabian.xn--laptre-kxa.eu/fabian/ProchainTrain&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/eu.lapotre.prochaintrain/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Circle to Share — Crop and share a screenshot from anywhere; nothing is saved unless you ask. [F-Droid] [Graphics]</title>
-      <link>https://github.com/Woshicado/circle-to-share</link>
-      <guid isPermaLink="false">eu.woshicado.circletoshare@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>Graphics</category>
-      <category>System</category>
-      <enclosure url="https://f-droid.org/repo/eu.woshicado.circletoshare/en-US/icon_sTaUloEtRqr-adk8_qkgMqR6eTqzWw1n9FjBDGx7134=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/eu.woshicado.circletoshare/en-US/icon_sTaUloEtRqr-adk8_qkgMqR6eTqzWw1n9FjBDGx7134=.png&quot; alt=&quot;Circle to Share icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;eu.woshicado.circletoshare&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/Woshicado/circle-to-share&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/eu.woshicado.circletoshare/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>GlucoWatch — Dexcom or Nightscout glucose, chart and forecast on a Wear OS watch [F-Droid] [Sports &amp; Health]</title>
-      <link>https://github.com/GlucoseDAO/glucowatch</link>
-      <guid isPermaLink="false">io.github.antonkulaga.glucowatch@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>Sports &amp; Health</category>
-      <enclosure url="https://f-droid.org/repo/io.github.antonkulaga.glucowatch/en-US/icon_eMo6mkErtAN52AtgMjoy1Gwe7rxqMJB_TFjMWUtFBGE=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/io.github.antonkulaga.glucowatch/en-US/icon_eMo6mkErtAN52AtgMjoy1Gwe7rxqMJB_TFjMWUtFBGE=.png&quot; alt=&quot;GlucoWatch icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.github.antonkulaga.glucowatch&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/GlucoseDAO/glucowatch&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.github.antonkulaga.glucowatch/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>DigitalValut Logos — Encrypted peer-to-peer chat and calls. No account, no server, no phone number. [F-Droid] [Messaging]</title>
-      <link>https://github.com/digitalvalut/logos-protocol</link>
-      <guid isPermaLink="false">io.github.digitalvalut.logos@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>Messaging</category>
-      <category>Voice &amp; Video Chat</category>
-      <enclosure url="https://f-droid.org/repo/io.github.digitalvalut.logos/en-US/icon_Ni6aKB0J9fD2Nulk2hr-zGi3urdkXLxwO5XZwTjo6Mk=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/io.github.digitalvalut.logos/en-US/icon_Ni6aKB0J9fD2Nulk2hr-zGi3urdkXLxwO5XZwTjo6Mk=.png&quot; alt=&quot;DigitalValut Logos icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.github.digitalvalut.logos&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/digitalvalut/logos-protocol&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.github.digitalvalut.logos/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>RadioScout — Free worldwide radio player. No accounts, no tracking [F-Droid] [Radio]</title>
-      <link>https://github.com/Double77x/radioscout</link>
-      <guid isPermaLink="false">io.github.double77x.radioscout@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>Radio</category>
-      <enclosure url="https://f-droid.org/repo/io.github.double77x.radioscout/en-US/icon_ilo2Mcw_r5IvFKLa51VBOhSWNInkOLkDuKWUEn7-uJE=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/io.github.double77x.radioscout/en-US/icon_ilo2Mcw_r5IvFKLa51VBOhSWNInkOLkDuKWUEn7-uJE=.png&quot; alt=&quot;RadioScout icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.github.double77x.radioscout&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/Double77x/radioscout&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.github.double77x.radioscout/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Custom RR: ROMs &amp;amp; Recovery — Custom ROMs, recoveries &amp;amp; Treble GSIs for your Android, all in one catalog. [F-Droid]</title>
-      <link>https://github.com/monsiu/Custom-RR</link>
-      <guid isPermaLink="false">io.github.monsiu.custom_rr@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/io.github.monsiu.custom_rr/en-US/icon_oHuWR6MySZ7VlR56TwUrBZyajgH6u3wm3f_UP0iqxfM=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/io.github.monsiu.custom_rr/en-US/icon_oHuWR6MySZ7VlR56TwUrBZyajgH6u3wm3f_UP0iqxfM=.png&quot; alt=&quot;Custom RR: ROMs &amp;amp; Recovery icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.github.monsiu.custom_rr&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/monsiu/Custom-RR&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.github.monsiu.custom_rr/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Momiji — Unofficial Remote Play: play your PS5 or PS4 on Android, at home and away [F-Droid] [Multimedia]</title>
-      <link>https://github.com/yazanj082/momiji</link>
-      <guid isPermaLink="false">io.github.yazanj082.momiji@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>Multimedia</category>
-      <category>Remote Access</category>
-      <enclosure url="https://f-droid.org/repo/io.github.yazanj082.momiji/en-US/icon_UMHrdNz4wfQYIYC1VtPV1r9cahqUdHdEyE-VSbp6TrI=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/io.github.yazanj082.momiji/en-US/icon_UMHrdNz4wfQYIYC1VtPV1r9cahqUdHdEyE-VSbp6TrI=.png&quot; alt=&quot;Momiji icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.github.yazanj082.momiji&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; AGPL-3.0-only&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/yazanj082/momiji&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.github.yazanj082.momiji/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Magnolie Notes — Local notes and tasks with encrypted sharing to Magnolie Organizer [F-Droid] [Note]</title>
-      <link>https://github.com/maik3531/Magnolie-Organizer</link>
-      <guid isPermaLink="false">io.gitlab.maik3531.magnolienotes@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>Note</category>
-      <category>Task</category>
-      <enclosure url="https://f-droid.org/repo/io.gitlab.maik3531.magnolienotes/en-US/icon_Z6gqHNjiQuu9FyRsnos101_WXe_59kmrNai8OmQ83fc=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/io.gitlab.maik3531.magnolienotes/en-US/icon_Z6gqHNjiQuu9FyRsnos101_WXe_59kmrNai8OmQ83fc=.png&quot; alt=&quot;Magnolie Notes icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.gitlab.maik3531.magnolienotes&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/maik3531/Magnolie-Organizer&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.gitlab.maik3531.magnolienotes/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>KnightLoader — Remote control for the KnightLoader download manager you host yourself. [F-Droid] [Download]</title>
-      <link>https://github.com/junkerderprovinz/knightloader</link>
-      <guid isPermaLink="false">knightloader.halleluja.design@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>Download</category>
-      <enclosure url="https://f-droid.org/repo/knightloader.halleluja.design/en-US/icon_F1xYUHNBAIwWPHpz-4r2MG_5iCJzvOCyYpEwTeSUH1I=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/knightloader.halleluja.design/en-US/icon_F1xYUHNBAIwWPHpz-4r2MG_5iCJzvOCyYpEwTeSUH1I=.png&quot; alt=&quot;KnightLoader icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;knightloader.halleluja.design&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; AGPL-3.0-only&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/junkerderprovinz/knightloader&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/knightloader.halleluja.design/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Ygg Proxy — SOCKS5/HTTP proxies into the Yggdrasil mesh — no VPN, no root [F-Droid] [VPN &amp; Proxy]</title>
-      <link>https://git.homodian.net/Sapiens_homo/yggproxy</link>
-      <guid isPermaLink="false">net.homodian.yggproxy@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>VPN &amp; Proxy</category>
-      <enclosure url="https://f-droid.org/repo/net.homodian.yggproxy/en-US/icon_VZmfNUusCACl6S2vYCl-nAr-rDgkGmHQhrk1JhmW03A=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/net.homodian.yggproxy/en-US/icon_VZmfNUusCACl6S2vYCl-nAr-rDgkGmHQhrk1JhmW03A=.png&quot; alt=&quot;Ygg Proxy icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;net.homodian.yggproxy&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; AGPL-3.0-only&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://git.homodian.net/Sapiens_homo/yggproxy&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/net.homodian.yggproxy/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Marxist Reader — Offline-first Android reader for Marxist articles, publications, and e-books. [F-Droid] [Reading]</title>
-      <link>https://github.com/dhilipmpms/MarxistReader</link>
-      <guid isPermaLink="false">org.cpimtn.marxist.android@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>Reading</category>
-      <category>Science &amp; Education</category>
-      <enclosure url="https://f-droid.org/repo/icons/org.cpimtn.marxist.android.6.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/icons/org.cpimtn.marxist.android.6.png&quot; alt=&quot;Marxist Reader icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.cpimtn.marxist.android&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/dhilipmpms/MarxistReader&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.cpimtn.marxist.android/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Torrents Digger — Dig Torrents from Internet. [F-Droid]</title>
-      <link>https://gitlab.com/ForTheCommunity/torrentsdigger</link>
-      <guid isPermaLink="false">org.forthecommunity.torrentsdigger@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/org.forthecommunity.torrentsdigger/en-US/icon_jqZAxLzfiUjcuYaKi1E7HjPdNjekPI-meFcRRcWFuHQ=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/org.forthecommunity.torrentsdigger/en-US/icon_jqZAxLzfiUjcuYaKi1E7HjPdNjekPI-meFcRRcWFuHQ=.png&quot; alt=&quot;Torrents Digger icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.forthecommunity.torrentsdigger&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://gitlab.com/ForTheCommunity/torrentsdigger&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.forthecommunity.torrentsdigger/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Presence Publisher — This free open-source app regularly publishes to a configurable MQTT topic whenever connected to a given Wi-Fi network or in proximity to a Bluetooth beacon. [F-Droid]</title>
-      <link>https://github.com/ostrya/PresencePublisher</link>
-      <guid isPermaLink="false">org.ostrya.presencepublisher@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/org.ostrya.presencepublisher/en-US/icon_nSKxAlLAD-o4d62aQcn-c3WnMk9CrRPUYEiv8TI9WtM=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/org.ostrya.presencepublisher/en-US/icon_nSKxAlLAD-o4d62aQcn-c3WnMk9CrRPUYEiv8TI9WtM=.png&quot; alt=&quot;Presence Publisher icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.ostrya.presencepublisher&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/ostrya/PresencePublisher&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.ostrya.presencepublisher/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>清正学園将棋部 — Offline Shogi with an AlphaZero-style AI and eight opponents. [F-Droid] [Board Game]</title>
-      <link>https://github.com/hiroshiyui/SeiShinGakuen_ShougiBu</link>
-      <guid isPermaLink="false">org.seishingakuen.shougibu@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>Board Game</category>
-      <enclosure url="https://f-droid.org/repo/org.seishingakuen.shougibu/en-US/icon_zaQ0x8oX1S3B8_NnDp8FNObXN5tsgWOTuMCX5lS91sY=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/org.seishingakuen.shougibu/en-US/icon_zaQ0x8oX1S3B8_NnDp8FNObXN5tsgWOTuMCX5lS91sY=.png&quot; alt=&quot;清正学園将棋部 icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.seishingakuen.shougibu&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/hiroshiyui/SeiShinGakuen_ShougiBu&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.seishingakuen.shougibu/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Palette-Cycle — Live Wallpaper with art from Mark Ferrari and Joseph Huckaby&amp;x27;s Canvas Cycle Demo [F-Droid]</title>
-      <link>https://github.com/ManApart/palette-cycle</link>
-      <guid isPermaLink="false">rak.pixellwp@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/icons/rak.pixellwp.13.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/icons/rak.pixellwp.13.png&quot; alt=&quot;Palette-Cycle icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;rak.pixellwp&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/ManApart/palette-cycle&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/rak.pixellwp/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>ro.scripca.xlog2 [F-Droid]</title>
-      <link>https://f-droid.org/packages/ro.scripca.xlog2/</link>
-      <guid isPermaLink="false">ro.scripca.xlog2@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/icons/ro.scripca.xlog2.61000.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/icons/ro.scripca.xlog2.61000.png&quot; alt=&quot;ro.scripca.xlog2 icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;ro.scripca.xlog2&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://f-droid.org/packages/ro.scripca.xlog2/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>DCC++Throttle — Application to drive DCC-EX command station via Bluetooth [F-Droid]</title>
-      <link>https://github.com/Aleksandr-ru/dccppthrottle</link>
-      <guid isPermaLink="false">ru.aleksandr.dccppthrottle@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/ru.aleksandr.dccppthrottle/en-US/icon___4qhUEDMudReCs_cERbfWf3vSmypLBkram0ELebPaU=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/ru.aleksandr.dccppthrottle/en-US/icon___4qhUEDMudReCs_cERbfWf3vSmypLBkram0ELebPaU=.png&quot; alt=&quot;DCC++Throttle icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;ru.aleksandr.dccppthrottle&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/Aleksandr-ru/dccppthrottle&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/ru.aleksandr.dccppthrottle/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Lorien — Infinite canvas drawing, note-taking, and sketching tool [F-Droid] [Draw]</title>
-      <link>https://github.com/germaz-studio/lorien</link>
-      <guid isPermaLink="false">studio.germaz.lorien@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>Draw</category>
-      <category>Graphics</category>
-      <category>Note</category>
-      <enclosure url="https://f-droid.org/repo/studio.germaz.lorien/en-US/icon_TB6ci4rtqGSSN-J-CtqvW3GK1ceW6bn7qVYSbkij4XA=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/studio.germaz.lorien/en-US/icon_TB6ci4rtqGSSN-J-CtqvW3GK1ceW6bn7qVYSbkij4XA=.png&quot; alt=&quot;Lorien icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;studio.germaz.lorien&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/germaz-studio/lorien&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/studio.germaz.lorien/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Print(Notes) — A cross-platform markdown notes app inspired by Google Keep and Obsidian [IzzyOnDroid]</title>
-      <link>https://github.com/RoBoT095/printnotes</link>
-      <guid isPermaLink="false">com.printnotes.printnotes@izzy</guid>
-      <pubDate>Tue, 03 Nov 2026 22:42:15 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.printnotes.printnotes/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.printnotes.printnotes/en-US/icon.png&quot; alt=&quot;Print(Notes) icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.printnotes.printnotes&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/RoBoT095/printnotes&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.printnotes.printnotes&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Translate You — Privacy focused translator app built with MD3 [IzzyOnDroid]</title>
-      <link>https://github.com/you-apps/TranslateYou</link>
-      <guid isPermaLink="false">com.bnyro.translate@izzy</guid>
-      <pubDate>Tue, 03 Nov 2026 00:12:42 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.bnyro.translate/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.bnyro.translate/en-US/icon.png&quot; alt=&quot;Translate You icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.bnyro.translate&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/you-apps/TranslateYou&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.bnyro.translate&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Tyr - P2P Email — True P2P email and built-in chat over Yggdrasil network. No central servers. [IzzyOnDroid]</title>
-      <link>https://github.com/JB-SelfCompany/Tyr</link>
-      <guid isPermaLink="false">com.jbselfcompany.tyr@izzy</guid>
-      <pubDate>Tue, 03 Nov 2026 00:12:42 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.jbselfcompany.tyr/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.jbselfcompany.tyr/en-US/icon.png&quot; alt=&quot;Tyr - P2P Email icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.jbselfcompany.tyr&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/JB-SelfCompany/Tyr&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.jbselfcompany.tyr&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Traffic Light — Track your network and data usage with privacy [IzzyOnDroid] [Internet]</title>
-      <link>https://github.com/leekleak/traffic-light</link>
-      <guid isPermaLink="false">com.leekleak.trafficlight.lite@izzy</guid>
-      <pubDate>Tue, 03 Nov 2026 00:12:42 +0000</pubDate>
-      <category>Internet</category>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.leekleak.trafficlight.lite/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.leekleak.trafficlight.lite/en-US/icon.png&quot; alt=&quot;Traffic Light icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.leekleak.trafficlight.lite&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/leekleak/traffic-light&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.leekleak.trafficlight.lite&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>BBQ Timer — A combined interval timer/stopwatch that works on the lock screen [IzzyOnDroid]</title>
-      <link>https://github.com/1fish2/BBQTimer</link>
-      <guid isPermaLink="false">com.onefishtwo.bbqtimer@izzy</guid>
-      <pubDate>Tue, 03 Nov 2026 00:12:42 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.onefishtwo.bbqtimer/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.onefishtwo.bbqtimer/en-US/icon.png&quot; alt=&quot;BBQ Timer icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.onefishtwo.bbqtimer&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/1fish2/BBQTimer&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.onefishtwo.bbqtimer&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Pulse — Redirect calls to Signal, Telegram, Threema, or WhatsApp.Features:Material You designTiny size, about 3MiB!Popup with cancel optionToggle per-service supportRedirection only on Wi-Fi/DataAllowlist specific contactsChange per-service priorityCustomize popup position, animation, and durationDetects other calling apps in your contactsRegex contact filterAnd more!Supports:SignalTelegramThreemaWhatsAppOther apps can be now added aswell!Permissions required:CALLPHONE - initiate calls via messengerREADCONTACTS - check contact compatibilityREADPHONENUMBERS - detect outgoing callSYSTEMALERTWINDOW - show popup overlay (optional)ACCESSNETWORKSTATE - check connectivityINTERNET - check connectivity and verify donatesAll permissions except SYSTEMALERTWINDOW are required. [IzzyOnDroid]</title>
-      <link>https://weforge.xyz/partisan/Pulse</link>
-      <guid isPermaLink="false">partisan.weforge.xyz.pulse@izzy</guid>
-      <pubDate>Tue, 03 Nov 2026 00:12:42 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/partisan.weforge.xyz.pulse/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/partisan.weforge.xyz.pulse/en-US/icon.png&quot; alt=&quot;Pulse icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;partisan.weforge.xyz.pulse&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://weforge.xyz/partisan/Pulse&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/partisan.weforge.xyz.pulse&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Zood Location — Securely share your location with your loved ones. [IzzyOnDroid]</title>
-      <link>https://github.com/zood/george</link>
-      <guid isPermaLink="false">xyz.zood.george@izzy</guid>
-      <pubDate>Tue, 03 Nov 2026 00:12:42 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/xyz.zood.george/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/xyz.zood.george/en-US/icon.png&quot; alt=&quot;Zood Location icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;xyz.zood.george&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/zood/george&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/xyz.zood.george&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>CarrierPony — Private PGP messenger. End-to-end encrypted chat and file transfer, no account. [F-Droid] [Messaging]</title>
-      <link>https://github.com/norsehorse-dev/CarrierPonyAndroid</link>
-      <guid isPermaLink="false">com.carrierpony.app@fdroid</guid>
-      <pubDate>Mon, 02 Nov 2026 14:16:03 +0000</pubDate>
-      <category>Messaging</category>
-      <enclosure url="https://f-droid.org/repo/com.carrierpony.app/en-US/icon_P9w0UhE4PA4b59eUx5iDMxXmjLaQJ1zNuXefkbfhpzA=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/com.carrierpony.app/en-US/icon_P9w0UhE4PA4b59eUx5iDMxXmjLaQJ1zNuXefkbfhpzA=.png&quot; alt=&quot;CarrierPony icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.carrierpony.app&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/norsehorse-dev/CarrierPonyAndroid&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.carrierpony.app/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Alarm Plus — An app all about alarms [F-Droid] [Alarm Clock]</title>
-      <link>https://github.com/someone-s/alarm-plus</link>
-      <guid isPermaLink="false">com.eden.alarmplus@fdroid</guid>
-      <pubDate>Mon, 02 Nov 2026 14:16:03 +0000</pubDate>
-      <category>Alarm Clock</category>
-      <enclosure url="https://f-droid.org/repo/com.eden.alarmplus/en-US/icon_bXLXJmKtk_uHXKXQiAaPsOSr5-dcvOHDRwP8ZvoXd04=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/com.eden.alarmplus/en-US/icon_bXLXJmKtk_uHXKXQiAaPsOSr5-dcvOHDRwP8ZvoXd04=.png&quot; alt=&quot;Alarm Plus icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.eden.alarmplus&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/someone-s/alarm-plus&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.eden.alarmplus/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>MHWorld Database — Gathering Hall Studios is back with an all-new app for Monster Hunter World! [F-Droid]</title>
-      <link>https://github.com/gatheringhallstudios/MHWorldDatabase</link>
-      <guid isPermaLink="false">com.gatheringhallstudios.mhworlddatabase@fdroid</guid>
-      <pubDate>Mon, 02 Nov 2026 14:16:03 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/com.gatheringhallstudios.mhworlddatabase/en-US/icon_E8rXqeAJJpVXGALqZ_MXMbFhBPOPpRttSv4392qjJoM=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/com.gatheringhallstudios.mhworlddatabase/en-US/icon_E8rXqeAJJpVXGALqZ_MXMbFhBPOPpRttSv4392qjJoM=.png&quot; alt=&quot;MHWorld Database icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.gatheringhallstudios.mhworlddatabase&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/gatheringhallstudios/MHWorldDatabase&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.gatheringhallstudios.mhworlddatabase/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Live Wallpaper for Heroes 3 — Animated Heroes 3 maps as your wallpaper [F-Droid] [Theming]</title>
-      <link>https://github.com/IlyaPomaskin/h3lwp</link>
-      <guid isPermaLink="false">com.homm3.livewallpaper@fdroid</guid>
-      <pubDate>Mon, 02 Nov 2026 14:16:03 +0000</pubDate>
-      <category>Theming</category>
-      <enclosure url="https://f-droid.org/repo/com.homm3.livewallpaper/en-US/icon_rIbYebh1NoyVY8n2eZGdPNFBU4J9xZvyMk5TtbKBC9k=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/com.homm3.livewallpaper/en-US/icon_rIbYebh1NoyVY8n2eZGdPNFBU4J9xZvyMk5TtbKBC9k=.png&quot; alt=&quot;Live Wallpaper for Heroes 3 icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.homm3.livewallpaper&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/IlyaPomaskin/h3lwp&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.homm3.livewallpaper/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>LibreSpan — XMPP messenger with OMEMO, calls and protected local storage. [F-Droid] [Internet]</title>
-      <link>https://github.com/rockcutto/librespan</link>
-      <guid isPermaLink="false">com.librespan@fdroid</guid>
-      <pubDate>Mon, 02 Nov 2026 14:16:03 +0000</pubDate>
-      <category>Internet</category>
-      <category>Messaging</category>
-      <category>Voice &amp; Video Chat</category>
-      <enclosure url="https://f-droid.org/repo/com.librespan/en-US/icon_x0_1-m9AUMCDzEGe9n6HJXlCtfrU4YNYoqWrI9588IA=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/com.librespan/en-US/icon_x0_1-m9AUMCDzEGe9n6HJXlCtfrU4YNYoqWrI9588IA=.png&quot; alt=&quot;LibreSpan icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.librespan&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/rockcutto/librespan&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.librespan/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Nudge — Counts your scrolls across all apps and nudges you toward mindful phone use [F-Droid] [Sports &amp; Health]</title>
-      <link>https://github.com/nituls265/Nudge</link>
-      <guid isPermaLink="false">com.nitulshah.nudge@fdroid</guid>
-      <pubDate>Mon, 02 Nov 2026 14:16:03 +0000</pubDate>
-      <category>Sports &amp; Health</category>
-      <enclosure url="https://f-droid.org/repo/com.nitulshah.nudge/en-US/icon_Ma84U4Sy9v6TsTq42ehbldQ8p4gmp6QyjgI6V_0Yl5o=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/com.nitulshah.nudge/en-US/icon_Ma84U4Sy9v6TsTq42ehbldQ8p4gmp6QyjgI6V_0Yl5o=.png&quot; alt=&quot;Nudge icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.nitulshah.nudge&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/nituls265/Nudge&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.nitulshah.nudge/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>IPTV Mine Pro — Watch live TV channels, movies, and shows from M3U playlists. [F-Droid]</title>
-      <link>https://github.com/samyak2403/IPTVMine-Pro</link>
-      <guid isPermaLink="false">com.samyak.iptvminepro@fdroid</guid>
-      <pubDate>Mon, 02 Nov 2026 14:16:03 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/com.samyak.iptvminepro/en-US/icon_O-Bp7RI0A6lgqJn6QygIl2mpgl4F7DzADqYgwuufRnQ=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/com.samyak.iptvminepro/en-US/icon_O-Bp7RI0A6lgqJn6QygIl2mpgl4F7DzADqYgwuufRnQ=.png&quot; alt=&quot;IPTV Mine Pro icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.samyak.iptvminepro&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/samyak2403/IPTVMine-Pro&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.samyak.iptvminepro/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Rando GPX — Record your hikes and export them as GPX, no Google Play Services required. [F-Droid] [Location Tracker &amp; Sharer]</title>
-      <link>https://github.com/Pierre-21-git/rando-gpx</link>
-      <guid isPermaLink="false">fr.pierre.randogpx@fdroid</guid>
-      <pubDate>Mon, 02 Nov 2026 14:16:03 +0000</pubDate>
-      <category>Location Tracker &amp; Sharer</category>
-      <enclosure url="https://f-droid.org/assets/fdroid-logo_bfHl7nsLHOUQxzdU8-rGIhn4bAgl6z7k2mA3fWoCyT4=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/assets/fdroid-logo_bfHl7nsLHOUQxzdU8-rGIhn4bAgl6z7k2mA3fWoCyT4=.png&quot; alt=&quot;Rando GPX icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;fr.pierre.randogpx&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/Pierre-21-git/rando-gpx&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/fr.pierre.randogpx/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Forkray — A V2Ray client for Android, forked from v2rayNG and built from source [F-Droid] [VPN &amp; Proxy]</title>
-      <link>https://github.com/AcideFluorhydrique/v2rayNG</link>
-      <guid isPermaLink="false">io.github.acidefluorhydrique.v2rayng@fdroid</guid>
-      <pubDate>Mon, 02 Nov 2026 14:16:03 +0000</pubDate>
-      <category>VPN &amp; Proxy</category>
-      <enclosure url="https://f-droid.org/repo/io.github.acidefluorhydrique.v2rayng/en-US/icon_6z4MS1fuvJIzlohfY_TaMDs7gYwsJz-3fNfrokpTG9k=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/io.github.acidefluorhydrique.v2rayng/en-US/icon_6z4MS1fuvJIzlohfY_TaMDs7gYwsJz-3fNfrokpTG9k=.png&quot; alt=&quot;Forkray icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.github.acidefluorhydrique.v2rayng&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/AcideFluorhydrique/v2rayNG&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.github.acidefluorhydrique.v2rayng/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>TailSocks — Unofficial Tailscale client: local SOCKS5/HTTP proxy, optional VPN, root mode [F-Droid] [Connectivity]</title>
-      <link>https://github.com/bropines/tailsocks</link>
-      <guid isPermaLink="false">io.github.bropines.tailscaled@fdroid</guid>
-      <pubDate>Mon, 02 Nov 2026 14:16:03 +0000</pubDate>
-      <category>Connectivity</category>
-      <category>VPN &amp; Proxy</category>
-      <enclosure url="https://f-droid.org/repo/io.github.bropines.tailscaled/en-US/icon_GPSRQbdYRd2rx2-Fu-LB9tuSrB3IkwMtPUhQbwQ7R-U=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/io.github.bropines.tailscaled/en-US/icon_GPSRQbdYRd2rx2-Fu-LB9tuSrB3IkwMtPUhQbwQ7R-U=.png&quot; alt=&quot;TailSocks icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.github.bropines.tailscaled&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; BSD-3-Clause&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/bropines/tailsocks&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.github.bropines.tailscaled/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>wa_logger mobile — Keeps an encrypted log of your WhatsApp messages, including deleted ones [F-Droid] [Messaging]</title>
-      <link>https://github.com/revocx35/wa_logger_mobile</link>
-      <guid isPermaLink="false">io.github.revocx35.walmobile@fdroid</guid>
-      <pubDate>Mon, 02 Nov 2026 14:16:03 +0000</pubDate>
-      <category>Messaging</category>
-      <enclosure url="https://f-droid.org/repo/io.github.revocx35.walmobile/en-US/icon_RlYtO3ICspmOccfnT0lwdFvl84GGHYxnW8poZVIkaKw=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/io.github.revocx35.walmobile/en-US/icon_RlYtO3ICspmOccfnT0lwdFvl84GGHYxnW8poZVIkaKw=.png&quot; alt=&quot;wa_logger mobile icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.github.revocx35.walmobile&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/revocx35/wa_logger_mobile&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.github.revocx35.walmobile/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>TrackerControl — TrackerControl allows to monitor and control hidden data collection in apps. [F-Droid]</title>
-      <link>https://github.com/TrackerControl/tracker-control-android</link>
-      <guid isPermaLink="false">net.kollnig.missioncontrol.fdroid@fdroid</guid>
-      <pubDate>Mon, 02 Nov 2026 14:16:03 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/net.kollnig.missioncontrol.fdroid/en-US/icon_kZAFyqHgQyTcEvB9N2Q6i8ejeNwBAoqVAG43qIEPOqE=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/net.kollnig.missioncontrol.fdroid/en-US/icon_kZAFyqHgQyTcEvB9N2Q6i8ejeNwBAoqVAG43qIEPOqE=.png&quot; alt=&quot;TrackerControl icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;net.kollnig.missioncontrol.fdroid&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/TrackerControl/tracker-control-android&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/net.kollnig.missioncontrol.fdroid/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>DumpSeeker — DumpSeeker shows sanitary dump stations for camper vans listed in OpenStreetMap [F-Droid]</title>
-      <link>https://github.com/woheller69/dumpseeker</link>
-      <guid isPermaLink="false">org.woheller69.dumpseeker@fdroid</guid>
-      <pubDate>Mon, 02 Nov 2026 14:16:03 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/org.woheller69.dumpseeker/en-US/icon_BD3KhuYKRVGaRwACdP7w-4xxf5x6283J_00Qk1QKIyw=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/org.woheller69.dumpseeker/en-US/icon_BD3KhuYKRVGaRwACdP7w-4xxf5x6283J_00Qk1QKIyw=.png&quot; alt=&quot;DumpSeeker icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.woheller69.dumpseeker&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/woheller69/dumpseeker&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.woheller69.dumpseeker/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Clean Your TV — Switch off TV bloat and get a calm home screen, from a phone over Wi-Fi [F-Droid] [App Manager]</title>
-      <link>https://github.com/udhaykumarbala/cleanyourtv-app</link>
-      <guid isPermaLink="false">tv.cleanyour.app@fdroid</guid>
-      <pubDate>Mon, 02 Nov 2026 14:16:03 +0000</pubDate>
-      <category>App Manager</category>
-      <category>System</category>
-      <enclosure url="https://f-droid.org/repo/tv.cleanyour.app/en-US/icon_tovMCLi1nJWkOZFEISLqY5TYCcJgSqHddjtWoPYFleI=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/tv.cleanyour.app/en-US/icon_tovMCLi1nJWkOZFEISLqY5TYCcJgSqHddjtWoPYFleI=.png&quot; alt=&quot;Clean Your TV icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;tv.cleanyour.app&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/udhaykumarbala/cleanyourtv-app&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/tv.cleanyour.app/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Stratum — Open-source 2FA app with encrypted backups [IzzyOnDroid]</title>
-      <link>https://github.com/stratumauth/app</link>
-      <guid isPermaLink="false">com.stratumauth.app@izzy</guid>
-      <pubDate>Sun, 01 Nov 2026 21:29:52 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.stratumauth.app/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.stratumauth.app/en-US/icon.png&quot; alt=&quot;Stratum icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.stratumauth.app&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/stratumauth/app&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.stratumauth.app&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</description>
     </item>
   </channel>
