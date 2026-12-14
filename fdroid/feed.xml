@@ -5,8 +5,32 @@
     <link>https://qrsp.github.io/rss/fdroid/feed.xml</link>
     <description>New apps discovered on F-Droid and IzzyOnDroid repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 02:57:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:56:38 +0000</lastBuildDate>
     <atom:link href="https://qrsp.github.io/rss/fdroid/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NadaMillas — Count your swimming sessions! [IzzyOnDroid]</title>
+      <link>https://github.com/Baltasarq/nadamillas</link>
+      <guid isPermaLink="false">com.devbaltasarq.nadamillas@izzy</guid>
+      <pubDate>Mon, 14 Dec 2026 23:56:34 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.devbaltasarq.nadamillas/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.devbaltasarq.nadamillas/en-US/icon.png&quot; alt=&quot;NadaMillas icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.devbaltasarq.nadamillas&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Baltasarq/nadamillas&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.devbaltasarq.nadamillas&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Lyricistant — Lyricistant is a writing app geared toward helping you write lyrics, poetry, or anything else you desire!Unlike other apps with a focus on rhyming, Lyricistant is first and foremost a writing app. [IzzyOnDroid]</title>
+      <link>https://github.com/wardellbagby/lyricistant</link>
+      <guid isPermaLink="false">com.wardellbagby.lyricistant@izzy</guid>
+      <pubDate>Mon, 14 Dec 2026 23:56:34 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.wardellbagby.lyricistant/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.wardellbagby.lyricistant/en-US/icon.png&quot; alt=&quot;Lyricistant icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.wardellbagby.lyricistant&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/wardellbagby/lyricistant&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.wardellbagby.lyricistant&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
     <item>
       <title>Phone Sense — Understand your phone habits and make mindful choices about your time [F-Droid] [Time Tracker]</title>
       <link>https://github.com/mattmccormick/phone-sense</link>
@@ -6597,35 +6621,6 @@
 &lt;img src=&quot;https://f-droid.org/repo/de.ciluvien.mensen/en-US/icon_Z5yPgdRLWSMA8Go7Kjpgy_wzhQXbPCx-9FjyO2bM8NI=.png&quot; alt=&quot;mensen icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
 &lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.ciluvien.mensen&lt;/code&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://codeberg.org/ciluvien/Mensen&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/de.ciluvien.mensen/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Screenshot Assistant — An assistant app for creating, cropping and sharing screenshots [F-Droid] [Graphics]</title>
-      <link>https://github.com/catch-26/Screenshot-Assistant</link>
-      <guid isPermaLink="false">de.paradox.screenshotassistant@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>Graphics</category>
-      <category>System</category>
-      <enclosure url="https://f-droid.org/repo/de.paradox.screenshotassistant/en-US/icon_rbSUOvPIgLOn_mYihWmHc6Kgfg3W0y_04mqYrukA728=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/de.paradox.screenshotassistant/en-US/icon_rbSUOvPIgLOn_mYihWmHc6Kgfg3W0y_04mqYrukA728=.png&quot; alt=&quot;Screenshot Assistant icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.paradox.screenshotassistant&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/catch-26/Screenshot-Assistant&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/de.paradox.screenshotassistant/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Mergejo — Triage Renovate dependency-update pull requests on any Forgejo server [F-Droid] [Code &amp; Forge]</title>
-      <link>https://cremin.dev/jonathan/mergejo</link>
-      <guid isPermaLink="false">dev.cremin.mergejo@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>Code &amp; Forge</category>
-      <enclosure url="https://f-droid.org/repo/dev.cremin.mergejo/en-US/icon_rfb27w6lGjWPnuyv8HIMYzsM5rLVkHxeFbxE1678hik=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/dev.cremin.mergejo/en-US/icon_rfb27w6lGjWPnuyv8HIMYzsM5rLVkHxeFbxE1678hik=.png&quot; alt=&quot;Mergejo icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;dev.cremin.mergejo&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://cremin.dev/jonathan/mergejo&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/dev.cremin.mergejo/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</description>
     </item>
   </channel>
