@@ -4,7 +4,14 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 03:17:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:34:47 +0000</lastBuildDate>
+    <item>
+      <title>weavon — A fast, single-binary document converter and publishing tool. [Main] (v0.3.1)</title>
+      <link>https://weavon.org</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT|Apache-2.0&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://weavon.org&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/weavon.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 09:12:04 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-weavon-0.3.1</guid>
+    </item>
     <item>
       <title>droid-cli — Factory's terminal-based AI coding agent [Main] (v1.33.0)</title>
       <link>https://docs.factory.com/droid-cli/overview</link>
@@ -1397,13 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://noctisapp.cc&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/noctis.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Wed, 04 Nov 2026 13:49:02 +0000</pubDate>
       <guid isPermaLink="false">scoop-Extras-noctis-1.6.7</guid>
-    </item>
-    <item>
-      <title>kotlin-lsp — Official Kotlin language server based on IntelliJ IDEA. [Main] (v263.7084.0)</title>
-      <link>https://github.com/Kotlin/kotlin-lsp</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/Kotlin/kotlin-lsp&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/kotlin-lsp.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Wed, 04 Nov 2026 13:24:02 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Main-kotlin-lsp-263.7084.0</guid>
     </item>
   </channel>
 </rss>
