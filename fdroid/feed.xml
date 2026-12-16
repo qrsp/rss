@@ -5,8 +5,46 @@
     <link>https://qrsp.github.io/rss/fdroid/feed.xml</link>
     <description>New apps discovered on F-Droid and IzzyOnDroid repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:56:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:19:31 +0000</lastBuildDate>
     <atom:link href="https://qrsp.github.io/rss/fdroid/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hassalarm — Update Home Assistant (Hass.io) sensor based on next scheduled alarm [IzzyOnDroid]</title>
+      <link>https://github.com/Johboh/hassalarm</link>
+      <guid isPermaLink="false">com.fjun.hassalarm@izzy</guid>
+      <pubDate>Wed, 16 Dec 2026 08:19:27 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.fjun.hassalarm/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.fjun.hassalarm/en-US/icon.png&quot; alt=&quot;Hassalarm icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.fjun.hassalarm&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Johboh/hassalarm&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.fjun.hassalarm&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>PhotonCamera — Android Camera that uses Enhanced image processing [IzzyOnDroid] [Graphics]</title>
+      <link>https://github.com/eszdman/PhotonCamera</link>
+      <guid isPermaLink="false">com.particlesdevs.photoncamera.app@izzy</guid>
+      <pubDate>Wed, 16 Dec 2026 08:19:27 +0000</pubDate>
+      <category>Graphics</category>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.particlesdevs.photoncamera.app/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.particlesdevs.photoncamera.app/en-US/icon.png&quot; alt=&quot;PhotonCamera icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.particlesdevs.photoncamera.app&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/eszdman/PhotonCamera&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.particlesdevs.photoncamera.app&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>GSYGithubAppFlutter — Third-party Github App [IzzyOnDroid]</title>
+      <link>https://github.com/CarGuo/gsy_github_app_flutter</link>
+      <guid isPermaLink="false">com.shuyu.gsygithub.gsygithubappflutter@izzy</guid>
+      <pubDate>Wed, 16 Dec 2026 08:19:27 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.shuyu.gsygithub.gsygithubappflutter/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.shuyu.gsygithub.gsygithubappflutter/en-US/icon.png&quot; alt=&quot;GSYGithubAppFlutter icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.shuyu.gsygithub.gsygithubappflutter&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/CarGuo/gsy_github_app_flutter&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.shuyu.gsygithub.gsygithubappflutter&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
     <item>
       <title>NadaMillas — Count your swimming sessions! [IzzyOnDroid]</title>
       <link>https://github.com/Baltasarq/nadamillas</link>
@@ -6581,46 +6619,6 @@
 &lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.sidhant.flow&lt;/code&gt;&lt;br/&gt;
 ⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://github.com/sidhant947/Flow&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.sidhant.flow/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>SysReadout Monitor — Everything your phone reveals about itself, as a KDE Konsole terminal [F-Droid] [Battery]</title>
-      <link>https://github.com/AndSni/SysReadout-Monitor</link>
-      <guid isPermaLink="false">com.sysreadoutmonitor.app@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <category>Battery</category>
-      <category>Network Analyzer</category>
-      <category>System</category>
-      <enclosure url="https://f-droid.org/repo/com.sysreadoutmonitor.app/en-US/icon_JVdHunH7u99crYBsJxEtCRwhf9kSfuO8gX3rVsUzBFY=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/com.sysreadoutmonitor.app/en-US/icon_JVdHunH7u99crYBsJxEtCRwhf9kSfuO8gX3rVsUzBFY=.png&quot; alt=&quot;SysReadout Monitor icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.sysreadoutmonitor.app&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/AndSni/SysReadout-Monitor&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.sysreadoutmonitor.app/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>hJOP Driver — hJOP Driver allows user to control model railroad via hJOPserver [F-Droid]</title>
-      <link>https://github.com/kmzbrnoI/hJOPandroidDriver</link>
-      <guid isPermaLink="false">cz.mendelu.xmarik.train_manager@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/cz.mendelu.xmarik.train_manager/en-US/icon_r2emJ7aitUk28ObxfcoGSq-uH80P7grIiXnjy5QD9D0=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/cz.mendelu.xmarik.train_manager/en-US/icon_r2emJ7aitUk28ObxfcoGSq-uH80P7grIiXnjy5QD9D0=.png&quot; alt=&quot;hJOP Driver icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;cz.mendelu.xmarik.train_manager&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/kmzbrnoI/hJOPandroidDriver&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/cz.mendelu.xmarik.train_manager/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>mensen — Access the menu of Dresden&amp;x27;s canteens. [F-Droid]</title>
-      <link>https://codeberg.org/ciluvien/Mensen</link>
-      <guid isPermaLink="false">de.ciluvien.mensen@fdroid</guid>
-      <pubDate>Wed, 04 Nov 2026 13:29:29 +0000</pubDate>
-      <enclosure url="https://f-droid.org/repo/de.ciluvien.mensen/en-US/icon_Z5yPgdRLWSMA8Go7Kjpgy_wzhQXbPCx-9FjyO2bM8NI=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/de.ciluvien.mensen/en-US/icon_Z5yPgdRLWSMA8Go7Kjpgy_wzhQXbPCx-9FjyO2bM8NI=.png&quot; alt=&quot;mensen icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.ciluvien.mensen&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://codeberg.org/ciluvien/Mensen&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/de.ciluvien.mensen/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</description>
     </item>
   </channel>
