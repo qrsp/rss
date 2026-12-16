@@ -4,7 +4,28 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 01:55:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:42:33 +0000</lastBuildDate>
+    <item>
+      <title>zxc — Asymmetric lossless compressor built for fast decompression [Main] (v1.1.0)</title>
+      <link>https://libzxc.org</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; BSD-3-Clause&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://libzxc.org&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/zxc.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 08:46:41 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-zxc-1.1.0</guid>
+    </item>
+    <item>
+      <title>rscode — A native code editor built with Rust and GPUI that runs Visual Studio Code extensions. [Extras] (v1.151.0.1)</title>
+      <link>https://github.com/rokartur/rscode</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/rokartur/rscode&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/rscode.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 15:52:35 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Extras-rscode-1.151.0.1</guid>
+    </item>
+    <item>
+      <title>taskbarx — Center Windows taskbar icons with a variety of animations and options. [Extras] (v1.7.8.0)</title>
+      <link>https://chrisandriessen.nl/projects/taskbarx</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://chrisandriessen.nl/projects/taskbarx&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/taskbarx.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 13:32:22 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Extras-taskbarx-1.7.8.0</guid>
+    </item>
     <item>
       <title>weavon — A fast, single-binary document converter and publishing tool. [Main] (v0.3.1)</title>
       <link>https://weavon.org</link>
@@ -1383,27 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/recent_files_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/recentfilesview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
       <guid isPermaLink="false">scoop-Nirsoft-recentfilesview-1.33</guid>
-    </item>
-    <item>
-      <title>rdpv — Reveals the password stored by Microsoft Remote Desktop utility. [Nirsoft] (v1.01)</title>
-      <link>https://www.nirsoft.net/utils/remote_desktop_password.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/remote_desktop_password.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/rdpv.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-rdpv-1.01</guid>
-    </item>
-    <item>
-      <title>motty — SSH client with terminal, SFTP, port forwarding and an AI assistant [Extras] (v0.3.2)</title>
-      <link>https://motty.page</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://motty.page&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/motty.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 03:59:27 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Extras-motty-0.3.2</guid>
-    </item>
-    <item>
-      <title>noctis — Lossless music player with library management, synced lyrics and streaming support [Extras] (v1.6.7)</title>
-      <link>https://noctisapp.cc</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://noctisapp.cc&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/noctis.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Wed, 04 Nov 2026 13:49:02 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Extras-noctis-1.6.7</guid>
     </item>
   </channel>
 </rss>
