@@ -4,7 +4,35 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 04:42:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:23:34 +0000</lastBuildDate>
+    <item>
+      <title>dawn — A distraction-free writing environment with live markdown rendering. [Main] (v0.1.3)</title>
+      <link>https://github.com/andrewmd5/dawn</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/andrewmd5/dawn&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/dawn.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 09:18:43 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-dawn-0.1.3</guid>
+    </item>
+    <item>
+      <title>dcg — A high-performance hook for AI coding agents that blocks destructive commands before they execute. [Main] (v0.18.1)</title>
+      <link>https://dcg-tool.com</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; For supported agent instructions, see https://dcg-tool.com/#agents.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://dcg-tool.com&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/dcg.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 09:18:34 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-dcg-0.18.1</guid>
+    </item>
+    <item>
+      <title>bore — A modern, simple TCP tunnel that exposes local ports to a remote server, bypassing standard NAT connection firewalls. [Main] (v0.6.0)</title>
+      <link>http://bore.pub</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://bore.pub&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/bore.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 09:18:22 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-bore-0.6.0</guid>
+    </item>
+    <item>
+      <title>produkey — Displays the CD-Keys of MS-Office/Windows installed on your computer. [Nirsoft] (v1.98)</title>
+      <link>https://www.nirsoft.net/utils/product_cd_key_viewer.html</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/product_cd_key_viewer.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/produkey.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 09:55:11 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Nirsoft-produkey-1.98</guid>
+    </item>
     <item>
       <title>zxc — Asymmetric lossless compressor built for fast decompression [Main] (v1.1.0)</title>
       <link>https://libzxc.org</link>
@@ -1376,34 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/registry_changes_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/registrychangesview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
       <guid isPermaLink="false">scoop-Nirsoft-registrychangesview-1.31</guid>
-    </item>
-    <item>
-      <title>regfromapp — Creates .reg file according to Registry changes made by application. [Nirsoft] (v1.33)</title>
-      <link>https://www.nirsoft.net/utils/reg_file_from_application.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/reg_file_from_application.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/regfromapp.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-regfromapp-1.33</guid>
-    </item>
-    <item>
-      <title>regfileexport — Export offline Registry file to .reg file [Nirsoft] (v1.11)</title>
-      <link>https://www.nirsoft.net/utils/registry_file_offline_export.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/registry_file_offline_export.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/regfileexport.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-regfileexport-1.11</guid>
-    </item>
-    <item>
-      <title>regdllview — RegDllView is a small utility that displays the list of all registered files. [Nirsoft] (v1.60)</title>
-      <link>https://www.nirsoft.net/utils/registered_dll_view.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/registered_dll_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/regdllview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-regdllview-1.60</guid>
-    </item>
-    <item>
-      <title>recentfilesview — Display the list of recently opened files [Nirsoft] (v1.33)</title>
-      <link>https://www.nirsoft.net/utils/recent_files_view.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/recent_files_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/recentfilesview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-recentfilesview-1.33</guid>
     </item>
   </channel>
 </rss>
