@@ -5,8 +5,20 @@
     <link>https://qrsp.github.io/rss/fdroid/feed.xml</link>
     <description>New apps discovered on F-Droid and IzzyOnDroid repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:57:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:07:23 +0000</lastBuildDate>
     <atom:link href="https://qrsp.github.io/rss/fdroid/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>sNotz — An open-source and completely offline application to manage simple notes [IzzyOnDroid]</title>
+      <link>https://github.com/sunilpaulmathew/sNotz</link>
+      <guid isPermaLink="false">com.sunilpaulmathew.snotz@izzy</guid>
+      <pubDate>Fri, 18 Dec 2026 17:07:21 +0000</pubDate>
+      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.sunilpaulmathew.snotz/en-US/icon.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.sunilpaulmathew.snotz/en-US/icon.png&quot; alt=&quot;sNotz icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.sunilpaulmathew.snotz&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/sunilpaulmathew/sNotz&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.sunilpaulmathew.snotz&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
     <item>
       <title>Link Clear — Link Clear strips tracking parameters from URLs using its bundled ruleset, a maintained fork of ClearURLs. [F-Droid]</title>
       <link>https://github.com/kisst/link-clear</link>
@@ -6614,20 +6626,6 @@
 &lt;img src=&quot;https://f-droid.org/repo/org.prauga.messages/en-US/icon_nJgfQfBecFGupswkBxCJHE2IxpYgwMZZcHA0Ub8LyJE=.png&quot; alt=&quot;Messages icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
 &lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.prauga.messages&lt;/code&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://github.com/PVOT-OSS/Messages&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.prauga.messages/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Sublaky — Local music player with a cassette design and audio spectrum [F-Droid] [Local Media Player]</title>
-      <link>https://github.com/pelikano3491/sublaky</link>
-      <guid isPermaLink="false">org.sublaky.player@fdroid</guid>
-      <pubDate>Fri, 06 Nov 2026 22:32:04 +0000</pubDate>
-      <category>Local Media Player</category>
-      <enclosure url="https://f-droid.org/repo/org.sublaky.player/en-US/icon_Hz69egYjgDA0bW2ZweD8acnsaZDeIXE9UkXjy3lY14I=.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://f-droid.org/repo/org.sublaky.player/en-US/icon_Hz69egYjgDA0bW2ZweD8acnsaZDeIXE9UkXjy3lY14I=.png&quot; alt=&quot;Sublaky icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.sublaky.player&lt;/code&gt;&lt;br/&gt;
-⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/pelikano3491/sublaky&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.sublaky.player/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</description>
     </item>
   </channel>
