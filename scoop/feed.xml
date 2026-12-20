@@ -4,7 +4,21 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 11:39:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:50:59 +0000</lastBuildDate>
+    <item>
+      <title>podlet — Podlet generates Podman Quadlet files from a Podman command, compose file, or existing object. [Main] (v0.3.2)</title>
+      <link>https://github.com/containers/podlet</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MPL-2.0&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/containers/podlet&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/podlet.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Sun, 20 Dec 2026 15:50:09 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-podlet-0.3.2</guid>
+    </item>
+    <item>
+      <title>deskdive — An open-source alternative to OpenAI Skydive that lets any AI model observe and control your desktop through a native MCP server. [Main] (v0.4.1)</title>
+      <link>https://lymvista.github.io/DeskDive/</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Apache-2.0|MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://lymvista.github.io/DeskDive/&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/deskdive.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Sun, 20 Dec 2026 15:39:36 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-deskdive-0.4.1</guid>
+    </item>
     <item>
       <title>skillshare — Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing. [Main] (v0.38.7)</title>
       <link>https://skillshare.runkids.cc</link>
@@ -1390,20 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/router_password_recovery.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/routerpassview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
       <guid isPermaLink="false">scoop-Nirsoft-routerpassview-1.90</guid>
-    </item>
-    <item>
-      <title>resourcesextract — Extract resources from dll/ocx/exe files. [Nirsoft] (v1.18)</title>
-      <link>https://www.nirsoft.net/utils/resources_extract.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/resources_extract.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/resourcesextract.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-resourcesextract-1.18</guid>
-    </item>
-    <item>
-      <title>regtools — Package of 5 Windows Registry tools for advanced users [Nirsoft] (v1.40)</title>
-      <link>https://www.nirsoft.net/windows_registry_tools.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/windows_registry_tools.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/regtools.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-regtools-1.40</guid>
     </item>
   </channel>
 </rss>
