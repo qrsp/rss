@@ -4,7 +4,14 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 03:59:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:15:57 +0000</lastBuildDate>
+    <item>
+      <title>openal-soft — A software implementation of the OpenAL 3D audio API [Main] (v1.25.2)</title>
+      <link>https://openal-soft.org</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; LGPL-2.0-or-later&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; For installation, copy the corresponding DLL file found in '$dir\bin' depending on the architecture that is used by the app, to the directory where the app loads them from.&lt;br/&gt;Refer to the included 'readme.txt' for more details.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://openal-soft.org&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/openal-soft.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 12:07:16 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-openal-soft-1.25.2</guid>
+    </item>
     <item>
       <title>podlet — Podlet generates Podman Quadlet files from a Podman command, compose file, or existing object. [Main] (v0.3.2)</title>
       <link>https://github.com/containers/podlet</link>
@@ -1397,13 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/rtmp_dump_helper.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/rtmpdumphelper.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
       <guid isPermaLink="false">scoop-Nirsoft-rtmpdumphelper-1.22</guid>
-    </item>
-    <item>
-      <title>routerpassview — Recover passwords from router config file. [Nirsoft] (v1.90)</title>
-      <link>https://www.nirsoft.net/utils/router_password_recovery.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/router_password_recovery.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/routerpassview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-routerpassview-1.90</guid>
     </item>
   </channel>
 </rss>
