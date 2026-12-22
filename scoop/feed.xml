@@ -4,7 +4,21 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 00:03:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:30:18 +0000</lastBuildDate>
+    <item>
+      <title>ldap-admin — An LDAP client and administration tool for LDAP directory management. [Extras] (v1.8.3)</title>
+      <link>https://ldapadmin.org/</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; GPL-2.0-only&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ldapadmin.org/&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/ldap-admin.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 00:03:57 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Extras-ldap-admin-1.8.3</guid>
+    </item>
+    <item>
+      <title>chromecookiesview — Alternative to the standard internal cookies viewer of Google Chrome [Nirsoft] (v1.86)</title>
+      <link>https://www.nirsoft.net/utils/chrome_cookies_view.html</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/chrome_cookies_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/chromecookiesview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 10:28:37 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Nirsoft-chromecookiesview-1.86</guid>
+    </item>
     <item>
       <title>openal-soft — A software implementation of the OpenAL 3D audio API [Main] (v1.25.2)</title>
       <link>https://openal-soft.org</link>
@@ -1390,20 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/run_from_process.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/runfromprocess.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
       <guid isPermaLink="false">scoop-Nirsoft-runfromprocess-1.07</guid>
-    </item>
-    <item>
-      <title>runasdate — Run a program with the specified date. [Nirsoft] (v1.41)</title>
-      <link>https://www.nirsoft.net/utils/run_as_date.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/run_as_date.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/runasdate.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-runasdate-1.41</guid>
-    </item>
-    <item>
-      <title>rtmpdumphelper — Download RTMP streams in conjunction with RTMPDump toolkit. [Nirsoft] (v1.22)</title>
-      <link>https://www.nirsoft.net/utils/rtmp_dump_helper.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/rtmp_dump_helper.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/rtmpdumphelper.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-rtmpdumphelper-1.22</guid>
     </item>
   </channel>
 </rss>
