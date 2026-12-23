@@ -129,6 +129,7 @@ app.suhasdissa.whiteboard
 app.tally.expenses
 app.tankste.fdroid
 app.taskdav
+app.texto.sms
 app.traced_it
 app.tryst
 app.tvviewer.player
@@ -160,6 +161,7 @@ at.j0s.meyercard.app
 at.jclehner.rxdroid
 at.krixec.rosary
 at.macrobandit.app
+at.priv.graf.zazentimer
 at.techbee.jtx
 at.tomtasche.reader
 au.com.darkside.xdemo
@@ -573,6 +575,7 @@ com.codedead.deadhash
 com.codepup.workout_timer
 com.codesail.market_monk
 com.cogwheel.LuCIMobile
+com.coinerella.peercoin
 com.cointrend
 com.coleblvck.antiiq
 com.coleblvck.methodcall
@@ -636,6 +639,7 @@ com.dede.android_eggs
 com.deedeedev.ytreader
 com.deehem.gpawhiz
 com.deehem.splitz
+com.deelabs.untisplus
 com.deepanjanxyz.notepad
 com.defang.launcher
 com.deliacheminot.mona
@@ -656,6 +660,7 @@ com.dev.svn.psbdx
 com.dev.tunedetectivex
 com.devasy.repforge
 com.devbaltasarq.nadamillas
+com.devparadise.nook
 com.devrinth.launchpad
 com.devwithzachary.completelinuxinstaller
 com.dhangofa.networktoggle
@@ -680,6 +685,7 @@ com.donnnno.arcticons.daynight
 com.donnnno.arcticons.light
 com.donnnno.arcticons.you
 com.donotnotify.donotnotify
+com.dosse.airpods
 com.dosse.clock31
 com.dosse.dozeoff
 com.dot.gallery
@@ -810,6 +816,7 @@ com.foxek.simpletimer
 com.fpf.sentinellens
 com.fpf.smartscan
 com.fpink.capture
+com.fr3ts0n.ecu.gui.androbd
 com.frabon.captainslog
 com.francekim.empreintedelame
 com.frankseptillion.readresolution
@@ -845,6 +852,7 @@ com.gelakinetic.mtgfam
 com.gemwallet.android
 com.georgernstgraf.polishedrecognition
 com.georgeyt9769.cardabase
+com.geotagcamera.geotagginglocationonphoto
 com.gero.newpass
 com.ghostsq.commander
 com.giacomomensio.ricevapp
@@ -870,6 +878,7 @@ com.github.dyhkwong.sagernet
 com.github.edeso.bubble2
 com.github.emavgl.piggybankpro
 com.github.enteraname74.soulsearching
+com.github.eylenburg.simpleymd
 com.github.frimtec.android.pikettassist
 com.github.frimtec.android.securesmsproxy
 com.github.ghmxr.apkextractor
@@ -1042,6 +1051,7 @@ com.igisw.openmoneybox
 com.iiordanov.freeaRDP
 com.iiordanov.freebVNC
 com.illiouchine.jm
+com.imgedt.app
 com.imi.smartedge.sidebar.panel
 com.infomaniak.euria
 com.inky.fitnesscalendar
@@ -1333,6 +1343,7 @@ com.monstera.harbor
 com.monuk7735.nope.remote
 com.mooneva.app
 com.mostafa.brickblast
+com.mpx.player
 com.mrchandler.disableprox
 com.mremiyum.ridmapp
 com.mrl.pixiv
@@ -1343,6 +1354,7 @@ com.mshdabiola.playnotepad.foss
 com.mskd.flux
 com.mua.unmukto
 com.mubarak.mbcompass
+com.mudlej.mjgallery
 com.musheer360.swiftslate
 com.musicremover.app
 com.mv.qtlab
@@ -1698,10 +1710,12 @@ com.sidhant.binarypuzzle
 com.sidhant.blockblast
 com.sidhant.blocksort
 com.sidhant.bubbleshooter
+com.sidhant.chequeen
 com.sidhant.colorbook
 com.sidhant.colorgram
 com.sidhant.colorstack
 com.sidhant.dailycrossword
+com.sidhant.dailyword
 com.sidhant.echotiles
 com.sidhant.einsteinriddle
 com.sidhant.findwords
@@ -1717,6 +1731,7 @@ com.sidhant.mahjong
 com.sidhant.match3
 com.sidhant.matrixpuzzle
 com.sidhant.mistycube
+com.sidhant.monohop
 com.sidhant.nonogram
 com.sidhant.oneline
 com.sidhant.path
@@ -1769,6 +1784,7 @@ com.spencerpages
 com.splitsmart
 com.sponsorcut
 com.spynet.camtest
+com.squishey.stoolsentry
 com.srkovnar.legacyphotoframe
 com.srkovnar.mediadatefix
 com.srkovnar.mediadatefixlegacy
@@ -1795,6 +1811,7 @@ com.subtracks
 com.suchbyte.macrodeck
 com.sunilpaulmathew.debloater
 com.sunilpaulmathew.snotz
+com.superdavelab.countersink
 com.superdavelab.ebb
 com.superdavelab.nexpill
 com.supernova.launcher
@@ -1931,16 +1948,24 @@ com.valhalla.thor
 com.vanillify.app
 com.varuns2002.disable_flag_secure
 com.vauth.salty
+com.vayunmathur.astronomy
 com.vayunmathur.calendar
 com.vayunmathur.camera
+com.vayunmathur.clock
 com.vayunmathur.contacts
 com.vayunmathur.email
 com.vayunmathur.findfamily
+com.vayunmathur.games.chess
 com.vayunmathur.games.pipes
+com.vayunmathur.games.solitaire
 com.vayunmathur.games.unblockjam
 com.vayunmathur.games.wordmaker
+com.vayunmathur.health
+com.vayunmathur.music
+com.vayunmathur.notes
 com.vayunmathur.office
 com.vayunmathur.openassistant
+com.vayunmathur.passwords
 com.vayunmathur.pdf
 com.vayunmathur.photos
 com.vayunmathur.weather
@@ -1990,6 +2015,7 @@ com.watea.radio_upnp
 com.wbrawner.simplemarkdown.free
 com.wchung.qrshare
 com.webmini.app
+com.webuntis.dashboard
 com.weenas.castbay
 com.werdeil.lyriondashboard
 com.werismoln.multibooter
@@ -2326,6 +2352,7 @@ dev.daika.davy
 dev.danielc.fujiapp
 dev.darshit.daak
 dev.davidv.londontransport
+dev.davidv.motionsickness
 dev.davidv.translator
 dev.dettmer.simplenotes
 dev.digitalgrease.signet
@@ -3112,6 +3139,7 @@ net.i2p.android.router
 net.ibbaa.keepitup
 net.iptux.xposed.callrecording
 net.iptux.xposed.usbdebugging
+net.ivpn.client
 net.kaaass.zerotierfix
 net.kevinboone.androidmediaserver
 net.kollnig.greasemilkyway
@@ -3187,6 +3215,7 @@ nl.hansdezwart.bgclock
 nl.marcel.peakping
 nl.neerdael.projectm
 nl.neerdael.projectmtv
+nl.pe1mew.zangbundel.app
 nl.privacydragon.bookwyrm
 nl.renzit.emborg
 nl.tjoeke.android
@@ -3255,6 +3284,7 @@ org.c_base.c_beam
 org.ca.squawker
 org.cagnulein.qzcompanionnordictracktreadmill
 org.calantas.mygeo
+org.chromium.chrome.fdroid
 org.client.scrcpy
 org.codeberg.patkek.ascomplete
 org.codeberg.scovillo.bubble
@@ -3393,6 +3423,7 @@ org.maintainteam.hypatia
 org.mapcomplete
 org.matrix.chromext
 org.mcxa.softsound
+org.mensaplan.app
 org.meowcat.edxposed.manager
 org.mercycorps.translationcards
 org.mhatta.rakkyo
@@ -3405,6 +3436,7 @@ org.moedog.ehviewer.cc
 org.moire.opensudoku
 org.mozilla.fennec_fdroid
 org.mqvpn.app
+org.muslimtechnician.muajjin
 org.n0.speedy_launch
 org.navitproject.navit
 org.netdex.androidusbscript
@@ -3464,6 +3496,7 @@ org.roto
 org.sbv.pockettracker
 org.schabi.newpipe
 org.schabi.newpipe.localserver
+org.schabi.nxbookmarks
 org.schabi.parakeetype
 org.screenlite.webkiosk
 org.scrib.transcriber
@@ -3618,6 +3651,7 @@ ru.wohlsoft.thextech.fdroid
 ru.yanus171.feedexfork
 ru.yourok.torrserve
 run.moritz.howmany
+run.txtshr.txtshr
 s1m.hwfido2provider
 sadLogic.HomeCentral
 sadLogic.OctoTouchController
@@ -3788,6 +3822,7 @@ xyz.tcreopargh.textconverter
 xyz.u1024256.bodacious
 xyz.waozi.inbe
 xyz.waozi.pass
+xyz.waozi.shovey
 xyz.zedler.patrick.tack
 xyz.zood.george
 xzr.hkf
