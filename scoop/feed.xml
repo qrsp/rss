@@ -4,7 +4,14 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 04:55:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:15:38 +0000</lastBuildDate>
+    <item>
+      <title>editorconfig — Maintain consistent coding styles for multiple developers working on the same project across various editors and IDEs. [Main] (v0.12.11)</title>
+      <link>https://editorconfig.org/</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://editorconfig.org/&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/editorconfig.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Thu, 24 Dec 2026 10:34:00 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-editorconfig-0.12.11</guid>
+    </item>
     <item>
       <title>ldap-admin — An LDAP client and administration tool for LDAP directory management. [Extras] (v1.8.3)</title>
       <link>https://ldapadmin.org/</link>
@@ -1397,13 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/runtime_classes_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/runtimeclassesview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
       <guid isPermaLink="false">scoop-Nirsoft-runtimeclassesview-1.00</guid>
-    </item>
-    <item>
-      <title>runfromprocess — Run a program from another process that you choose. [Nirsoft] (v1.07)</title>
-      <link>https://www.nirsoft.net/utils/run_from_process.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/run_from_process.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/runfromprocess.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-runfromprocess-1.07</guid>
     </item>
   </channel>
 </rss>
