@@ -4,7 +4,14 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Fri, 25 Dec 2026 13:04:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:29:21 +0000</lastBuildDate>
+    <item>
+      <title>deadlock — Unlock files or folders that cannot be deleted, copied, renamed or moved. [Extras] (v1.5.1)</title>
+      <link>https://codedead.com/?page_id=822</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://codedead.com/?page_id=822&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/deadlock.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Fri, 25 Dec 2026 18:47:48 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Extras-deadlock-1.5.1</guid>
+    </item>
     <item>
       <title>editorconfig — Maintain consistent coding styles for multiple developers working on the same project across various editors and IDEs. [Main] (v0.12.11)</title>
       <link>https://editorconfig.org/</link>
@@ -1397,13 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/safari_cache_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/safaricacheview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
       <guid isPermaLink="false">scoop-Nirsoft-safaricacheview-1.11</guid>
-    </item>
-    <item>
-      <title>runtimeclassesview — Displays the list of Windows Runtime (WinRT) classes [Nirsoft] (v1.00)</title>
-      <link>https://www.nirsoft.net/utils/runtime_classes_view.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/runtime_classes_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/runtimeclassesview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:30 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-runtimeclassesview-1.00</guid>
     </item>
   </channel>
 </rss>
