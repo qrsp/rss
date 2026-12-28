@@ -4,7 +4,21 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 21:53:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:51:14 +0000</lastBuildDate>
+    <item>
+      <title>inno-script-studio — A new intuitive graphical interface for Inno Setup [Extras] (v2.5.1)</title>
+      <link>https://www.kymoto.org/products/inno-script-studio</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Unknown&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.kymoto.org/products/inno-script-studio&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/inno-script-studio.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Sun, 27 Dec 2026 22:44:41 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Extras-inno-script-studio-2.5.1</guid>
+    </item>
+    <item>
+      <title>graphicsgale — Animation graphic editor easy to use, powerful tool for spriting and pixel art. [Extras] (v2.11.03)</title>
+      <link>https://graphicsgale.com/us/</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Unknown&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://graphicsgale.com/us/&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/graphicsgale.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Sun, 27 Dec 2026 22:34:14 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Extras-graphicsgale-2.11.03</guid>
+    </item>
     <item>
       <title>ftlc — A fast C23 and C++23 compiler with its own runtime and library. [Main] (v0.4.28)</title>
       <link>https://rysana.com/ftlc</link>
@@ -1390,20 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/security_software_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/securitysoftview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
       <guid isPermaLink="false">scoop-Nirsoft-securitysoftview-1.00</guid>
-    </item>
-    <item>
-      <title>securityquestionsview — View Windows 10 security questions [Nirsoft] (v1.00)</title>
-      <link>https://www.nirsoft.net/utils/security_questions_view.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/security_questions_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/securityquestionsview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-securityquestionsview-1.00</guid>
-    </item>
-    <item>
-      <title>searchfilterview — view the search filters installed on your system. [Nirsoft] (v1.00)</title>
-      <link>https://www.nirsoft.net/utils/search_filter_view.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/search_filter_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/searchfilterview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-searchfilterview-1.00</guid>
     </item>
   </channel>
 </rss>
