@@ -4,7 +4,28 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 04:51:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:37:03 +0000</lastBuildDate>
+    <item>
+      <title>svu — semantic version utility (svu) is a small helper for release scripts and workflows. [Main] (v3.4.4)</title>
+      <link>https://github.com/caarlos0/svu</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/caarlos0/svu&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/svu.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 15:35:27 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-svu-3.4.4</guid>
+    </item>
+    <item>
+      <title>libreget — Open-source download manager &amp; offline media toolbox for YouTube, music, social media, learning platforms &amp; 1,800+ sites [Extras] (v1.0.1)</title>
+      <link>https://github.com/OpenSelena/libreget</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/OpenSelena/libreget&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/libreget.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 11:09:41 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Extras-libreget-1.0.1</guid>
+    </item>
+    <item>
+      <title>tailremote — Native remote desktop host built on Tailscale with a browser-based viewer [Extras] (v2.5.1)</title>
+      <link>https://tailremote.com</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; AGPL-3.0-or-later&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://tailremote.com&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/tailremote.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 11:09:25 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Extras-tailremote-2.5.1</guid>
+    </item>
     <item>
       <title>inno-script-studio — A new intuitive graphical interface for Inno Setup [Extras] (v2.5.1)</title>
       <link>https://www.kymoto.org/products/inno-script-studio</link>
@@ -1383,27 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/shadow_copy_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/shadowcopyview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
       <guid isPermaLink="false">scoop-Nirsoft-shadowcopyview-1.16</guid>
-    </item>
-    <item>
-      <title>serviwin — displays the list of installed drivers and services on your system. [Nirsoft] (v1.72)</title>
-      <link>https://www.nirsoft.net/utils/serviwin.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/serviwin.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/serviwin.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-serviwin-1.72</guid>
-    </item>
-    <item>
-      <title>seqdownload — Download sequence of images from the Web, and create animation from them. [Nirsoft] (v1.26)</title>
-      <link>https://www.nirsoft.net/utils/seqdownload.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/seqdownload.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/seqdownload.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-seqdownload-1.26</guid>
-    </item>
-    <item>
-      <title>securitysoftview — Displays the list of AntiVirus/AntiSpyware/ Firewall programs on your system. [Nirsoft] (v1.00)</title>
-      <link>https://www.nirsoft.net/utils/security_software_view.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/security_software_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/securitysoftview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-securitysoftview-1.00</guid>
     </item>
   </channel>
 </rss>
