@@ -4,7 +4,14 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 01:29:46 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:34:17 +0000</lastBuildDate>
+    <item>
+      <title>extpassword — External Drive Password Recovery [Nirsoft] (v1.06)</title>
+      <link>https://www.nirsoft.net/utils/external_drive_password_recovery.html</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/external_drive_password_recovery.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/extpassword.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 11:05:53 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Nirsoft-extpassword-1.06</guid>
+    </item>
     <item>
       <title>gup — Update, export and import binaries installed with 'go install' [Main] (v1.12.3)</title>
       <link>https://nao1215.github.io/gup/</link>
@@ -1397,13 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/shexview.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/shexview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
       <guid isPermaLink="false">scoop-Nirsoft-shexview-2.01</guid>
-    </item>
-    <item>
-      <title>shellmenunew — Disable/Enable items in the New submenu of Explorer. [Nirsoft] (v1.02)</title>
-      <link>https://www.nirsoft.net/utils/shell_menu_new.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/shell_menu_new.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/shellmenunew.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-shellmenunew-1.02</guid>
     </item>
   </channel>
 </rss>
