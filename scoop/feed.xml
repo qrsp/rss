@@ -4,7 +4,35 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 14:34:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:05:56 +0000</lastBuildDate>
+    <item>
+      <title>ntttcp — Multithreaded network throughput measurement tool for Windows. [Main] (v5.40)</title>
+      <link>https://github.com/microsoft/ntttcp</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/microsoft/ntttcp&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/ntttcp.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 15:21:17 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-ntttcp-5.40</guid>
+    </item>
+    <item>
+      <title>sox-ng — The Swiss Army knife of sound processing utilities (maintained fork of SoX). [Main] (v14.9.0.2)</title>
+      <link>https://codeberg.org/sox_ng/sox_ng</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; GPL-2.0-only&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://codeberg.org/sox_ng/sox_ng&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/sox-ng.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 15:21:08 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-sox-ng-14.9.0.2</guid>
+    </item>
+    <item>
+      <title>brush — A bash/POSIX-compatible shell implemented in Rust. [Main] (v0.5.0)</title>
+      <link>https://brush.sh</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://brush.sh&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/brush.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 15:21:01 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-brush-0.5.0</guid>
+    </item>
+    <item>
+      <title>tern — Rust-native terminal workspace with persistent daemon sessions and native blocks [Extras] (v1.0.7)</title>
+      <link>https://stencil.so/tern</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://stencil.so/tern&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/tern.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 17:14:54 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Extras-tern-1.0.7</guid>
+    </item>
     <item>
       <title>extpassword — External Drive Password Recovery [Nirsoft] (v1.06)</title>
       <link>https://www.nirsoft.net/utils/external_drive_password_recovery.html</link>
@@ -1376,34 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/qr_code_generator.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/simplecodegenerator.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
       <guid isPermaLink="false">scoop-Nirsoft-simplecodegenerator-1.17</guid>
-    </item>
-    <item>
-      <title>shutdownperformanceview — Displays the performance information of Windows shutdown process [Nirsoft] (v1.05)</title>
-      <link>https://www.nirsoft.net/utils/shutdown_performance_view.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/shutdown_performance_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/shutdownperformanceview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-shutdownperformanceview-1.05</guid>
-    </item>
-    <item>
-      <title>shmnview — Disable/enable static menu items in context menu of Explorer. [Nirsoft] (v1.41)</title>
-      <link>https://www.nirsoft.net/utils/shell_menu_view.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/shell_menu_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/shmnview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-shmnview-1.41</guid>
-    </item>
-    <item>
-      <title>shman — Lists all shortcuts on your desktop/start menu. [Nirsoft] (v1.10)</title>
-      <link>https://www.nirsoft.net/utils/shman.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/shman.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/shman.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-shman-1.10</guid>
-    </item>
-    <item>
-      <title>shexview — Displays the details of shell extensions installed on your computer. [Nirsoft] (v2.01)</title>
-      <link>https://www.nirsoft.net/utils/shexview.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/shexview.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/shexview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-shexview-2.01</guid>
     </item>
   </channel>
 </rss>
