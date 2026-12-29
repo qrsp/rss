@@ -5,8 +5,674 @@
     <link>https://qrsp.github.io/rss/fdroid/feed.xml</link>
     <description>New apps discovered on F-Droid and IzzyOnDroid repositories</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:31:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:22:46 +0000</lastBuildDate>
     <atom:link href="https://qrsp.github.io/rss/fdroid/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bramble: Password Manager — Private, local-first vault [F-Droid] [Password &amp; 2FA]</title>
+      <link>https://github.com/bramble-sh/bramble</link>
+      <guid isPermaLink="false">app.bramble.mobile@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Password &amp; 2FA</category>
+      <enclosure url="https://f-droid.org/repo/app.bramble.mobile/en-US/icon_uWyYn1tPuKLlSbffTwHVpACpidQMHVOzx9PG6ym1DJk=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/app.bramble.mobile/en-US/icon_uWyYn1tPuKLlSbffTwHVpACpidQMHVOzx9PG6ym1DJk=.png&quot; alt=&quot;Bramble: Password Manager icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;app.bramble.mobile&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/bramble-sh/bramble&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/app.bramble.mobile/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Ledgedroid — Read and edit hledger journals, fully offline [F-Droid] [Finance Manager]</title>
+      <link>https://github.com/hnvy/ledgedroid</link>
+      <guid isPermaLink="false">app.ledgedroid@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Finance Manager</category>
+      <enclosure url="https://f-droid.org/repo/app.ledgedroid/en-US/icon_igv3nJbZw2kh854eI5VJILoUd7K5zhAieBAQPBgIFNk=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/app.ledgedroid/en-US/icon_igv3nJbZw2kh854eI5VJILoUd7K5zhAieBAQPBgIFNk=.png&quot; alt=&quot;Ledgedroid icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;app.ledgedroid&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/hnvy/ledgedroid&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/app.ledgedroid/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Universal Anti-Split — Merge Split APKs (XAPK, APKS, APKM) into standalone APKs [F-Droid] [App Manager]</title>
+      <link>https://github.com/pass-with-high-score/universal-antisplit</link>
+      <guid isPermaLink="false">app.pwhs.universalantisplit@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>App Manager</category>
+      <category>System</category>
+      <enclosure url="https://f-droid.org/repo/app.pwhs.universalantisplit/en-US/icon_0LZF0BTTAVoXrcpL8lFyYngDn4Dtgl1xx6nVk5i8sk4=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/app.pwhs.universalantisplit/en-US/icon_0LZF0BTTAVoXrcpL8lFyYngDn4Dtgl1xx6nVk5i8sk4=.png&quot; alt=&quot;Universal Anti-Split icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;app.pwhs.universalantisplit&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/pass-with-high-score/universal-antisplit&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/app.pwhs.universalantisplit/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>SplitAudio — Keep music on Bluetooth and send every other app to the phone speaker (Shizuku) [F-Droid] [Multimedia]</title>
+      <link>https://github.com/monarchsofchaos004-gif/splitaudio</link>
+      <guid isPermaLink="false">app.splitaudio@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Multimedia</category>
+      <category>Volume</category>
+      <enclosure url="https://f-droid.org/repo/app.splitaudio/en-US/icon_wxaoYruuKZ-vv5WAOBJOpBSNNXUGhyovd6TbM-4Hg2I=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/app.splitaudio/en-US/icon_wxaoYruuKZ-vv5WAOBJOpBSNNXUGhyovd6TbM-4Hg2I=.png&quot; alt=&quot;SplitAudio icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;app.splitaudio&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/monarchsofchaos004-gif/splitaudio&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/app.splitaudio/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Tithi — Hindu Panchang with tithi timings, festivals, moon phases and eclipses [F-Droid] [Calendar &amp; Agenda]</title>
+      <link>https://github.com/1arunjyoti/Tithi-App</link>
+      <guid isPermaLink="false">app.tithi.pro@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Calendar &amp; Agenda</category>
+      <enclosure url="https://f-droid.org/repo/app.tithi.pro/en-US/icon_6vPMK1nlll-hnMr1nKRbRTCawR2VxLSSbatMVwvFB2c=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/app.tithi.pro/en-US/icon_6vPMK1nlll-hnMr1nKRbRTCawR2VxLSSbatMVwvFB2c=.png&quot; alt=&quot;Tithi icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;app.tithi.pro&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; AGPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/1arunjyoti/Tithi-App&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/app.tithi.pro/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Baby Buddy Pocket — Companion client for your self-hosted Baby Buddy server [F-Droid] [Health Manager]</title>
+      <link>https://gitlab.com/idristel/Baby-Buddy-Pocket</link>
+      <guid isPermaLink="false">com.babybuddypocket.app@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Health Manager</category>
+      <enclosure url="https://f-droid.org/repo/com.babybuddypocket.app/en-US/icon_d_jwprz7aYYEb6RWfYHWMAtZjSzGw46H44VlHZ5_LVs=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.babybuddypocket.app/en-US/icon_d_jwprz7aYYEb6RWfYHWMAtZjSzGw46H44VlHZ5_LVs=.png&quot; alt=&quot;Baby Buddy Pocket icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.babybuddypocket.app&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://gitlab.com/idristel/Baby-Buddy-Pocket&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.babybuddypocket.app/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Body Signal — Private encrypted symptom, pain &amp; medication vault (100% offline) [F-Droid] [Health Manager]</title>
+      <link>https://github.com/vividori55790/Body_Signal</link>
+      <guid isPermaLink="false">com.bodysignal.app@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Health Manager</category>
+      <enclosure url="https://f-droid.org/repo/com.bodysignal.app/en-US/icon_K0j63DVT3pefodPJNU3ahpuUxmT0GYhSKwjII88p7Yg=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.bodysignal.app/en-US/icon_K0j63DVT3pefodPJNU3ahpuUxmT0GYhSKwjII88p7Yg=.png&quot; alt=&quot;Body Signal icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.bodysignal.app&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/vividori55790/Body_Signal&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.bodysignal.app/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>HydroTracker — Modern, privacy-first water intake tracker with smart goals and widgets [F-Droid] [Health Manager]</title>
+      <link>https://github.com/Econ01/HydroTracker</link>
+      <guid isPermaLink="false">com.cemcakmak.hydrotracker@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Health Manager</category>
+      <enclosure url="https://f-droid.org/repo/com.cemcakmak.hydrotracker/en-US/icon_0ALXU-1UE9sDY5OJo5bvRkk1muH9uladmOG8ip9t_4c=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.cemcakmak.hydrotracker/en-US/icon_0ALXU-1UE9sDY5OJo5bvRkk1muH9uladmOG8ip9t_4c=.png&quot; alt=&quot;HydroTracker icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.cemcakmak.hydrotracker&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Econ01/HydroTracker&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.cemcakmak.hydrotracker/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Cloudbase Predictor — Cloudbase Predictor helps paragliding, hang-gliding, and sailplane pilots assess flying conditions for a selected location. [F-Droid]</title>
+      <link>https://github.com/CloudbasePredictor/CloudbasePredictor</link>
+      <guid isPermaLink="false">com.cloudbasepredictor@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/com.cloudbasepredictor/en-US/icon_bFNxJkyYqw1LeoCjVxQm6Ys1dQyMGjzScShUS9-KHAc=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.cloudbasepredictor/en-US/icon_bFNxJkyYqw1LeoCjVxQm6Ys1dQyMGjzScShUS9-KHAc=.png&quot; alt=&quot;Cloudbase Predictor icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.cloudbasepredictor&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/CloudbasePredictor/CloudbasePredictor&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.cloudbasepredictor/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Chora — Listen to music from Subsonic or Navidrome servers. [F-Droid]</title>
+      <link>https://github.com/CraftWorksMC/Chora</link>
+      <guid isPermaLink="false">com.craftworks.music@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/com.craftworks.music/en-US/icon_Vmw98A2W2eRGLnKLOuU85ObAOA2P2JxYytLPkhlseDk=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.craftworks.music/en-US/icon_Vmw98A2W2eRGLnKLOuU85ObAOA2P2JxYytLPkhlseDk=.png&quot; alt=&quot;Chora icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.craftworks.music&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/CraftWorksMC/Chora&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.craftworks.music/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Setwork — AI-powered notes, smart task scheduling, and learning cards in one place [F-Droid] [Task]</title>
+      <link>https://github.com/Orange-Bytes-Lab/Setwork</link>
+      <guid isPermaLink="false">com.designlife.setwork@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Task</category>
+      <enclosure url="https://f-droid.org/repo/com.designlife.setwork/en-US/icon_uT9yBjGIfyIvZ9TiZIQ_FlH-0LKIMYIDhfwp3sGM_dU=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.designlife.setwork/en-US/icon_uT9yBjGIfyIvZ9TiZIQ_FlH-0LKIMYIDhfwp3sGM_dU=.png&quot; alt=&quot;Setwork icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.designlife.setwork&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Orange-Bytes-Lab/Setwork&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.designlife.setwork/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Aspicio Camera — Open-source camera with night, HDR, portrait, panorama and manual modes [F-Droid] [Camera]</title>
+      <link>https://github.com/fearmikey/Aspicio-Camera</link>
+      <guid isPermaLink="false">com.fearmikey.camera@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Camera</category>
+      <enclosure url="https://f-droid.org/repo/com.fearmikey.camera/en-US/icon_m2PHDYC6C0X_3ftX0RHrG2uYjqxR6dIGJIgfyTRgsNQ=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.fearmikey.camera/en-US/icon_m2PHDYC6C0X_3ftX0RHrG2uYjqxR6dIGJIgfyTRgsNQ=.png&quot; alt=&quot;Aspicio Camera icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.fearmikey.camera&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/fearmikey/Aspicio-Camera&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.fearmikey.camera/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Futoshiki — A clean, modern Futoshiki logic puzzle game [F-Droid]</title>
+      <link>https://github.com/samgrande/Simple-Futoshiki</link>
+      <guid isPermaLink="false">com.hexcorp.futoshiki@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/com.hexcorp.futoshiki/en-US/icon_QpH1yyMw7A5hIn5Ha2aqmdw_3TvooSZs96FONfcDhXs=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.hexcorp.futoshiki/en-US/icon_QpH1yyMw7A5hIn5Ha2aqmdw_3TvooSZs96FONfcDhXs=.png&quot; alt=&quot;Futoshiki icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.hexcorp.futoshiki&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/samgrande/Simple-Futoshiki&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.hexcorp.futoshiki/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>ShardQuorum — Offline Shamir secret sharing: split a secret into shards, rebuild from a quorum [F-Droid] [Security]</title>
+      <link>https://github.com/lcdcode/shard-quorum</link>
+      <guid isPermaLink="false">com.lcdcode.shardquorum@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Security</category>
+      <category>Text Encryption</category>
+      <enclosure url="https://f-droid.org/repo/com.lcdcode.shardquorum/en-US/icon_RSV1ZSouw2-WLEm6T5xhM0_vycyCL9KU6sSxAxZcVik=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.lcdcode.shardquorum/en-US/icon_RSV1ZSouw2-WLEm6T5xhM0_vycyCL9KU6sSxAxZcVik=.png&quot; alt=&quot;ShardQuorum icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.lcdcode.shardquorum&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/lcdcode/shard-quorum&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.lcdcode.shardquorum/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>TIC-80 [F-Droid]</title>
+      <link>https://github.com/nesbox/TIC-80</link>
+      <guid isPermaLink="false">com.nesbox.tic@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/icons/com.nesbox.tic.10401.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/icons/com.nesbox.tic.10401.png&quot; alt=&quot;TIC-80 icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.nesbox.tic&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/nesbox/TIC-80&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.nesbox.tic/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>deutsia radio — Radio from the open internet, Tor (.onion) and I2P (.i2p). [F-Droid]</title>
+      <link>https://github.com/deutsia/deutsia-radio</link>
+      <guid isPermaLink="false">com.opensource.i2pradio@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/com.opensource.i2pradio/en-US/icon_tw3s4R3xt_sErHRZ19A228Sg02ey0dgk7CPn0-nVNI4=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.opensource.i2pradio/en-US/icon_tw3s4R3xt_sErHRZ19A228Sg02ey0dgk7CPn0-nVNI4=.png&quot; alt=&quot;deutsia radio icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.opensource.i2pradio&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/deutsia/deutsia-radio&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.opensource.i2pradio/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Grayout — Enforce grayscale mode on your phone to reduce screen time [F-Droid] [System]</title>
+      <link>https://github.com/Princeyadav05/Grayout</link>
+      <guid isPermaLink="false">com.princeyadav.grayout@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>System</category>
+      <enclosure url="https://f-droid.org/repo/com.princeyadav.grayout/en-US/icon_defmNhcdkpjCe18D8IfWGem_uNQXV9TrKY5NF8UEwuI=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.princeyadav.grayout/en-US/icon_defmNhcdkpjCe18D8IfWGem_uNQXV9TrKY5NF8UEwuI=.png&quot; alt=&quot;Grayout icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.princeyadav.grayout&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Princeyadav05/Grayout&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.princeyadav.grayout/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>VScan — A visual perception layer for the blind [F-Droid]</title>
+      <link>https://github.com/RastislavKish/VScan</link>
+      <guid isPermaLink="false">com.rastislavkish.vscan@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/com.rastislavkish.vscan/en-US/icon_aKg4l1cYEF4giQNjQPLkmsCAkAhyFKzOoB0eUNLxERU=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.rastislavkish.vscan/en-US/icon_aKg4l1cYEF4giQNjQPLkmsCAkAhyFKzOoB0eUNLxERU=.png&quot; alt=&quot;VScan icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.rastislavkish.vscan&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/RastislavKish/VScan&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.rastislavkish.vscan/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>SMS Forwarder — Forward incoming SMS using a SIM and destination you choose [F-Droid] [Phone &amp; SMS]</title>
+      <link>https://github.com/twkevinzhang/sms-forwarder</link>
+      <guid isPermaLink="false">com.twkevinzhang.smsforwarder@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Phone &amp; SMS</category>
+      <enclosure url="https://f-droid.org/repo/com.twkevinzhang.smsforwarder/en-US/icon_irCoYIfXc79ebdrP28c6vPTwDfFrbXrltYuT1nT8FVg=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.twkevinzhang.smsforwarder/en-US/icon_irCoYIfXc79ebdrP28c6vPTwDfFrbXrltYuT1nT8FVg=.png&quot; alt=&quot;SMS Forwarder icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.twkevinzhang.smsforwarder&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/twkevinzhang/sms-forwarder&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.twkevinzhang.smsforwarder/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>UnitsTool — An application to convert units [F-Droid]</title>
+      <link>https://github.com/ThiBsc/UnitsTool</link>
+      <guid isPermaLink="false">com.unitstool@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/com.unitstool/en-US/icon_43Pt21DrEULPXFrGr5i6SwaxdXFdvRf-q0Ojmrxg6n0=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.unitstool/en-US/icon_43Pt21DrEULPXFrGr5i6SwaxdXFdvRf-q0Ojmrxg6n0=.png&quot; alt=&quot;UnitsTool icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.unitstool&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/ThiBsc/UnitsTool&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.unitstool/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>TravelSpendPlus — Track trip budgets and planned or actual expenses by category. [F-Droid] [Finance Manager]</title>
+      <link>https://gitlab.com/zengtao227/TravelSpendPlus</link>
+      <guid isPermaLink="false">com.zengtao.travelspendplus@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Finance Manager</category>
+      <enclosure url="https://f-droid.org/repo/com.zengtao.travelspendplus/en-US/icon_Kq3lqfHiELZX6uSdy79tAiJKpYah-UlLSuWdj81cnAc=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/com.zengtao.travelspendplus/en-US/icon_Kq3lqfHiELZX6uSdy79tAiJKpYah-UlLSuWdj81cnAc=.png&quot; alt=&quot;TravelSpendPlus icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.zengtao.travelspendplus&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://gitlab.com/zengtao227/TravelSpendPlus&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/com.zengtao.travelspendplus/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>c3nav — Indoor navigation for the Chaos Communication Congress [F-Droid]</title>
+      <link>https://github.com/c3nav/c3nav-android/</link>
+      <guid isPermaLink="false">de.c3nav.droid@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/icons/de.c3nav.droid.21040801.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/icons/de.c3nav.droid.21040801.png&quot; alt=&quot;c3nav icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.c3nav.droid&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/c3nav/c3nav-android/&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/de.c3nav.droid/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>ANOTHERpass — Another way to manage passwords (password manager and 2FA authenticator) [F-Droid]</title>
+      <link>https://github.com/jenspfahl/ANOTHERpass</link>
+      <guid isPermaLink="false">de.jepfa.yapm@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/de.jepfa.yapm/en-US/icon_dQvs9YCijnoeEoYqDBu28p8eKtWHmTYp4FqJg_Z1ju4=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/de.jepfa.yapm/en-US/icon_dQvs9YCijnoeEoYqDBu28p8eKtWHmTYp4FqJg_Z1ju4=.png&quot; alt=&quot;ANOTHERpass icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.jepfa.yapm&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/jenspfahl/ANOTHERpass&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/de.jepfa.yapm/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Partyspiele — Eight party games for one phone, passed around the room. Fully offline. [F-Droid] [Party Game]</title>
+      <link>https://github.com/JoelDankert/Partyspiele-for-Android</link>
+      <guid isPermaLink="false">de.joeld.partyspiele@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Party Game</category>
+      <enclosure url="https://f-droid.org/repo/de.joeld.partyspiele/en-US/icon_D0Ya1cmFqbgoQi9Ah2pI02uonZSf6feQbv_9LjWjN1k=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/de.joeld.partyspiele/en-US/icon_D0Ya1cmFqbgoQi9Ah2pI02uonZSf6feQbv_9LjWjN1k=.png&quot; alt=&quot;Partyspiele icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.joeld.partyspiele&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/JoelDankert/Partyspiele-for-Android&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/de.joeld.partyspiele/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>CsvViewer — Android App to show/sort/find csv database content in a table view. [F-Droid] [Reading]</title>
+      <link>https://github.com/k3b/CsvViewer</link>
+      <guid isPermaLink="false">de.k3b.android.csvviewer@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Reading</category>
+      <enclosure url="https://f-droid.org/assets/fdroid-logo_bfHl7nsLHOUQxzdU8-rGIhn4bAgl6z7k2mA3fWoCyT4=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/assets/fdroid-logo_bfHl7nsLHOUQxzdU8-rGIhn4bAgl6z7k2mA3fWoCyT4=.png&quot; alt=&quot;CsvViewer icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.k3b.android.csvviewer&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/k3b/CsvViewer&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/de.k3b.android.csvviewer/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Butler - File Explorer — Tabs for files. A fast multi-pane file manager for power users. No ads. [F-Droid] [File Manager]</title>
+      <link>https://github.com/d4rken-org/butler</link>
+      <guid isPermaLink="false">eu.darken.butler@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>File Manager</category>
+      <category>System</category>
+      <enclosure url="https://f-droid.org/repo/eu.darken.butler/en-US/icon_ZdKG2dO9K4e9720ROooV1JPjrKAwjN6Gd4LcsVEjRqQ=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/eu.darken.butler/en-US/icon_ZdKG2dO9K4e9720ROooV1JPjrKAwjN6Gd4LcsVEjRqQ=.png&quot; alt=&quot;Butler - File Explorer icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;eu.darken.butler&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/d4rken-org/butler&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/eu.darken.butler/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Violentomètre: violence, help — Relationships, work, family and beyond: recognise violence, find help (French) [F-Droid] [Mental Health]</title>
+      <link>https://github.com/Cooplib/violentometres-app</link>
+      <guid isPermaLink="false">fr.cooplib.util@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Mental Health</category>
+      <category>Science &amp; Education</category>
+      <enclosure url="https://f-droid.org/repo/fr.cooplib.util/en-US/icon_qTcoTTHwqd6f63yvUtUO7nUqcLDZksTOgLBIJaRyOiI=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/fr.cooplib.util/en-US/icon_qTcoTTHwqd6f63yvUtUO7nUqcLDZksTOgLBIJaRyOiI=.png&quot; alt=&quot;Violentomètre: violence, help icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;fr.cooplib.util&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Cooplib/violentometres-app&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/fr.cooplib.util/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Unison — Music player for YouTube Music: listen in sync with your friends [F-Droid] [Online Media Player]</title>
+      <link>https://github.com/LuckyTheCookie/unison</link>
+      <guid isPermaLink="false">fr.lulu.unison@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Online Media Player</category>
+      <enclosure url="https://f-droid.org/repo/fr.lulu.unison/en-US/icon_0QYT-BlxNlvT1ohhAAexCtDiGhs6SmD2Dku5Abh9Ois=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/fr.lulu.unison/en-US/icon_0QYT-BlxNlvT1ohhAAexCtDiGhs6SmD2Dku5Abh9Ois=.png&quot; alt=&quot;Unison icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;fr.lulu.unison&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/LuckyTheCookie/unison&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/fr.lulu.unison/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Schulrechner — The calculator you know from school [F-Droid]</title>
+      <link>https://github.com/CardiJey/schulrechner</link>
+      <guid isPermaLink="false">io.cardijey.schulrechner@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/io.cardijey.schulrechner/en-US/icon_W2svBqd1vBKo9qy5flTiHTJabqLFemLSEhm42ygWZ8o=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/io.cardijey.schulrechner/en-US/icon_W2svBqd1vBKo9qy5flTiHTJabqLFemLSEhm42ygWZ8o=.png&quot; alt=&quot;Schulrechner icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.cardijey.schulrechner&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/CardiJey/schulrechner&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.cardijey.schulrechner/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>OpenLauncher — Minimalist Android launcher with wave A-Z rail, fuzzy search &amp; media dock [F-Droid] [Launcher]</title>
+      <link>https://github.com/bonfiglioalessio/openLauncher</link>
+      <guid isPermaLink="false">io.github.bonfiglioalessio.openlauncher@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Launcher</category>
+      <enclosure url="https://f-droid.org/repo/io.github.bonfiglioalessio.openlauncher/en-US/icon_k_WCWTS8r_dKIXc-avdTpIwfSm39mPOLZT1CgSU6ce0=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/io.github.bonfiglioalessio.openlauncher/en-US/icon_k_WCWTS8r_dKIXc-avdTpIwfSm39mPOLZT1CgSU6ce0=.png&quot; alt=&quot;OpenLauncher icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.github.bonfiglioalessio.openlauncher&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/bonfiglioalessio/openLauncher&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.github.bonfiglioalessio.openlauncher/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>CyberJuke — Music picked by people, not algorithms: the Cyberspace Jukebox for Android [F-Droid] [Multimedia]</title>
+      <link>https://github.com/IamAndelib/CyberJuke</link>
+      <guid isPermaLink="false">io.github.iamandelib.cyberjuke@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Multimedia</category>
+      <category>Online Media Player</category>
+      <enclosure url="https://f-droid.org/repo/io.github.iamandelib.cyberjuke/en-US/icon_D7u7-252vfyWBPUJAj_TXRRiY00UUCX6adCQoABi27I=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/io.github.iamandelib.cyberjuke/en-US/icon_D7u7-252vfyWBPUJAj_TXRRiY00UUCX6adCQoABi27I=.png&quot; alt=&quot;CyberJuke icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.github.iamandelib.cyberjuke&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/IamAndelib/CyberJuke&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.github.iamandelib.cyberjuke/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>PdfCraft X — Read, write with pens, comment, fill, sign, edit and scan PDFs on the device [F-Droid] [Note]</title>
+      <link>https://github.com/MohamedRef/pdfcraft-android</link>
+      <guid isPermaLink="false">io.github.mohamedref.pdfcraft@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Note</category>
+      <category>OCR</category>
+      <category>Reading</category>
+      <category>Writing</category>
+      <enclosure url="https://f-droid.org/repo/io.github.mohamedref.pdfcraft/en-US/icon_3JM6OXsoYjDPm5kKDbwb0CA5Wgegq2xWKvinv9E0Lls=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/io.github.mohamedref.pdfcraft/en-US/icon_3JM6OXsoYjDPm5kKDbwb0CA5Wgegq2xWKvinv9E0Lls=.png&quot; alt=&quot;PdfCraft X icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.github.mohamedref.pdfcraft&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/MohamedRef/pdfcraft-android&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.github.mohamedref.pdfcraft/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Mahjong Pur — Mahjong solitaire with hard, always solvable puzzles [F-Droid] [Puzzle Game]</title>
+      <link>https://github.com/schmidt1024/mahjong-pur</link>
+      <guid isPermaLink="false">io.github.schmidt1024.mahjongpur@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Puzzle Game</category>
+      <enclosure url="https://f-droid.org/repo/io.github.schmidt1024.mahjongpur/en-US/icon_Ds548xsoHiiB4kQq0u5Rbr19_lMpbx6Zp1sBhNbZudI=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/io.github.schmidt1024.mahjongpur/en-US/icon_Ds548xsoHiiB4kQq0u5Rbr19_lMpbx6Zp1sBhNbZudI=.png&quot; alt=&quot;Mahjong Pur icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.github.schmidt1024.mahjongpur&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/schmidt1024/mahjong-pur&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.github.schmidt1024.mahjongpur/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>ntfy - PUT/POST to your phone — Send notifications to your phone from any script using PUT/POST requests [F-Droid]</title>
+      <link>https://github.com/binwiederhier/ntfy-android</link>
+      <guid isPermaLink="false">io.heckel.ntfy@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/io.heckel.ntfy/en-US/icon_hCMDMyZ7f-UUQGOAEpDkbqMm11OdPigZItxLTRfhte0=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/io.heckel.ntfy/en-US/icon_hCMDMyZ7f-UUQGOAEpDkbqMm11OdPigZItxLTRfhte0=.png&quot; alt=&quot;ntfy - PUT/POST to your phone icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.heckel.ntfy&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/binwiederhier/ntfy-android&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.heckel.ntfy/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>hometty - CLI Shell Launcher — A launcher where your home screen is a shell. No ads. Every feature is free. [F-Droid] [Development]</title>
+      <link>https://github.com/luftaquila/hometty</link>
+      <guid isPermaLink="false">io.luftaquila.hometty@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Development</category>
+      <category>Launcher</category>
+      <enclosure url="https://f-droid.org/repo/io.luftaquila.hometty/en-US/icon_IIrEKdl5qsMWTSyL6QFYuvBYul5hbYqgb-gpUU8-NkE=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/io.luftaquila.hometty/en-US/icon_IIrEKdl5qsMWTSyL6QFYuvBYul5hbYqgb-gpUU8-NkE=.png&quot; alt=&quot;hometty - CLI Shell Launcher icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;io.luftaquila.hometty&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/luftaquila/hometty&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/io.luftaquila.hometty/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>ADBlocker — Blocks ads and trackers in apps with browser filter lists, with or without root [F-Droid] [Firewall]</title>
+      <link>https://github.com/lihenggui/ADBlocker</link>
+      <guid isPermaLink="false">li.mercury.adblocker@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Firewall</category>
+      <category>Security</category>
+      <category>VPN &amp; Proxy</category>
+      <enclosure url="https://f-droid.org/repo/li.mercury.adblocker/en-US/icon_w6RTC8A2pipj4r75J4iRdpp8qFDUr5aLVtVnxY4WdY8=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/li.mercury.adblocker/en-US/icon_w6RTC8A2pipj4r75J4iRdpp8qFDUr5aLVtVnxY4WdY8=.png&quot; alt=&quot;ADBlocker icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;li.mercury.adblocker&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/lihenggui/ADBlocker&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/li.mercury.adblocker/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>OrangTask — Tasks, lists and exact reminders, synced with an OrangTask server [F-Droid] [Task]</title>
+      <link>https://github.com/Orang-Studio/OrangTask</link>
+      <guid isPermaLink="false">lt.oranges.orangtask@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Task</category>
+      <enclosure url="https://f-droid.org/repo/lt.oranges.orangtask/en-US/icon_1ZyJ8fq9ynsaRN439HLo_akUj6f1N7xRvJUik5JXsJM=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/lt.oranges.orangtask/en-US/icon_1ZyJ8fq9ynsaRN439HLo_akUj6f1N7xRvJUik5JXsJM=.png&quot; alt=&quot;OrangTask icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;lt.oranges.orangtask&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Orang-Studio/OrangTask&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/lt.oranges.orangtask/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>MajesticTab — Mute the guitar on the recording and play it yourself, from any tab [F-Droid] [Music Practice Tool]</title>
+      <link>https://github.com/cgarst/MajesticTab</link>
+      <guid isPermaLink="false">net.zathu.majestictab@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Music Practice Tool</category>
+      <enclosure url="https://f-droid.org/repo/net.zathu.majestictab/en-US/icon_dC01tDIwCGUN3RV_oblD-JFM_K9G0jMGW4jnM-pcsnk=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/net.zathu.majestictab/en-US/icon_dC01tDIwCGUN3RV_oblD-JFM_K9G0jMGW4jnM-pcsnk=.png&quot; alt=&quot;MajesticTab icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;net.zathu.majestictab&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MPL-2.0&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/cgarst/MajesticTab&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/net.zathu.majestictab/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>What Color Is This? — Name colors with your camera and try a 14-plate color vision screening offline [F-Droid] [Accessibility]</title>
+      <link>https://github.com/lukeslp/whatcolor-android</link>
+      <guid isPermaLink="false">one.whatcoloristhis.offline@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Accessibility</category>
+      <category>Camera</category>
+      <enclosure url="https://f-droid.org/repo/one.whatcoloristhis.offline/en-US/icon_-s0PfwkMA-1bukDQRKHl6eM28FkFZGC9guBoCgAXuiU=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/one.whatcoloristhis.offline/en-US/icon_-s0PfwkMA-1bukDQRKHl6eM28FkFZGC9guBoCgAXuiU=.png&quot; alt=&quot;What Color Is This? icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;one.whatcoloristhis.offline&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/lukeslp/whatcolor-android&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/one.whatcoloristhis.offline/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Ultrasonic — A music streaming client for Subsonic servers [F-Droid]</title>
+      <link>https://gitlab.com/ultrasonic/ultrasonic</link>
+      <guid isPermaLink="false">org.moire.ultrasonic@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <enclosure url="https://f-droid.org/repo/org.moire.ultrasonic/en-US/icon_n8q1j9UmN_uZnoMyUaZnthdHNjsMfej1Rw8RgQadTOI=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/org.moire.ultrasonic/en-US/icon_n8q1j9UmN_uZnoMyUaZnthdHNjsMfej1Rw8RgQadTOI=.png&quot; alt=&quot;Ultrasonic icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.moire.ultrasonic&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://gitlab.com/ultrasonic/ultrasonic&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.moire.ultrasonic/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Better Type — Offline grammar and spell checker for every app, powered by LanguageTool [F-Droid] [Keyboard &amp; IME]</title>
+      <link>https://github.com/theScrabi/BetterType</link>
+      <guid isPermaLink="false">org.schabi.bettertype@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Keyboard &amp; IME</category>
+      <category>Writing</category>
+      <enclosure url="https://f-droid.org/repo/org.schabi.bettertype/en-US/icon_ygmYGXkn39k81qHDTMI2jooxcxP-8xDOgTMzDra9FPY=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/org.schabi.bettertype/en-US/icon_ygmYGXkn39k81qHDTMI2jooxcxP-8xDOgTMzDra9FPY=.png&quot; alt=&quot;Better Type icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.schabi.bettertype&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/theScrabi/BetterType&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.schabi.bettertype/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>SyncMe - WebDAV Cloud Sync — Sync your local data to cloud with offline encryption. [F-Droid] [Cloud Storage &amp; File Sync]</title>
+      <link>https://github.com/Dozzeyy/SyncMe</link>
+      <guid isPermaLink="false">org.vahak.syncme@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Cloud Storage &amp; File Sync</category>
+      <enclosure url="https://f-droid.org/repo/org.vahak.syncme/en-US/icon_iqWAggAZJBS7W8ScvoJ-z79VtlnpVB-KmKNu95lhSOM=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/org.vahak.syncme/en-US/icon_iqWAggAZJBS7W8ScvoJ-z79VtlnpVB-KmKNu95lhSOM=.png&quot; alt=&quot;SyncMe - WebDAV Cloud Sync icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.vahak.syncme&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/Dozzeyy/SyncMe&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.vahak.syncme/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Zon2 — SMA inverter: both DC inputs in one graph, from your own server, no cloud [F-Droid] [Internet]</title>
+      <link>https://gitlab.com/janpascal/smadataviewer-android</link>
+      <guid isPermaLink="false">org.vanbest.zon2@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Internet</category>
+      <enclosure url="https://f-droid.org/repo/org.vanbest.zon2/en-US/icon_w_WaxJ64HxyySyoLenfvmRfoh0P5DYUULw-1d66kdck=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/org.vanbest.zon2/en-US/icon_w_WaxJ64HxyySyoLenfvmRfoh0P5DYUULw-1d66kdck=.png&quot; alt=&quot;Zon2 icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.vanbest.zon2&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-or-later&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://gitlab.com/janpascal/smadataviewer-android&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.vanbest.zon2/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>medAssist — medAssist: Offline Medical Assistant based on MedGemma [F-Droid] [Health Manager]</title>
+      <link>https://github.com/woheller69/medAssist</link>
+      <guid isPermaLink="false">org.woheller69.medassist@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Health Manager</category>
+      <category>Medication</category>
+      <enclosure url="https://f-droid.org/repo/org.woheller69.medassist/en-US/icon_znWQjvCXR9JHdzQR44-pVrQkD7bzGHigmxloZPjD6M0=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/org.woheller69.medassist/en-US/icon_znWQjvCXR9JHdzQR44-pVrQkD7bzGHigmxloZPjD6M0=.png&quot; alt=&quot;medAssist icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;org.woheller69.medassist&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/woheller69/medAssist&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/org.woheller69.medassist/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>MAI App — Information and schedule for MAI students and faculty. [F-Droid] [Science &amp; Education]</title>
+      <link>https://github.com/lavafrai/maiapp</link>
+      <guid isPermaLink="false">ru.lavafrai.maiapp@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Science &amp; Education</category>
+      <enclosure url="https://f-droid.org/repo/ru.lavafrai.maiapp/en-US/icon_eZXgqd49V4D0tbOqNSeYrOerny42bMpOmef3RJwMDMM=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/ru.lavafrai.maiapp/en-US/icon_eZXgqd49V4D0tbOqNSeYrOerny42bMpOmef3RJwMDMM=.png&quot; alt=&quot;MAI App icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;ru.lavafrai.maiapp&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; GPL-3.0-only&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/lavafrai/maiapp&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/ru.lavafrai.maiapp/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Paseo — Monitor and control your local AI coding agents from anywhere [F-Droid] [AI Chat]</title>
+      <link>https://github.com/getpaseo/paseo</link>
+      <guid isPermaLink="false">sh.paseo@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>AI Chat</category>
+      <category>Connectivity</category>
+      <category>Development</category>
+      <enclosure url="https://f-droid.org/repo/sh.paseo/en-US/icon_fQ6qko-lBCWEeA13DmYJ0JHuONML4hfYNlq1w0dB20Q=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/sh.paseo/en-US/icon_fQ6qko-lBCWEeA13DmYJ0JHuONML4hfYNlq1w0dB20Q=.png&quot; alt=&quot;Paseo icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;sh.paseo&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/getpaseo/paseo&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/sh.paseo/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Aloha Social — Aloha Social: posts, photos, video and shorts from you and the whole fediverse [F-Droid] [Social Network]</title>
+      <link>https://github.com/AlohaSocial/Android</link>
+      <guid isPermaLink="false">social.aloha.android@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Social Network</category>
+      <enclosure url="https://f-droid.org/repo/social.aloha.android/en-US/icon_07mma3zJAqmGLicv8-w00Y4sS7xlZf8Cw8TZaB8C0Bo=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/social.aloha.android/en-US/icon_07mma3zJAqmGLicv8-w00Y4sS7xlZf8Cw8TZaB8C0Bo=.png&quot; alt=&quot;Aloha Social icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;social.aloha.android&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/AlohaSocial/Android&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/social.aloha.android/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Home — Minimalist launcher with app groups, fuzzy search, and work profile support. [F-Droid] [Launcher]</title>
+      <link>https://github.com/mytecor/launcher</link>
+      <guid isPermaLink="false">su.myt.home@fdroid</guid>
+      <pubDate>Tue, 29 Dec 2026 01:22:29 +0000</pubDate>
+      <category>Launcher</category>
+      <category>System</category>
+      <enclosure url="https://f-droid.org/repo/su.myt.home/en-US/icon_4LMcZgJv-id7HRULcI352x5hw4e_MjhpOC2fiAEdFoQ=.png" length="0" type="image/png"/>
+      <description>&lt;div&gt;
+&lt;img src=&quot;https://f-droid.org/repo/su.myt.home/en-US/icon_4LMcZgJv-id7HRULcI352x5hw4e_MjhpOC2fiAEdFoQ=.png&quot; alt=&quot;Home icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
+&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;su.myt.home&lt;/code&gt;&lt;br/&gt;
+⚖️ &lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://github.com/mytecor/launcher&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://f-droid.org/packages/su.myt.home/&quot;&gt;F-Droid Page&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;</description>
+    </item>
     <item>
       <title>4 My Travels — Travel expense tracker: encrypted, offline, no account, no ads [F-Droid] [Finance Manager]</title>
       <link>https://github.com/4mytravels/4mytravels-app</link>
@@ -5481,576 +6147,6 @@
 &lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.tiendnm.zukulock/en-US/icon.png&quot; alt=&quot;Screen Lock icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
 &lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.tiendnm.zukulock&lt;/code&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://github.com/tiendnm/zukulock&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.tiendnm.zukulock&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Appteka — alternative app store [IzzyOnDroid]</title>
-      <link>https://github.com/solkin/appteka-android</link>
-      <guid isPermaLink="false">com.tomclaw.appsend@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.tomclaw.appsend/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.tomclaw.appsend/en-US/icon.png&quot; alt=&quot;Appteka icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.tomclaw.appsend&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/solkin/appteka-android&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.tomclaw.appsend&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Simple QR — Scan, create and store QR codes with a simple UI and experience [IzzyOnDroid]</title>
-      <link>https://github.com/tomfong/simple-qr</link>
-      <guid isPermaLink="false">com.tomfong.simpleqr@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.tomfong.simpleqr/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.tomfong.simpleqr/en-US/icon.png&quot; alt=&quot;Simple QR icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.tomfong.simpleqr&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/tomfong/simple-qr&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.tomfong.simpleqr&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Exif Notes — quickly save important notes when shooting with film. [IzzyOnDroid]</title>
-      <link>https://github.com/tommi1hirvonen/ExifNotes</link>
-      <guid isPermaLink="false">com.tommihirvonen.exifnotes@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.tommihirvonen.exifnotes/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.tommihirvonen.exifnotes/en-US/icon.png&quot; alt=&quot;Exif Notes icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.tommihirvonen.exifnotes&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/tommi1hirvonen/ExifNotes&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.tommihirvonen.exifnotes&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>SignalID — Automatic radio signal recognition, for amateur radio or shortwave listeners [IzzyOnDroid]</title>
-      <link>https://github.com/Neosama/SignalID</link>
-      <guid isPermaLink="false">com.tortillum.signalid@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.tortillum.signalid/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.tortillum.signalid/en-US/icon.png&quot; alt=&quot;SignalID icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.tortillum.signalid&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/Neosama/SignalID&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.tortillum.signalid&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Simplest Notes — minimalistic app for quickly taking and organizing notes [IzzyOnDroid]</title>
-      <link>https://github.com/Trase1/SimplestNotes-app</link>
-      <guid isPermaLink="false">com.traseapps.simplestNotes@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.traseapps.simplestNotes/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.traseapps.simplestNotes/en-US/icon.png&quot; alt=&quot;Simplest Notes icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.traseapps.simplestNotes&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/Trase1/SimplestNotes-app&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.traseapps.simplestNotes&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>11 Cell Network Changer — Open the Android Phone info menu letting you change your cell network type [IzzyOnDroid]</title>
-      <link>https://codeberg.org/Tre_brock/11-Cell-Network-Changer</link>
-      <guid isPermaLink="false">com.tre.a11cellnetworkchanger@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.tre.a11cellnetworkchanger/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.tre.a11cellnetworkchanger/en-US/icon.png&quot; alt=&quot;11 Cell Network Changer icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.tre.a11cellnetworkchanger&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://codeberg.org/Tre_brock/11-Cell-Network-Changer&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.tre.a11cellnetworkchanger&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>URLCheck — Allows analyzing (or sharing) URLs before opening them. [IzzyOnDroid]</title>
-      <link>https://github.com/TrianguloY/URLCheck</link>
-      <guid isPermaLink="false">com.trianguloy.urlchecker@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.trianguloy.urlchecker/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.trianguloy.urlchecker/en-US/icon.png&quot; alt=&quot;URLCheck icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.trianguloy.urlchecker&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/TrianguloY/URLCheck&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.trianguloy.urlchecker&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Wi-Fi Info — Shows all possible information about Wi-Fi network you are connected to. [IzzyOnDroid]</title>
-      <link>https://github.com/TrueMLGPro/Wi-Fi_Info</link>
-      <guid isPermaLink="false">com.truemlgpro.wifiinfo@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.truemlgpro.wifiinfo/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.truemlgpro.wifiinfo/en-US/icon.png&quot; alt=&quot;Wi-Fi Info icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.truemlgpro.wifiinfo&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/TrueMLGPro/Wi-Fi_Info&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.truemlgpro.wifiinfo&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>TrustDevice Fingerprint — determining device uniqueness and risk identification [IzzyOnDroid]</title>
-      <link>https://github.com/trustdecision/trustdevice-android</link>
-      <guid isPermaLink="false">com.trustdevice.android.demo@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.trustdevice.android.demo/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.trustdevice.android.demo/en-US/icon.png&quot; alt=&quot;TrustDevice Fingerprint icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.trustdevice.android.demo&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/trustdecision/trustdevice-android&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.trustdevice.android.demo&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>CashCompass — Master Your Money: Effortless Tracking and Smarter Spending [IzzyOnDroid]</title>
-      <link>https://github.com/tuhinpal/cash_compass</link>
-      <guid isPermaLink="false">com.tuhin.cash_compass@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.tuhin.cash_compass/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.tuhin.cash_compass/en-US/icon.png&quot; alt=&quot;CashCompass icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.tuhin.cash_compass&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/tuhinpal/cash_compass&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.tuhin.cash_compass&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Nearby Settings — Modify compatible app settings on nearby devices [IzzyOnDroid]</title>
-      <link>https://github.com/Turtlepaw/nearby_settings</link>
-      <guid isPermaLink="false">com.turtlepaw.nearby_settings@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.turtlepaw.nearby_settings/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.turtlepaw.nearby_settings/en-US/icon.png&quot; alt=&quot;Nearby Settings icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.turtlepaw.nearby_settings&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/Turtlepaw/nearby_settings&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.turtlepaw.nearby_settings&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Orientation Lock — lock the screen orientation [IzzyOnDroid]</title>
-      <link>https://github.com/tuyafeng/OrientationLock</link>
-      <guid isPermaLink="false">com.tuyafeng.orientationlock@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.tuyafeng.orientationlock/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.tuyafeng.orientationlock/en-US/icon.png&quot; alt=&quot;Orientation Lock icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.tuyafeng.orientationlock&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/tuyafeng/OrientationLock&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.tuyafeng.orientationlock&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Pixel Launcher Double Tap to Sleep — Enable double tap to sleep functionality on Pixel Launcher [IzzyOnDroid]</title>
-      <link>https://github.com/uragiristereo/Pixel_Launcher_Double_Tap_to_Sleep</link>
-      <guid isPermaLink="false">com.uragiristereo.pldt2s@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <description>&lt;div&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.uragiristereo.pldt2s&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/uragiristereo/Pixel_Launcher_Double_Tap_to_Sleep&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.uragiristereo.pldt2s&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Reverse Pixelify — Revert/disable internal spoofing caused by custom ROMs [IzzyOnDroid]</title>
-      <link>https://github.com/uragiristereo/Reverse_Pixelify</link>
-      <guid isPermaLink="false">com.uragiristereo.reversepixelify@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <description>&lt;div&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.uragiristereo.reversepixelify&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/uragiristereo/Reverse_Pixelify&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.uragiristereo.reversepixelify&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Disable-FLAGSECURE — enable screenshots, screen sharing and recording in apps that wouldn't allow it [IzzyOnDroid]</title>
-      <link>https://github.com/VarunS2002/Xposed-Disable-FLAG_SECURE</link>
-      <guid isPermaLink="false">com.varuns2002.disable_flag_secure@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.varuns2002.disable_flag_secure/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.varuns2002.disable_flag_secure/en-US/icon.png&quot; alt=&quot;Disable-FLAGSECURE icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.varuns2002.disable_flag_secure&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/VarunS2002/Xposed-Disable-FLAG_SECURE&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.varuns2002.disable_flag_secure&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Weather Doge — wow. such weather. so mobile. much widget. Weather Doge for Android™. [IzzyOnDroid]</title>
-      <link>https://github.com/VersoBit/WeatherDoge</link>
-      <guid isPermaLink="false">com.versobit.weatherdoge.foss@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.versobit.weatherdoge.foss/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.versobit.weatherdoge.foss/en-US/icon.png&quot; alt=&quot;Weather Doge icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.versobit.weatherdoge.foss&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/VersoBit/WeatherDoge&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.versobit.weatherdoge.foss&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Chrono — Modern and powerful clock, alarms, timer and stopwatch. [IzzyOnDroid]</title>
-      <link>https://github.com/vicolo-dev/chrono</link>
-      <guid isPermaLink="false">com.vicolo.chrono@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.vicolo.chrono/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.vicolo.chrono/en-US/icon.png&quot; alt=&quot;Chrono icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.vicolo.chrono&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/vicolo-dev/chrono&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.vicolo.chrono&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Android IP Scanner — A bare-bone IP scanner [IzzyOnDroid]</title>
-      <link>https://github.com/marie-bnl/android-ip-scanner</link>
-      <guid isPermaLink="false">com.victorb.androidnetworkscanner@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/icons/com.victorb.androidnetworkscanner.1003001.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/icons/com.victorb.androidnetworkscanner.1003001.png&quot; alt=&quot;Android IP Scanner icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.victorb.androidnetworkscanner&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/marie-bnl/android-ip-scanner&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.victorb.androidnetworkscanner&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Android Virtual Pen — use your Android device to emulate a virtual pen on your PC [IzzyOnDroid]</title>
-      <link>https://github.com/androidvirtualpen/virtualpen</link>
-      <guid isPermaLink="false">com.virtual_pen@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.virtual_pen/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.virtual_pen/en-US/icon.png&quot; alt=&quot;Android Virtual Pen icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.virtual_pen&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/androidvirtualpen/virtualpen&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.virtual_pen&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Git+ Coach — Take your code to new heights, with Git Coach as your guide [IzzyOnDroid]</title>
-      <link>https://github.com/vishal2376/git-coach</link>
-      <guid isPermaLink="false">com.vishal2376.gitcoach@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.vishal2376.gitcoach/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.vishal2376.gitcoach/en-US/icon.png&quot; alt=&quot;Git+ Coach icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.vishal2376.gitcoach&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/vishal2376/git-coach&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.vishal2376.gitcoach&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Scroll Block — take control over your scrolling habits [IzzyOnDroid]</title>
-      <link>https://github.com/vishal2376/scroll-block</link>
-      <guid isPermaLink="false">com.vishal2376.scrollblock@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.vishal2376.scrollblock/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.vishal2376.scrollblock/en-US/icon.png&quot; alt=&quot;Scroll Block icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.vishal2376.scrollblock&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/vishal2376/scroll-block&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.vishal2376.scrollblock&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Snaptick — Boost your daily productivity with Snaptick 🚀 [IzzyOnDroid]</title>
-      <link>https://github.com/vishal2376/snaptick</link>
-      <guid isPermaLink="false">com.vishal2376.snaptick@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.vishal2376.snaptick/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.vishal2376.snaptick/en-US/icon.png&quot; alt=&quot;Snaptick icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.vishal2376.snaptick&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/vishal2376/snaptick&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.vishal2376.snaptick&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>EnRecipes — A Simple, Offline Recipe Manager [IzzyOnDroid]</title>
-      <link>https://github.com/vishnuraghavb/EnRecipes</link>
-      <guid isPermaLink="false">com.vishnuraghav.EnRecipes@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.vishnuraghav.EnRecipes/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.vishnuraghav.EnRecipes/en-US/icon.png&quot; alt=&quot;EnRecipes icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.vishnuraghav.EnRecipes&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/vishnuraghavb/EnRecipes&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.vishnuraghav.EnRecipes&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>QRshare — Generate QR codes on share intent [IzzyOnDroid]</title>
-      <link>https://github.com/mrwm/QRshare</link>
-      <guid isPermaLink="false">com.wchung.qrshare@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.wchung.qrshare/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.wchung.qrshare/en-US/icon.png&quot; alt=&quot;QRshare icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.wchung.qrshare&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/mrwm/QRshare&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.wchung.qrshare&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Verifit — mininalist, libre workout tracker [IzzyOnDroid]</title>
-      <link>https://github.com/MakisChristou/verifit</link>
-      <guid isPermaLink="false">com.whatever.verifit@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.whatever.verifit/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.whatever.verifit/en-US/icon.png&quot; alt=&quot;Verifit icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.whatever.verifit&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/MakisChristou/verifit&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.whatever.verifit&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Unistroke Keyboard — Unistroke Gestural Input Method for General Purpose and Command Line Use. [IzzyOnDroid]</title>
-      <link>https://github.com/whitedavidp/android-unistroke-keyboard</link>
-      <guid isPermaLink="false">com.whitedavidp.unistroke_keyboard@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.whitedavidp.unistroke_keyboard/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.whitedavidp.unistroke_keyboard/en-US/icon.png&quot; alt=&quot;Unistroke Keyboard icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.whitedavidp.unistroke_keyboard&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/whitedavidp/android-unistroke-keyboard&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.whitedavidp.unistroke_keyboard&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>mTorch — Minimalistic torch/flashlight app [IzzyOnDroid]</title>
-      <link>https://github.com/wKovacs64/mTorch</link>
-      <guid isPermaLink="false">com.wkovacs64.mtorch@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/icons/com.wkovacs64.mtorch.210.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/icons/com.wkovacs64.mtorch.210.png&quot; alt=&quot;mTorch icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.wkovacs64.mtorch&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/wKovacs64/mTorch&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.wkovacs64.mtorch&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>DataBackup — Back up/Restore your data. [IzzyOnDroid]</title>
-      <link>https://github.com/XayahSuSuSu/Android-DataBackup</link>
-      <guid isPermaLink="false">com.xayah.databackup.foss@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.xayah.databackup.foss/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.xayah.databackup.foss/en-US/icon.png&quot; alt=&quot;DataBackup icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.xayah.databackup.foss&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/XayahSuSuSu/Android-DataBackup&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.xayah.databackup.foss&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Locate my device — locate a lost smartphone through the use of conventional SMS [IzzyOnDroid]</title>
-      <link>https://github.com/ferrum/locatemydevice</link>
-      <guid isPermaLink="false">com.xfarrow.locatemydevice@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <description>&lt;div&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.xfarrow.locatemydevice&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/ferrum/locatemydevice&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.xfarrow.locatemydevice&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>ShareFileServer — share files to your local network [IzzyOnDroid]</title>
-      <link>https://github.com/xlzhen-940218/ShareFileServer</link>
-      <guid isPermaLink="false">com.xlzhen.sharefileserver@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.xlzhen.sharefileserver/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.xlzhen.sharefileserver/en-US/icon.png&quot; alt=&quot;ShareFileServer icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.xlzhen.sharefileserver&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/xlzhen-940218/ShareFileServer&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.xlzhen.sharefileserver&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>KineticE Speedometer — A GPS kinetic energy speedometer with a non linear gauge. [IzzyOnDroid]</title>
-      <link>https://github.com/xyz-relativity/KinetiE-Speedometer</link>
-      <guid isPermaLink="false">com.xyz.relativity.kineticespeedometer@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.xyz.relativity.kineticespeedometer/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.xyz.relativity.kineticespeedometer/en-US/icon.png&quot; alt=&quot;KineticE Speedometer icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.xyz.relativity.kineticespeedometer&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/xyz-relativity/KinetiE-Speedometer&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.xyz.relativity.kineticespeedometer&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Open Note — A powerful Markdown notepad specially built for Android users. [IzzyOnDroid]</title>
-      <link>https://github.com/YangDai2003/OpenNote-Compose</link>
-      <guid isPermaLink="false">com.yangdai.opennote@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.yangdai.opennote/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.yangdai.opennote/en-US/icon.png&quot; alt=&quot;Open Note icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.yangdai.opennote&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/YangDai2003/OpenNote-Compose&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.yangdai.opennote&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Clock — an app with timer, stopwatch, sliding clock, and one-time and recurring alarms. [IzzyOnDroid]</title>
-      <link>https://github.com/yassineAbou/Clock</link>
-      <guid isPermaLink="false">com.yassineabou.clock@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.yassineabou.clock/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.yassineabou.clock/en-US/icon.png&quot; alt=&quot;Clock icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.yassineabou.clock&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/yassineAbou/Clock&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.yassineabou.clock&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>PhantomProcessesSavior — xposed module to keep Android 12 from killing subprocesses [IzzyOnDroid]</title>
-      <link>https://github.com/dttzyjw0012/PhantomProcessesSavior</link>
-      <guid isPermaLink="false">com.yhc.phantom.processes.savior@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/icons/com.yhc.phantom.processes.savior.2.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/icons/com.yhc.phantom.processes.savior.2.png&quot; alt=&quot;PhantomProcessesSavior icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.yhc.phantom.processes.savior&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/dttzyjw0012/PhantomProcessesSavior&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.yhc.phantom.processes.savior&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Rain — Weather application [IzzyOnDroid]</title>
-      <link>https://github.com/darkmoonight/Rain</link>
-      <guid isPermaLink="false">com.yoshi.rain@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.yoshi.rain/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.yoshi.rain/en-US/icon.png&quot; alt=&quot;Rain icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.yoshi.rain&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/darkmoonight/Rain&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.yoshi.rain&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Zest — Task management application. [IzzyOnDroid]</title>
-      <link>https://github.com/darkmoonight/Zest</link>
-      <guid isPermaLink="false">com.yoshi.todark@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.yoshi.todark/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.yoshi.todark/en-US/icon.png&quot; alt=&quot;Zest icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.yoshi.todark&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/darkmoonight/Zest&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.yoshi.todark&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>SystemUI Tuner — view and modify hidden settings on Android devices [IzzyOnDroid]</title>
-      <link>https://github.com/zacharee/Tweaker</link>
-      <guid isPermaLink="false">com.zacharee1.systemuituner@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.zacharee1.systemuituner/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.zacharee1.systemuituner/en-US/icon.png&quot; alt=&quot;SystemUI Tuner icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.zacharee1.systemuituner&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/zacharee/Tweaker&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.zacharee1.systemuituner&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>OpenNavBar — Open source customizable navigation bar for Android [IzzyOnDroid]</title>
-      <link>https://codeberg.org/ItsZariep/OpenNavBar</link>
-      <guid isPermaLink="false">com.zariep.opennavbar@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.zariep.opennavbar/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.zariep.opennavbar/en-US/icon.png&quot; alt=&quot;OpenNavBar icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.zariep.opennavbar&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://codeberg.org/ItsZariep/OpenNavBar&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.zariep.opennavbar&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>YA Habit Tracker — YA Habit Tracker is a Modern Habit Tracker [IzzyOnDroid]</title>
-      <link>https://github.com/zaved707/Yet-Another-Habit-Tracker</link>
-      <guid isPermaLink="false">com.zavedahmad.yaHabit@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.zavedahmad.yaHabit/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.zavedahmad.yaHabit/en-US/icon.png&quot; alt=&quot;YA Habit Tracker icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.zavedahmad.yaHabit&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/zaved707/Yet-Another-Habit-Tracker&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.zavedahmad.yaHabit&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>PWS Watcher — Monitoring of data generated by PWS (Personal Weather Station) [IzzyOnDroid]</title>
-      <link>https://github.com/GiorgioBertolotti/PWSWatcher</link>
-      <guid isPermaLink="false">com.zem.pwswatcher@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/icons/com.zem.pwswatcher.2096.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/icons/com.zem.pwswatcher.2096.png&quot; alt=&quot;PWS Watcher icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.zem.pwswatcher&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/GiorgioBertolotti/PWSWatcher&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.zem.pwswatcher&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>InnerTune — A Material 3 YouTube Music client for Android [IzzyOnDroid]</title>
-      <link>https://github.com/z-huang/InnerTune</link>
-      <guid isPermaLink="false">com.zionhuang.music@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/com.zionhuang.music/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/com.zionhuang.music/en-US/icon.png&quot; alt=&quot;InnerTune icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;com.zionhuang.music&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/z-huang/InnerTune&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/com.zionhuang.music&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Countdate — Date Countdown: Know How Many Days Left To a Specific Date. [IzzyOnDroid]</title>
-      <link>https://github.com/sk5s/countdateapp</link>
-      <guid isPermaLink="false">cyou.sk5s.app.countdate@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/cyou.sk5s.app.countdate/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/cyou.sk5s.app.countdate/en-US/icon.png&quot; alt=&quot;Countdate icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;cyou.sk5s.app.countdate&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/sk5s/countdateapp&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/cyou.sk5s.app.countdate&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Weread — Read it later for web content [IzzyOnDroid]</title>
-      <link>https://github.com/sk5s/weread</link>
-      <guid isPermaLink="false">cyou.sk5s.app.weread@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/cyou.sk5s.app.weread/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/cyou.sk5s.app.weread/en-US/icon.png&quot; alt=&quot;Weread icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;cyou.sk5s.app.weread&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/sk5s/weread&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/cyou.sk5s.app.weread&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>NeoDB You — A native Android app for NeoDB designed with Material 3/You. [IzzyOnDroid]</title>
-      <link>https://github.com/heddxh/NeoDB-You</link>
-      <guid isPermaLink="false">day.vitayuzu.neodb@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/day.vitayuzu.neodb/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/day.vitayuzu.neodb/en-US/icon.png&quot; alt=&quot;NeoDB You icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;day.vitayuzu.neodb&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/heddxh/NeoDB-You&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/day.vitayuzu.neodb&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Hacker's Diet Offline — This is an offline version of the Hackers Diet Online. [IzzyOnDroid]</title>
-      <link>https://codeberg.org/blindcoder/hackersdietoffline</link>
-      <guid isPermaLink="false">de.anderdonau.hackersdiet@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/de.anderdonau.hackersdiet/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/de.anderdonau.hackersdiet/en-US/icon.png&quot; alt=&quot;Hacker's Diet Offline icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.anderdonau.hackersdiet&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://codeberg.org/blindcoder/hackersdietoffline&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/de.anderdonau.hackersdiet&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>AndroVDR — remote control for VDR [IzzyOnDroid]</title>
-      <link>https://github.com/grmpl/androvdr</link>
-      <guid isPermaLink="false">de.androvdr@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/icons/de.androvdr.29.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/icons/de.androvdr.29.png&quot; alt=&quot;AndroVDR icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.androvdr&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/grmpl/androvdr&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/de.androvdr&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Snapcast - multi-room audio in perfect sync — Snapcast client for Android [IzzyOnDroid]</title>
-      <link>https://github.com/snapcast/snapdroid</link>
-      <guid isPermaLink="false">de.badaix.snapcast@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/de.badaix.snapcast/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/de.badaix.snapcast/en-US/icon.png&quot; alt=&quot;Snapcast - multi-room audio in perfect sync icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.badaix.snapcast&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/snapcast/snapdroid&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/de.badaix.snapcast&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
-&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Automatic Advanced Settings Expander — Automatically expand the advanced settings in the Settings app [IzzyOnDroid]</title>
-      <link>https://github.com/binarynoise/XposedModulets</link>
-      <guid isPermaLink="false">de.binarynoise.AutomaticAdvancedSettingsExpander@izzy</guid>
-      <pubDate>Tue, 22 Dec 2026 22:38:30 +0000</pubDate>
-      <enclosure url="https://apt.izzysoft.de/fdroid/repo/de.binarynoise.AutomaticAdvancedSettingsExpander/en-US/icon.png" length="0" type="image/png"/>
-      <description>&lt;div&gt;
-&lt;img src=&quot;https://apt.izzysoft.de/fdroid/repo/de.binarynoise.AutomaticAdvancedSettingsExpander/en-US/icon.png&quot; alt=&quot;Automatic Advanced Settings Expander icon&quot; width=&quot;64&quot; height=&quot;64&quot; style=&quot;float:left; margin-right:12px; margin-bottom:8px; border-radius:12px;&quot; /&gt;
-&lt;p&gt;&lt;strong&gt;Package:&lt;/strong&gt; &lt;code&gt;de.binarynoise.AutomaticAdvancedSettingsExpander&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/binarynoise/XposedModulets&quot;&gt;Source Code&lt;/a&gt; | &lt;a href=&quot;https://apt.izzysoft.de/fdroid/index/apk/de.binarynoise.AutomaticAdvancedSettingsExpander&quot;&gt;IzzyOnDroid Page&lt;/a&gt;&lt;/p&gt;
 &lt;/div&gt;</description>
     </item>
   </channel>
