@@ -4,7 +4,35 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 13:40:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:47:48 +0000</lastBuildDate>
+    <item>
+      <title>emmylua-analyzer-rust — High-performance Lua language server, code formatter, linter, and documentation generator. [Main] (v0.25.1)</title>
+      <link>https://github.com/EmmyLuaLs/emmylua-analyzer-rust</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/EmmyLuaLs/emmylua-analyzer-rust&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/emmylua-analyzer-rust.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 15:10:28 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-emmylua-analyzer-rust-0.25.1</guid>
+    </item>
+    <item>
+      <title>gam — Command line tool for Google Workspace admins to manage domain and user settings [Main] (v7.57.06)</title>
+      <link>https://github.com/GAM-team/GAM/wiki</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Apache-2.0&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/GAM-team/GAM/wiki&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/gam.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 14:56:28 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-gam-7.57.06</guid>
+    </item>
+    <item>
+      <title>nebula — A scalable overlay networking tool with a focus on performance, simplicity and security [Main] (v1.12.0)</title>
+      <link>https://nebula.defined.net/docs/</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://nebula.defined.net/docs/&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/nebula.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 14:39:39 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-nebula-1.12.0</guid>
+    </item>
+    <item>
+      <title>paperbat — Free, 100% offline Adobe Acrobat alternative built in pure Rust (Desktop Studio, 37-command CLI and 24-tool MCP server). [Extras] (v1.1.7)</title>
+      <link>https://github.com/TargetZero1/paperbat</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/TargetZero1/paperbat&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Extras/blob/master/bucket/paperbat.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 23:08:24 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Extras-paperbat-1.1.7</guid>
+    </item>
     <item>
       <title>ntttcp — Multithreaded network throughput measurement tool for Windows. [Main] (v5.40)</title>
       <link>https://github.com/microsoft/ntttcp</link>
@@ -1376,34 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/skype_contacts_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/skypecontactsview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
       <guid isPermaLink="false">scoop-Nirsoft-skypecontactsview-1.05</guid>
-    </item>
-    <item>
-      <title>siteshoter — Save a screenshot of any Web page into a file. [Nirsoft] (v1.42)</title>
-      <link>https://www.nirsoft.net/utils/web_site_screenshot.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/web_site_screenshot.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/siteshoter.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-siteshoter-1.42</guid>
-    </item>
-    <item>
-      <title>simplewmiview — Displays the result of WMI queries in a simple table [Nirsoft] (v1.56)</title>
-      <link>https://www.nirsoft.net/utils/simple_wmi_view.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/simple_wmi_view.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/simplewmiview.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-simplewmiview-1.56</guid>
-    </item>
-    <item>
-      <title>simpleprogramdebugger — Displays debugging events of a running program. [Nirsoft] (v1.16)</title>
-      <link>https://www.nirsoft.net/utils/simple_program_debugger.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/simple_program_debugger.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/simpleprogramdebugger.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-simpleprogramdebugger-1.16</guid>
-    </item>
-    <item>
-      <title>simplecodegenerator — QR Code Generator for Windows [Nirsoft] (v1.17)</title>
-      <link>https://www.nirsoft.net/utils/qr_code_generator.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/qr_code_generator.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/simplecodegenerator.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-simplecodegenerator-1.17</guid>
     </item>
   </channel>
 </rss>
