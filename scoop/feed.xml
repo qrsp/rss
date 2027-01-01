@@ -4,7 +4,14 @@
     <title>Scoop Official Buckets - New Apps</title>
     <link>https://github.com/ScoopInstaller</link>
     <description>RSS feed for newly added software applications in official Scoop buckets.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:30:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:15:23 +0000</lastBuildDate>
+    <item>
+      <title>astroterm — A terminal-based star map written in C. Displays real-time positions of stars, planets, constellations, and more, rendered in ASCII. [Main] (v1.2.0)</title>
+      <link>https://github.com/da-luce/astroterm</link>
+      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; MIT&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/da-luce/astroterm&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Main/blob/master/bucket/astroterm.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <pubDate>Fri, 01 Jan 2027 15:16:24 +0000</pubDate>
+      <guid isPermaLink="false">scoop-Main-astroterm-1.2.0</guid>
+    </item>
     <item>
       <title>megabasterd2 — Yet another unofficial cross-platform MEGA downloader/uploader/streaming suite. [Extras] (v1.0.38)</title>
       <link>https://github.com/tonikelope/megabasterd</link>
@@ -1397,13 +1404,6 @@
       <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/socket_sniffer.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/socketsniff.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
       <guid isPermaLink="false">scoop-Nirsoft-socketsniff-1.11</guid>
-    </item>
-    <item>
-      <title>sniffpass — capture the passwords that pass through your network adapter. [Nirsoft] (v1.13)</title>
-      <link>https://www.nirsoft.net/utils/password_sniffer.html</link>
-      <description>&lt;div&gt;&lt;p&gt;&lt;strong&gt;License:&lt;/strong&gt; Freeware&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Notes:&lt;/strong&gt; If this application is useful to you, please consider donating to NirSoft - https://www.nirsoft.net/donate.html&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nirsoft.net/utils/password_sniffer.html&quot;&gt;Official Homepage&lt;/a&gt; | &lt;a href=&quot;https://github.com/ScoopInstaller/Nirsoft/blob/master/bucket/sniffpass.json&quot;&gt;View Manifest on GitHub&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <pubDate>Thu, 05 Nov 2026 11:35:31 +0000</pubDate>
-      <guid isPermaLink="false">scoop-Nirsoft-sniffpass-1.13</guid>
     </item>
   </channel>
 </rss>
